@@ -1,0 +1,13 @@
+/* TEAM */
+Doctor: Dr. Chirag Agrawal, Interventional Cardiologist
+Clinic: Chirag Heart Care, Aarogya Hospital and Research Center, Shankar Nagar, Raipur 492004, Chhattisgarh, India
+Contact: +91 81200 12121 (phone and WhatsApp)
+
+/* SITE */
+Last update: 2026-11-25
+Languages: English
+Standards: WCAG 2.2 AA, HTML5, CSS3
+Software: Next.js on Vercel
+
+/* THANKS */
+Design and development: Automize Media Labs, https://www.automizemedialabs.com/
