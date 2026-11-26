@@ -536,12 +536,9 @@ function procedureNode(p: ContentPage): Node {
     ...(alt.length ? { alternateName: alt } : {}),
     url: abs(p.url),
     description: p.fm.description,
-    ...(isCondition
-      ? {}
-      : {
-          relevantSpecialty: "Cardiovascular",
-          provider: { "@id": IDS.physician },
-        }),
+    // provider is declared on Service/Action, not MedicalEntity — the page's
+    // Service node carries that link instead.
+    ...(isCondition ? {} : { relevantSpecialty: "Cardiovascular" }),
   };
   if (WIKIPEDIA[p.url]) node.sameAs = WIKIPEDIA[p.url];
   if (ICD10[p.url]) {
@@ -594,7 +591,7 @@ function articleNode(p: ContentPage): Node {
     description: p.fm.description,
     image: abs(p.fm.ogImage),
     author: { "@id": IDS.physician },
-    reviewedBy: { "@id": IDS.physician },
+    // reviewedBy is a WebPage property — the MedicalWebPage node carries it.
     publisher: { "@id": IDS.organization },
     mainEntityOfPage: { "@id": `${abs(p.url)}#webpage` },
     ...(p.datePublished ? { datePublished: p.datePublished } : {}),
