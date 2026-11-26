@@ -623,6 +623,7 @@ const HUB_LABELS: Record<string, string> = {
   "/tests/": "Tests",
   "/treatments/": "Treatments",
   "/health-library/": "Health library",
+  "/answers/": "Answers",
 };
 
 function breadcrumbNode(p: ContentPage): Node | null {
