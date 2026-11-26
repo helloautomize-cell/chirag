@@ -253,37 +253,38 @@ function clinicNode(full: boolean): Node {
   // Directory listings carry these brand spellings (Doczone, Zospital).
   base.alternateName = ["Chirag Heart Clinic", "Chirag Care"];
   // Amenities of the host facility the clinic operates inside
-  // (aarogyahospitalraipur.com).
-  base.amenityFeature = [
+  // (aarogyahospitalraipur.com). additionalProperty carries them because
+  // amenityFeature is only declared for LodgingBusiness/Accommodation.
+  base.additionalProperty = [
     {
-      "@type": "LocationFeatureSpecification",
+      "@type": "PropertyValue",
       name: "In-house pharmacy",
       value: true,
     },
     {
-      "@type": "LocationFeatureSpecification",
+      "@type": "PropertyValue",
       name: "Integrated diagnostics",
       value: true,
     },
     {
-      "@type": "LocationFeatureSpecification",
+      "@type": "PropertyValue",
       name: "24×7 cardiac emergency care",
       value: true,
     },
   ];
   base.photos = [
     {
-      "@type": "Photograph",
+      "@type": "ImageObject",
       contentUrl: abs("/images/hospital.jpg"),
       name: "Aarogya Hospital, Shankar Nagar — Chirag Heart Care's building",
     },
     {
-      "@type": "Photograph",
+      "@type": "ImageObject",
       contentUrl: abs("/images/reception.jpg"),
       name: "Clinic reception",
     },
     {
-      "@type": "Photograph",
+      "@type": "ImageObject",
       contentUrl: abs("/images/consult.jpg"),
       name: "Consultation room",
     },
@@ -311,7 +312,6 @@ function clinicNode(full: boolean): Node {
   base.openingHoursSpecification = OPD_SPEC;
   base.isAcceptingNewPatients = true;
   base.knowsLanguage = [...site.person.knownLanguages];
-  base.availableLanguage = [...site.person.knownLanguages];
   base.contactPoint = {
     "@type": "ContactPoint",
     telephone: site.phone.e164,
