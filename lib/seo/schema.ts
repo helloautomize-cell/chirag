@@ -31,6 +31,131 @@ const PROFILES = [
   (p) => p && !p.includes("[CONFIRM"),
 );
 
+/* Registry homepages that confirm the doctor's registration (site.person
+   carries the Maharashtra Medical Council number). */
+const REGISTRY_SAMEAS = [
+  "https://www.maharashtramedicalcouncil.org.in/",
+  "https://www.nmc.org.in/information-desk/indian-medical-register/",
+];
+
+/* Public professional profiles — physician sameAs only, not clinic/org.
+   ORCID 0009-0008-6836-7470 verified against the EHJ Case Reports paper. */
+const ORCID_URL = "https://orcid.org/0009-0008-6836-7470";
+const PHYSICIAN_SAMEAS = [
+  "https://www.linkedin.com/in/dr-chirag-agrawal-ab2b8219a",
+  ORCID_URL,
+];
+
+/* LocalBusiness price signals: fees shared on confirmation (book.md), so a
+   relative band only — Practo shows Raipur cardiologists at ₹300–₹1,050. */
+const PRICE_RANGE = "₹₹";
+const PAYMENT_ACCEPTED = "Cash, Credit Card, Debit Card, UPI, Net Banking";
+const CURRENCIES = "INR";
+
+/** Canonical Maps URL from the GBP CID inside site.mapsPlaceId. */
+const MAPS_CID = (() => {
+  const hex = site.mapsPlaceId.split(":")[1]?.replace(/^0x/i, "");
+  const cid = hex ? BigInt(`0x${hex}`).toString() : "";
+  return cid ? `https://www.google.com/maps?cid=${cid}` : "";
+})();
+
+/* Main-OPD hours -> OpeningHoursSpecification (site.weekly is Mon-first). */
+const DAY_NAMES = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+];
+const MAIN_OPD = site.opd.find((o) => o.id === "raipur");
+const OPEN_DAYS = DAY_NAMES.filter((_, i) => MAIN_OPD?.weekly[i] === 1);
+const toHM = (m: number) =>
+  `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+const OPD_SPEC = (MAIN_OPD?.sessions ?? []).map(([o, c]) => ({
+  "@type": "OpeningHoursSpecification",
+  dayOfWeek: OPEN_DAYS,
+  opens: toHM(o),
+  closes: toHM(c),
+}));
+
+/* The clinic's host hospital plus every satellite-OPD hospital. Aarogya's
+   founding date and URL come from aarogyahospitalraipur.com (operations
+   commenced 30 Nov 2006). */
+const AFFILIATIONS = [
+  {
+    "@type": "Hospital",
+    name: site.address.hospital,
+    url: "https://www.aarogyahospitalraipur.com/",
+    foundingDate: "2006-11-30",
+  },
+  ...site.opd
+    .filter((o) => o.id !== "raipur")
+    .map((o) => ({ "@type": "Hospital", name: o.name })),
+];
+
+/* Peer-reviewed publications verified via ORCID 0009-0008-6836-7470 —
+   emitted as ScholarlyArticle nodes on /about/. */
+const PUBLICATIONS = [
+  {
+    title:
+      "Accidental cannulation of amoebic liver abscess during pericardiocentesis: a case report",
+    authors: "Somil Verma, Chirag Agrawal, Puneet Gupta, Anunay Gupta",
+    journal: "European Heart Journal - Case Reports",
+    datePublished: "2024-09-19",
+    doi: "https://doi.org/10.1093/ehjcr/ytae482",
+  },
+  {
+    title:
+      "Cardiac tamponade secondary to ruptured amoebic liver abscess",
+    authors:
+      "Abhinav Aggarwal, Chirag Agrawal, Vaibhav Kumar Mishra, S Shrishakumar, A Malik, L Diva, A H Ansari, D Kumar",
+    journal: "BMJ Case Reports",
+    datePublished: "2025-09-01",
+    doi: "https://doi.org/10.1136/bcr-2025-267813",
+  },
+];
+
+/* Entity linking: Wikipedia articles matching each medical page's subject. */
+const WIKIPEDIA: Record<string, string> = {
+  "/tests/ecg/": "https://en.wikipedia.org/wiki/Electrocardiography",
+  "/tests/2d-echo/": "https://en.wikipedia.org/wiki/Echocardiography",
+  "/tests/color-doppler/": "https://en.wikipedia.org/wiki/Doppler_echocardiography",
+  "/tests/holter-monitoring/": "https://en.wikipedia.org/wiki/Holter_monitor",
+  "/tests/24-hour-bp-monitoring/": "https://en.wikipedia.org/wiki/Ambulatory_blood_pressure",
+  "/tests/treadmill-test-tmt/": "https://en.wikipedia.org/wiki/Cardiac_stress_test",
+  "/treatments/coronary-angiography/": "https://en.wikipedia.org/wiki/Coronary_catheterization",
+  "/treatments/angioplasty-and-stents/": "https://en.wikipedia.org/wiki/Percutaneous_coronary_intervention",
+  "/treatments/pacemaker/": "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker",
+  "/treatments/high-blood-pressure/": "https://en.wikipedia.org/wiki/Hypertension",
+  "/treatments/cholesterol/": "https://en.wikipedia.org/wiki/Hypercholesterolemia",
+  "/treatments/heart-failure/": "https://en.wikipedia.org/wiki/Heart_failure",
+  "/treatments/valve-disease/": "https://en.wikipedia.org/wiki/Valvular_heart_disease",
+  "/treatments/congenital-heart-disease/": "https://en.wikipedia.org/wiki/Congenital_heart_defect",
+};
+
+/* ICD-10 codes only where a single standard code maps cleanly. */
+const ICD10: Record<string, string> = {
+  "/treatments/high-blood-pressure/": "I10",
+  "/treatments/heart-failure/": "I50.9",
+  "/treatments/cholesterol/": "E78.5",
+};
+
+/* Pages whose subject is a condition being managed, not a procedure done. */
+const CONDITION_PAGES = new Set([
+  "/treatments/high-blood-pressure/",
+  "/treatments/cholesterol/",
+  "/treatments/heart-failure/",
+  "/treatments/valve-disease/",
+  "/treatments/congenital-heart-disease/",
+]);
+
+const PATIENT_AUDIENCE = {
+  "@type": "MedicalAudience",
+  audienceType: "Patient",
+};
+
 function websiteNode(): Node {
   return {
     "@type": "WebSite",
@@ -48,6 +173,7 @@ function organizationNode(): Node {
     "@id": IDS.organization,
     name: site.brand,
     url: `${SITE_URL}/`,
+    description: `${site.brand}, the cardiology practice of ${site.person.name} in ${site.address.city}, ${site.address.region}, India.`,
     logo: LOGO,
     founder: { "@id": IDS.physician },
     sameAs: PROFILES,
@@ -108,6 +234,9 @@ function clinicNode(full: boolean): Node {
     address: postalAddress(),
     geo: geo(),
     medicalSpecialty: "Cardiovascular",
+    priceRange: PRICE_RANGE,
+    paymentAccepted: PAYMENT_ACCEPTED,
+    currenciesAccepted: CURRENCIES,
   };
   if (!full) return base as Node;
   const country = {
@@ -121,6 +250,44 @@ function clinicNode(full: boolean): Node {
     containedInPlace: country,
   };
   base.email = site.email;
+  // Directory listings carry these brand spellings (Doczone, Zospital).
+  base.alternateName = ["Chirag Heart Clinic", "Chirag Care"];
+  // Amenities of the host facility the clinic operates inside
+  // (aarogyahospitalraipur.com).
+  base.amenityFeature = [
+    {
+      "@type": "LocationFeatureSpecification",
+      name: "In-house pharmacy",
+      value: true,
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      name: "Integrated diagnostics",
+      value: true,
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      name: "24×7 cardiac emergency care",
+      value: true,
+    },
+  ];
+  base.photos = [
+    {
+      "@type": "Photograph",
+      contentUrl: abs("/images/hospital.jpg"),
+      name: "Aarogya Hospital, Shankar Nagar — Chirag Heart Care's building",
+    },
+    {
+      "@type": "Photograph",
+      contentUrl: abs("/images/reception.jpg"),
+      name: "Clinic reception",
+    },
+    {
+      "@type": "Photograph",
+      contentUrl: abs("/images/consult.jpg"),
+      name: "Consultation room",
+    },
+  ];
   base.areaServed = [
     ...site.areasServed
       .filter((t) => t !== site.address.region)
@@ -136,15 +303,34 @@ function clinicNode(full: boolean): Node {
     },
   ];
   base.sameAs = PROFILES;
+  if (MAPS_CID) base.hasMap = MAPS_CID;
   base.founder = { "@id": IDS.physician };
   base.employee = { "@id": IDS.physician };
+  base.parentOrganization = { "@id": IDS.organization };
   base.availableService = serviceList();
+  base.openingHoursSpecification = OPD_SPEC;
+  base.isAcceptingNewPatients = true;
+  base.knowsLanguage = [...site.person.knownLanguages];
+  base.availableLanguage = [...site.person.knownLanguages];
   base.contactPoint = {
     "@type": "ContactPoint",
     telephone: site.phone.e164,
     contactType: "appointments",
     availableLanguage: [...site.person.knownLanguages],
     url: `https://wa.me/${site.whatsapp}`,
+  };
+  // The /book/ flow builds a WhatsApp appointment request.
+  base.potentialAction = {
+    "@type": "ReserveAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: abs("/book/"),
+      actionPlatform: [
+        "http://schema.org/DesktopWebPlatform",
+        "http://schema.org/MobileWebPlatform",
+      ],
+    },
+    result: { "@type": "Reservation", name: "Appointment request" },
   };
   return base as Node;
 }
@@ -162,6 +348,7 @@ function physicianNode(full: boolean): Node {
     worksFor: { "@id": IDS.clinic },
     address: postalAddress(),
     telephone: site.phone.e164,
+    priceRange: PRICE_RANGE,
   };
   if (!full) return base as Node;
   base.alternateName = (site.localWords["heart specialist"] ?? "")
@@ -186,7 +373,27 @@ function physicianNode(full: boolean): Node {
     });
   base.award = [...site.person.awards];
   base.knowsAbout = [...site.person.knowsAbout];
-  base.sameAs = PROFILES;
+  base.honorificSuffix = site.person.qualifications;
+  base.knowsLanguage = [...site.person.knownLanguages];
+  base.hospitalAffiliation = AFFILIATIONS;
+  base.openingHoursSpecification = OPD_SPEC;
+  base.identifier = [
+    {
+      "@type": "PropertyValue",
+      propertyID: "ORCID",
+      value: ORCID_URL,
+    },
+    ...(site.person.registration.includes("[CONFIRM")
+      ? []
+      : [
+          {
+            "@type": "PropertyValue",
+            propertyID: "Medical Council Registration",
+            value: site.person.registration,
+          },
+        ]),
+  ];
+  base.sameAs = [...PROFILES, ...PHYSICIAN_SAMEAS, ...REGISTRY_SAMEAS];
   return base as Node;
 }
 
@@ -251,11 +458,29 @@ function pageNode(p: ContentPage): Node {
     };
   }
 
-  if (t === "test" || t === "treatment" || t === "procedure") {
+  const isMedicalPage =
+    t === "test" || t === "treatment" || t === "procedure" || t === "post";
+  if (isMedicalPage) {
+    node.headline = p.fm.h1;
+    node.image = abs(p.fm.ogImage);
+    node.author = { "@id": IDS.physician };
+    node.publisher = { "@id": IDS.organization };
+    node.dateModified = p.fm.lastReviewed;
+    node.medicalAudience = PATIENT_AUDIENCE;
     node.audience = { "@type": "Patient" };
+    node.breadcrumb = { "@id": `${abs(p.url)}#breadcrumb` };
+    // Every guide page opens with the "In one minute" quick-answer section.
+    node.speakable = {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["#minute"],
+    };
+  }
+
+  if (t === "test" || t === "treatment" || t === "procedure") {
     node.specialty = "Cardiovascular";
+    const isCondition = CONDITION_PAGES.has(p.url);
     node.about = {
-      "@type": PROCEDURE_TYPES[t],
+      "@type": isCondition ? "MedicalCondition" : PROCEDURE_TYPES[t],
       name: procedureName(p.fm.seoTitleBase),
       "@id": `${abs(p.url)}#procedure`,
     };
@@ -303,16 +528,61 @@ function localNames(url: string): string[] {
 
 function procedureNode(p: ContentPage): Node {
   const alt = localNames(p.url);
-  return {
-    "@type": PROCEDURE_TYPES[p.fm.type],
+  const isCondition = CONDITION_PAGES.has(p.url);
+  const node: Record<string, unknown> = {
+    "@type": isCondition ? "MedicalCondition" : PROCEDURE_TYPES[p.fm.type],
     "@id": `${abs(p.url)}#procedure`,
     name: procedureName(p.fm.seoTitleBase),
     ...(alt.length ? { alternateName: alt } : {}),
     url: abs(p.url),
     description: p.fm.description,
-    relevantSpecialty: "Cardiovascular",
-    provider: { "@id": IDS.physician },
+    ...(isCondition
+      ? {}
+      : {
+          relevantSpecialty: "Cardiovascular",
+          provider: { "@id": IDS.physician },
+        }),
+  };
+  if (WIKIPEDIA[p.url]) node.sameAs = WIKIPEDIA[p.url];
+  if (ICD10[p.url]) {
+    node.code = {
+      "@type": "MedicalCode",
+      codeValue: ICD10[p.url],
+      codingSystem: "ICD-10",
+    };
+  }
+  return node as Node;
+}
+
+/** The care offered on a medical page, linked back to the clinic. */
+function serviceNode(p: ContentPage): Node {
+  return {
+    "@type": "Service",
+    "@id": `${abs(p.url)}#service`,
+    name: p.fm.seoTitleBase,
+    serviceType: procedureName(p.fm.seoTitleBase),
+    provider: { "@id": IDS.clinic },
+    areaServed: { "@type": "City", name: site.address.city },
   } as Node;
+}
+
+/** ScholarlyArticle nodes for the doctor's publications (emitted on /about/). */
+function scholarlyArticleNodes(): Node[] {
+  return PUBLICATIONS.map((pub) => ({
+    "@type": "ScholarlyArticle",
+    "@id": `${abs("/about/")}#${pub.doi.split("/").pop()}`,
+    headline: pub.title,
+    author: pub.authors.split(",").map((a) => {
+      const name = a.trim();
+      return name === "Chirag Agrawal"
+        ? { "@id": IDS.physician }
+        : { "@type": "Person", name };
+    }),
+    isPartOf: { "@type": "Periodical", name: pub.journal },
+    datePublished: pub.datePublished,
+    url: pub.doi,
+    sameAs: pub.doi,
+  }));
 }
 
 function articleNode(p: ContentPage): Node {
@@ -398,6 +668,8 @@ export function buildGraph(p: ContentPage): Graph {
     clinicNode(t === "home" || t === "contact"),
     physicianNode(t === "home" || t === "doctor"),
     isMedical ? procedureNode(p) : null,
+    isMedical ? serviceNode(p) : null,
+    ...(t === "doctor" ? scholarlyArticleNodes() : []),
     t === "post" ? articleNode(p) : null,
     faqNode(p),
     breadcrumbNode(p),
