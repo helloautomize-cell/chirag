@@ -1650,7 +1650,7 @@ a.cc:hover .cgo-r {
 footer.ft {
   background: var(--night);
   color: #9cc7c2;
-  padding-top: 110px;
+  padding-top: 72px;
   overflow: hidden;
   position: relative;
 }
@@ -1658,8 +1658,8 @@ footer.ft {
   font-family: var(--display);
   font-weight: 700;
   letter-spacing: -0.05em;
-  font-size: clamp(56px, 11vw, 180px);
-  line-height: 0.88;
+  font-size: clamp(44px, 8vw, 120px);
+  line-height: 0.9;
   color: #fff;
 }
 .bigline .it {
@@ -1668,9 +1668,9 @@ footer.ft {
 }
 .fcols {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr;
-  gap: 36px;
-  margin-top: 80px;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr 1.1fr;
+  gap: 28px;
+  margin-top: 48px;
   font-size: 15px;
 }
 .fcols h4,
@@ -1688,7 +1688,7 @@ footer.ft {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 8px;
+  gap: 6px;
 }
 .fcols a {
   text-decoration: none;
@@ -1719,8 +1719,8 @@ footer.ft {
   gap: 16px;
   flex-wrap: wrap;
   border-top: 1px solid rgba(156, 199, 194, 0.2);
-  margin-top: 70px;
-  padding-block: 18px calc(18px + env(safe-area-inset-bottom, 0px));
+  margin-top: 40px;
+  padding-block: 16px calc(16px + env(safe-area-inset-bottom, 0px));
   font-size: 14px;
 }
 .fbar a {
@@ -1738,8 +1738,13 @@ footer.ft {
   .fcols {
     grid-template-columns: 1fr 1fr;
   }
-  .fcols > div:first-child {
+  .fcols > div:first-child,
+  .fcols > .fpat {
     grid-column: 1/-1;
+  }
+  .fpat ul {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
   }
   footer.ft {
     padding-bottom: 80px;
@@ -1747,7 +1752,7 @@ footer.ft {
 }
 @media (max-width: 560px) {
   .fcols {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -2630,7 +2635,6 @@ body.menu-open .top .brand .c {
   animation: shin 0.5s var(--ease) both;
   display: flex;
   flex-direction: column;
-  min-height: 100%;
 }
 @keyframes shin {
   from {
@@ -2697,7 +2701,7 @@ body.menu-open .top .brand .c {
   gap: 8px;
 }
 .msfoot {
-  margin-top: auto;
+  margin-top: 28px;
   padding-top: 18px;
   position: sticky;
   bottom: 0;
@@ -2741,6 +2745,14 @@ body.menu-open {
 }
 body.menu-open .top {
   background: rgba(251, 247, 242, 0.96);
+}
+/* .mbar (z-85) would float over the sheet and cover its footer — slide away */
+body.menu-open .mbar.show {
+  transform: translateY(110%);
+}
+/* the sheet reserves the utility bar's height only while it is visible */
+html.ub-off .msheet {
+  padding-top: calc(84px + env(safe-area-inset-top, 0px));
 }
 
 /* ---- cookie banner ---- */
