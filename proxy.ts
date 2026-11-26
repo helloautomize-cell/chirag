@@ -3,8 +3,8 @@ import { SITE_URL } from "@/lib/seo/url";
 
 /**
  * Request-time routing (Next 16 "proxy", formerly middleware):
- * 1. Production only: 308 everything not on the canonical host
- *    (vercel.app, www vs non-www) to SITE_URL.
+ * 1. Production only: 308 non-Vercel hosts that are not the canonical
+ *    host (www vs non-www) to SITE_URL. *.vercel.app serves directly.
  * 2. 410 Gone for old WordPress paths, with X-Robots-Tag: noindex so
  *    Google drops them quickly.
  * 3. /<page path>.md -> the markdown mirror route handler.
@@ -32,7 +32,11 @@ export function proxy(request: NextRequest): NextResponse {
   if (process.env.VERCEL_ENV === "production") {
     const canonical = new URL(SITE_URL).host;
     const host = request.headers.get("host") ?? "";
-    if (host && host !== canonical) {
+    // Vercel system domains (*.vercel.app) serve directly; the canonical
+    // redirect only applies once the real domain is attached, and a custom
+    // host can't reach this deployment before that anyway.
+    const isVercelHost = host.endsWith(".vercel.app");
+    if (host && host !== canonical && !isVercelHost) {
       const url = request.nextUrl.clone();
       url.host = canonical;
       url.port = "";
