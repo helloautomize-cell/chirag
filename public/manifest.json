@@ -1,0 +1,12 @@
+{
+  "name": "Chirag Heart Care - Dr. Chirag Agrawal, Cardiologist in Raipur",
+  "short_name": "Chirag Heart Care",
+  "description": "Dr. Chirag Agrawal, interventional cardiologist in Raipur. Heart tests, treatment and follow-up care, explained in plain words.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F4F0",
+  "theme_color": "#A80C12",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

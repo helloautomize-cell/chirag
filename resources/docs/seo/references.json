@@ -1,0 +1,128 @@
+{
+  "comment": "Citation and table configuration for public pages.",
+  "shared": {
+    "who": { "name": "WHO - Cardiovascular diseases fact sheet", "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)" },
+    "esc": { "name": "European Society of Cardiology - Guidelines", "url": "https://www.escardio.org/Guidelines" },
+    "acc": { "name": "American College of Cardiology - Guidelines and clinical documents", "url": "https://www.acc.org/guidelines" },
+    "aha": { "name": "American Heart Association - Guidelines and statements", "url": "https://professional.heart.org/en/guidelines-and-statements" },
+    "icmr": { "name": "ICMR - Indian Council of Medical Research", "url": "https://www.icmr.gov.in/" },
+    "csi": { "name": "Cardiological Society of India", "url": "https://www.csi.org.in/" },
+    "nice-htn": { "name": "NICE NG136 - Hypertension in adults", "url": "https://www.nice.org.uk/guidance/ng136" },
+    "esc-htn": { "name": "ESC/ESH - Guidelines for the management of arterial hypertension", "url": "https://academic.oup.com/eurheartj/article/39/33/3021/5079119" },
+    "nice-lipids": { "name": "NICE NG238 - Cardiovascular disease: risk assessment and reduction, including lipid modification", "url": "https://www.nice.org.uk/guidance/ng238" },
+    "esc-echo": { "name": "EACVI/ESC - Echocardiography guidelines and recommendations", "url": "https://www.escardio.org/Guidelines" },
+    "esc-hf": { "name": "ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure", "url": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045" },
+    "nmc": { "name": "National Medical Commission - Indian Medical Register", "url": "https://www.nmc.org.in/information-desk/indian-medical-register/" },
+    "pci": { "name": "NICE NG185 - Stable angina: assessment and investigations", "url": "https://www.nice.org.uk/guidance/cg95" }
+  },
+  "pages": {
+    "/tests/": {
+      "tables": [
+        {
+          "id": "compare-tests",
+          "kicker": "Choosing between tests",
+          "h2": "ECG, Holter or 24-hour BP: which one catches what.",
+          "caption": "The three tests record different things over different lengths of time.",
+          "head": ["", "ECG", "Holter monitor", "24-hour BP"],
+          "rows": [
+            ["How long it records", "Under a minute", "24 to 48 hours", "A full day and night"],
+            ["What it measures", "Heart rhythm and electrical changes", "Every heartbeat through the day", "Blood pressure through a normal day"],
+            ["Best at catching", "Rhythm problems and strain, while recording", "Palpitations and rhythms that come and go", "Masked or night-time high blood pressure"],
+            ["What you do", "Lie still on a couch", "Wear a small recorder and go about your day", "Wear an automatic cuff and go about your day"]
+          ]
+        }
+      ]
+    },
+    "/tests/ecg/": {
+      "refs": ["acc", "aha", "csi"]
+    },
+    "/tests/2d-echo/": {
+      "refs": ["esc-echo", "csi"],
+      "tables": [
+        {
+          "id": "compare-echo",
+          "kicker": "Echo or Doppler",
+          "h2": "2D echo and Color Doppler: pictures vs flow.",
+          "caption": "A Doppler study uses the same ultrasound probe but answers a different question.",
+          "head": ["", "2D echo", "Color Doppler"],
+          "rows": [
+            ["What it shows", "The heart's chambers, valves and pumping", "The direction and speed of blood flow"],
+            ["Where", "The heart", "The heart, and arteries and veins of the neck and legs"],
+            ["Answers", "How strongly the heart pumps; whether valves leak or narrow", "Whether flow is blocked, reversed or abnormal"],
+            ["Preparation", "None", "None"]
+          ]
+        }
+      ]
+    },
+    "/tests/treadmill-test-tmt/": {
+      "refs": ["acc", "csi"]
+    },
+    "/tests/24-hour-bp-monitoring/": {
+      "refs": ["nice-htn", "esc-htn"]
+    },
+    "/tests/holter-monitoring/": {
+      "refs": ["aha", "csi"]
+    },
+    "/tests/color-doppler/": {
+      "refs": ["esc-echo", "aha"]
+    },
+    "/tests/coronary-risk-check/": {
+      "refs": ["nice-lipids", "who"]
+    },
+    "/treatments/high-blood-pressure/": {
+      "refs": ["nice-htn", "esc-htn", "who"]
+    },
+    "/treatments/cholesterol/": {
+      "refs": ["nice-lipids", "who"]
+    },
+    "/treatments/prevention-plan/": {
+      "refs": ["who", "icmr"]
+    },
+    "/treatments/heart-failure/": {
+      "refs": ["esc-hf", "csi"]
+    },
+    "/treatments/coronary-angiography/": {
+      "refs": ["pci", "csi"],
+      "tables": [
+        {
+          "id": "compare-angio",
+          "kicker": "Angiography or angioplasty",
+          "h2": "Seeing the arteries vs opening them.",
+          "caption": "Angiography is the map; angioplasty is the repair. Often the second follows the first in the same sitting.",
+          "head": ["", "Coronary angiography", "Angioplasty and stents"],
+          "rows": [
+            ["What it is", "A dye study that shows where arteries are narrowed", "Opening a narrowed artery with a balloon and stent"],
+            ["Purpose", "Diagnosis: shows exactly where and how narrow", "Treatment: restores blood flow"],
+            ["Entry point", "Usually the wrist artery", "Usually the wrist artery"],
+            ["What you feel", "A warm flush as the dye goes in", "Usually painless; mild chest pressure possible"],
+            ["Going home", "Same day, once the wrist settles", "Same day or the next day, depending on the case"]
+          ]
+        }
+      ]
+    },
+    "/treatments/angioplasty-and-stents/": {
+      "refs": ["pci", "csi"]
+    },
+    "/treatments/pacemaker/": {
+      "refs": ["esc", "csi"]
+    },
+    "/treatments/valve-disease/": {
+      "refs": ["esc", "csi"]
+    },
+    "/treatments/structural-heart/": {
+      "refs": ["esc", "csi"]
+    },
+    "/treatments/congenital-heart-disease/": {
+      "refs": ["esc", "csi"]
+    },
+    "/health-library/ecg-test-guide/": {
+      "refs": ["acc", "aha", "csi"]
+    },
+    "/health-library/blood-pressure-numbers/": {
+      "refs": ["nice-htn", "esc-htn", "who"]
+    },
+    "/health-library/how-to-choose-a-cardiologist/": {
+      "refs": ["nmc", "csi"]
+    }
+  }
+}

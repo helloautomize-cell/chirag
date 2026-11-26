@@ -1,0 +1,180 @@
+---
+title: "Heart Health Library | Chirag Heart Care"
+seoTitleBase: "Heart Health Library"
+h1: "Read, then decide."
+url: "/health-library/"
+type: "hub"
+description: "Doctor-reviewed guides on ECGs, blood pressure numbers and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
+redirectFrom: ["/blog/", "/category/uncategorized/"]
+ogImage: "/images/d-library.jpg"
+reviewer: "Dr. Chirag Agrawal"
+lastReviewed: "2026-11-25"
+previewFile: "preview/library.html"
+wordCount: 1531
+---
+
+Heart library
+
+# Read, then decide.
+
+Articles from Dr. Chirag and a full guide to every test and treatment, in one place. Search for a word you saw on a report, or browse by topic.
+
+Articles
+
+## From the doctor's desk.
+
+Short reads on questions patients ask most.
+
+All 3 Heart tests 1 Blood pressure 1 Choosing a doctor 1
+
+[LatestBlood pressure
+
+### How to read your blood pressure numbers: what is normal, what is not
+
+A normal blood pressure reading is below 120/80 mmHg. The top number (systolic) is the pressure when your heart beats, and the bottom number (diastolic) is the pressure between...
+
+10 September 2026 4 min read](/health-library/blood-pressure-numbers/) [Choosing a doctor
+
+### How to choose a cardiologist in Raipur
+
+The right cardiologist for you holds a DM in Cardiology, has hands-on experience with your condition (such as high blood pressure, rhythm problems or blockages), and works from a...
+
+10 September 2026 3 min read](/health-library/how-to-choose-a-cardiologist/) [Heart tests
+
+### What is an ECG test? Everything you need to know
+
+Your heart rarely complains loudly. If you have chest pain, an irregular heartbeat or breathlessness, your doctor may ask for an ECG test.
+
+13 April 2026 3 min read](/health-library/ecg-test-guide/)
+
+Nothing matches that yet. [Ask Dr. Chirag on WhatsApp](#) and it may become the next article.
+
+Guides
+
+## Every test and treatment.
+
+17 guides, each reviewed by Dr. Chirag, with what happens, how to prepare and what comes after.
+
+[Heart test **24-hour BP**](/tests/24-hour-bp-monitoring/) [Heart test **2D Echo**](/tests/2d-echo/) [Heart test **Color Doppler**](/tests/color-doppler/) [Heart test **ECG**](/tests/ecg/) [Heart test **Holter**](/tests/holter-monitoring/) [Heart test **Risk check**](/tests/coronary-risk-check/) [Heart test **TMT**](/tests/treadmill-test-tmt/) [The cath lab **Angioplasty and stents**](/treatments/angioplasty-and-stents/) [Everyday care **Cholesterol care**](/treatments/cholesterol/) [Valves and structure **Congenital heart disease**](/treatments/congenital-heart-disease/) [The cath lab **Coronary angiography**](/treatments/coronary-angiography/) [Everyday care **Heart failure care**](/treatments/heart-failure/) [Everyday care **High blood pressure**](/treatments/high-blood-pressure/) [The cath lab **Pacemaker**](/treatments/pacemaker/) [Everyday care **Prevention plan**](/treatments/prevention-plan/) [Valves and structure **Structural heart care**](/treatments/structural-heart/) [Valves and structure **Valve disease**](/treatments/valve-disease/)
+
+Start here
+
+## Reading your heart reports.
+
+Most patients see their reports before they see the doctor. This short guide explains what the common reports contain, so the numbers make sense before your visit.
+
+![Dr. Chirag Agrawal writing notes for patients](/images/d-library.jpg)
+
+“A report is a starting point for a conversation, not a verdict.”
+
+**Dr. Chirag Agrawal** Interventional cardiologist
+
+### Your ECG report
+
+The top of an ECG printout often has a computer-generated line, such as "sinus rhythm" or "abnormal ECG". This automatic reading is a starting point only, and it is wrong surprisingly often in both directions. The doctor reads the tracing itself.
+
+Look for the heart rate (normally 60 to 100 beats a minute at rest) and the rhythm. "Sinus rhythm" means the beat starts from the heart's natural pacemaker, which is normal. Everything else should be discussed with your cardiologist, ideally with older ECGs for comparison.
+
+### Your echo report
+
+The most important single number is usually the ejection fraction (EF), normally about 55 to 70 percent. The report then describes the size of the chambers, the thickness of the walls, how each wall moves and how each valve works.
+
+Words like "trivial" or "mild" regurgitation are common and often harmless. "Moderate" or "severe" findings, a low EF or "RWMA" (a wall that moves poorly) need a discussion with your doctor.
+
+### Your lipid profile
+
+The report lists total cholesterol, LDL, HDL and triglycerides. The "normal range" printed beside each value is the same for everyone, but the right target depends on your risk.
+
+Someone who has had a heart attack or has diabetes usually needs a much lower LDL than the printed range suggests. Bring the report to your visit rather than judging it on your own.
+
+### Your treadmill test report
+
+The report states how long you walked, the highest heart rate and blood pressure reached, any symptoms, and whether the ECG changed. It ends with a conclusion such as "negative", "positive" or "inconclusive" for reversible ischaemia (reduced blood supply on effort).
+
+A positive result is not a diagnosis of a blocked artery on its own. It is weighed together with your symptoms and risk factors.
+
+### Your blood pressure readings
+
+Home readings of 135/85 or above, averaged over several days, suggest high blood pressure. A 24-hour report gives separate day, night and overall averages and shows whether pressure dips normally at night.
+
+Bring your home log to every visit. A list of readings with dates is far more useful than one number remembered from the morning.
+
+### When to call rather than wait
+
+If a report shows something that worries you and you also have symptoms such as chest pain, breathlessness, fainting or a racing heartbeat, do not wait for the next appointment. Contact the clinic, and in an emergency call 108 or 112.
+
+If you feel well, send a photo of the report on WhatsApp or bring it to your next visit.
+
+### Your Holter report
+
+A Holter report lists the slowest, fastest and average heart rates over the recording, the number of extra beats from the upper and lower chambers, and any runs of fast or slow rhythm or pauses. It usually includes strips printed at the moments you marked in your diary.
+
+A few hundred extra beats a day is common and usually harmless. What matters is whether the findings match your symptoms and whether any dangerous rhythm appears. The doctor reads the numbers together with your echo and history.
+
+### Your Doppler report
+
+A carotid Doppler report describes plaque in the neck arteries and grades any narrowing as a percentage. A leg arterial Doppler describes the flow pattern in each artery, and a venous Doppler states whether a clot is present.
+
+Mild plaque in the neck is common with age but still signals that cholesterol and blood pressure deserve attention. A narrowing above 50 to 70 percent, or a clot in a leg vein, needs prompt discussion.
+
+### Sugar and kidney tests
+
+HbA1c reflects average blood sugar over about three months. Below 5.7 percent is normal, 5.7 to 6.4 percent is prediabetes, and 6.5 percent or more suggests diabetes. Fasting sugar under 100 mg/dL is normal.
+
+Creatinine and eGFR show how well the kidneys filter blood. They matter for heart care because many heart medicines and the dye used in angiograms depend on kidney function. Potassium and sodium levels are also checked when you take certain blood pressure and heart failure medicines.
+
+### Your angiogram report
+
+An angiogram report names each coronary artery, usually the left main, LAD, circumflex and right coronary artery, and describes any narrowing as a percentage, along with where in the artery it sits. It may mention calcium, clots or collaterals (small natural bypass vessels).
+
+The report ends with a plan: medical management, angioplasty or bypass surgery. Keep the CD or digital images safe; another doctor will often want to see the pictures, not just the words.
+
+### Your discharge summary
+
+After any hospital stay, the discharge summary is the most important document you will receive. It lists the diagnosis, what was done, the results of key tests, the medicines at discharge with doses, and the follow-up plan.
+
+Check that you understand every medicine on the list and how long to take it. Keep a copy at home and a photo on your phone.
+
+### Keeping your reports organised
+
+Use one folder for all heart reports, in date order, with the newest on top. A simple habit, such as photographing every report on the day you receive it and saving it in one album, makes every future visit easier.
+
+When you visit any doctor, bring the folder. When you message the clinic, send clear, well-lit photos of the full page, including the date.
+
+### Reading a prescription
+
+Your prescription lists each medicine with its strength, how many times a day to take it and for how long. "OD" means once daily, "BD" twice daily, "TDS" three times and "HS" at bedtime. "SOS" means only when needed.
+
+Check that the names on your medicine strips match the prescription, since brand names can differ. If in doubt, ask the pharmacist or send a photo to the clinic.
+
+### Ask before you search
+
+Searching online for a word on your report can lead to frightening stories that do not apply to you. Many findings that sound serious are common and harmless.
+
+Note the word, then ask your doctor what it means for you. The articles in this library are written to help you prepare that conversation, not replace it.
+
+### How these articles are written
+
+Every article is written in plain language and reviewed by Dr. Chirag Agrawal before it is published. Facts are checked against current guidelines and updated when advice changes.
+
+Read the editorial policy to see how topics are chosen and how corrections are handled. If you spot something unclear, tell us on WhatsApp.
+
+### Questions to bring to your visit
+
+Before your appointment, write down three questions: what the report shows, what it means for you, and what happens next. Add any symptoms you have noticed since the test.
+
+Bring the original reports, not only photos, since some details are easier to read on paper.
+
+Did not find your answer?
+
+## Ask it directly.
+
+Book a visit, or send your question with a photo of your report on WhatsApp.
+
+[Book a visit](/book/) [Common questions](/faq/)
+
+Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+
+![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
+
+Raipur · Bhilai · Kharsia
