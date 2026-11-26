@@ -91,9 +91,9 @@ export default function SiteFooter() {
                 <Link href="/health-library/">Health library</Link>
               </li>
             </ul>
-            <p className="fth" style={{ marginTop: 26 }}>
-              Patient information
-            </p>
+          </div>
+          <div className="fpat">
+            <p className="fth">Patient information</p>
             <ul>
               <li>
                 <Link href="/privacy-policy/">Privacy policy</Link>

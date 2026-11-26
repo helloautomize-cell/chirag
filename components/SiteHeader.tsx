@@ -16,7 +16,7 @@ import { useOpdText } from "@/lib/useOpdStatus";
  *  - home keeps the light pill nav from the start (.top.home)
  *  - Radix NavigationMenu gives hover/click open, Esc, arrow keys and
  *    outside-click close for free; the panel keeps the preview's .mgrid look
- *  - burger opens .msheet below 1180px with pinned book/emergency footer
+ *  - burger opens .msheet below 1180px with book/emergency footer
  */
 
 const HERO_SEL = "[data-hero],.ha";
@@ -97,6 +97,11 @@ export default function SiteHeader() {
   useEffect(() => {
     document.body.classList.toggle("menu-open", open);
     return () => document.body.classList.remove("menu-open");
+  }, [open]);
+
+  // collapse the Treatments accordion for the next open
+  useEffect(() => {
+    if (!open) document.querySelector(".mtr")?.removeAttribute("open");
   }, [open]);
 
   // close on Escape and on browser back/forward
