@@ -1,4 +1,5 @@
 import type { PreviewDoc } from "@/lib/preview";
+import RunPageScript from "./RunPageScript";
 
 // The preview's yellow pending-data chips never ship to production users.
 const CONFIRM_RE = /<span class="confirm">[^<]*<\/span>/g;
@@ -6,7 +7,7 @@ const CONFIRM_RE = /<span class="confirm">[^<]*<\/span>/g;
 /**
  * Renders one approved-preview page inside the app shell: svg defs + the
  * extracted <main> markup + the page's own style sheet (React hoists it
- * to <head>) + its page script, which runs once at hydration.
+ * to <head>) + its page script, which RunPageScript runs once per mount.
  */
 export default function PreviewPage({ doc }: { doc: PreviewDoc }) {
   const prod = process.env.NODE_ENV === "production";
@@ -24,9 +25,7 @@ export default function PreviewPage({ doc }: { doc: PreviewDoc }) {
         id="main"
         dangerouslySetInnerHTML={{ __html: doc.defs + html }}
       />
-      {script ? (
-        <script dangerouslySetInnerHTML={{ __html: script }} />
-      ) : null}
+      {script ? <RunPageScript url={doc.url} code={script} /> : null}
     </>
   );
 }

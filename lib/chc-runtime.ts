@@ -64,8 +64,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.rv,.rise,.strip,[data-count],.inview').forEach(function(el){
   if(reduce){el.classList.add('in');if(el.hasAttribute('data-count'))el.textContent=el.getAttribute('data-count')}
   else io.observe(el)});
-/* wa.me links carry their message in data-wa; href is a crawlable placeholder */
-document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
 /* faq accordions: opening one item closes the rest of its .qa/.gfaq block.
    capture phase catches details.toggle even where it does not bubble, and
    delegation covers faq markup injected later by any page script */
@@ -78,18 +76,9 @@ function live(){var s=status();document.querySelectorAll('[data-live]').forEach(
   if(s.open.length){var o=s.open[0];el.innerHTML='<i class="pip on"></i>Open now at '+o.p.n+', '+o.p.town+', until '+fmt(o.s[1])}
   else if(s.next){var n=s.next,when=n.day===0?'today':n.day===1?'tomorrow':n.date.toLocaleDateString('en-IN',{weekday:'long'});
     el.innerHTML='<i class="pip"></i>Next OPD '+when+' at '+fmt(n.s[0])+', '+n.p.n+(n.p.confirm?' <span class="confirm">CONFIRM</span>':'')}})}
-live();setInterval(live,60000);
-/* magnetic buttons */
-if(!reduce&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('.mag').forEach(function(b){
-  b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();
-    b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});
-  b.addEventListener('pointerleave',function(){b.style.transform=''})})}
+setInterval(live,60000);
 /* analytics events: gtag is present only after cookie consent */
 function placeOf(el){var s=el.closest('form')?'booking_form':el.closest('header')?'header':el.closest('footer')?'footer':el.closest('main,section');return s?(s.id||'page'):'page'}
-document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.addEventListener('click',function(){track('call_click',{placement:placeOf(a)})})});
-document.querySelectorAll('a[href*="google.com/maps"],a[href*="maps.app.goo.gl"]').forEach(function(a){a.addEventListener('click',function(){track('directions_click',{placement:placeOf(a)})})});
-document.querySelectorAll('a[href="/book/"],a[href="#book"]').forEach(function(a){a.addEventListener('click',function(){track('book_click',{placement:placeOf(a)})})});
-document.querySelectorAll('a[data-wa],a[href*="wa.me"]').forEach(function(a){a.addEventListener('click',function(){track('whatsapp_click',{placement:placeOf(a)})})});
 /* ---------- booking: M6 behaviour around the preview's live message ---------- */
 var BCTX=${bctxJs};
 var DAYN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -169,6 +158,28 @@ function bookInit(form){
       return [p.slice(0,i),decodeURIComponent(p.slice(i+1))]}).filter(function(x){return x[0]&&x[1]});
       if(l.length)showErrs(l)}}catch(e){}
 }
-var bf=document.getElementById('bform');if(bf)bookInit(bf);
+/* element bindings re-run on client-side navigation: the page's markup is
+   replaced per route, so wa links, trackers, magnetic buttons and the
+   booking form must be (re)bound. Guards make every bind idempotent. */
+function initPage(){
+  /* wa.me links carry their message in data-wa; href is a crawlable placeholder */
+  document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
+  live();
+  document.querySelectorAll('a[href^="tel:"]').forEach(function(a){if(a.__t)return;a.__t=1;
+    a.addEventListener('click',function(){track('call_click',{placement:placeOf(a)})})});
+  document.querySelectorAll('a[href*="google.com/maps"],a[href*="maps.app.goo.gl"]').forEach(function(a){if(a.__t)return;a.__t=1;
+    a.addEventListener('click',function(){track('directions_click',{placement:placeOf(a)})})});
+  document.querySelectorAll('a[href="/book/"],a[href="#book"]').forEach(function(a){if(a.__t)return;a.__t=1;
+    a.addEventListener('click',function(){track('book_click',{placement:placeOf(a)})})});
+  document.querySelectorAll('a[data-wa],a[href*="wa.me"]').forEach(function(a){if(a.__t)return;a.__t=1;
+    a.addEventListener('click',function(){track('whatsapp_click',{placement:placeOf(a)})})});
+  if(!reduce&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('.mag').forEach(function(b){if(b.__m)return;b.__m=1;
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();
+      b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});
+    b.addEventListener('pointerleave',function(){b.style.transform=''})})}
+  var bf=document.getElementById('bform');if(bf&&!bf.__i){bf.__i=1;bookInit(bf)}
+}
+initPage();
+document.addEventListener('chc:route',initPage);
 });
 })();`;
