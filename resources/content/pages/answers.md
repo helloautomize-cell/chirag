@@ -7,7 +7,7 @@ type: "hub"
 description: "Thirty of the questions patients ask most about blood pressure, cholesterol, heart failure, angioplasty, pacemakers and valves, answered in plain language by Dr. Chirag Agrawal."
 ogImage: "/images/s-prev.jpg"
 reviewer: "Dr. Chirag Agrawal"
-lastReviewed: "2026-11-26"
+lastReviewed: "2026-11-30"
 wordCount: 320
 ---
 

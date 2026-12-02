@@ -51,6 +51,10 @@ export const site = {
       },
     ] satisfies Education[],
     experienceYears: "6+",
+    /** Interim value from the best public information found (Nov 2026).
+     *  TO CONFIRM with the doctor: issuing council (Maharashtra or
+     *  Chhattisgarh) and the number. Used in schema `identifier`, llms files
+     *  and the home/about pages. */
     registration: "Maharashtra Medical Council registration no. 2019041239",
     languages: "Hindi, English",
     /** Languages confirmed for schema use (Chhattisgarhi stays out until confirmed). */
@@ -142,7 +146,7 @@ export const site = {
       sessions: [[900, 1080]],
     },
   ] satisfies (Opd & { daysConfirm: boolean })[],
-  areasServed: ["Raipur", "Bhilai", "Kharsia", "Chhattisgarh"],
+  areasServed: ["Raipur", "Bhilai", "Kharsia", "Raigarh", "Chhattisgarh"],
   localWords: {
     "heart attack": "dil ka daura (Hindi)",
     "high blood pressure": "high BP, uchch raktchaap (Hindi)",

@@ -12,8 +12,9 @@ secondaryKeywords: ["angioplasty at 75", "stent in old age", "angioplasty risk e
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-20"
+lastReviewed: "2026-11-20"
+datePublished: "2026-11-20"
 category: "Angioplasty and stents"
 ogImage: "/images/s-angio.jpg"
 wordCount: 1200

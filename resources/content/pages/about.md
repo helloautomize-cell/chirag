@@ -238,9 +238,9 @@ Many patients are referred by their family doctors and continue to see them betw
 
 ### Emergencies and the cath lab
 
-The Aarogya Hospital signboard lists 24x7 emergency services and a cath lab with interventional cardiac services. In a heart attack, a quick angiogram and angioplasty can save heart muscle, so time matters more than anything else.
+Dr. Chirag's clinic is an OPD. It does not run an emergency service. Planned angiography and angioplasty are done in the hospital's cath lab. In a heart attack, a quick angiogram and angioplasty can save heart muscle, so time matters more than anything else.
 
-If you have severe chest pain, call 108 or 112 straight away rather than waiting for an OPD appointment.
+If you have severe chest pain, call 108 (ambulance) or 112 straight away and go to the nearest hospital emergency department, rather than waiting for an OPD appointment.
 
 ### What a follow-up looks like
 

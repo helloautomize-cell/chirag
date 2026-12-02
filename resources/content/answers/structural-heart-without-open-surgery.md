@@ -12,15 +12,16 @@ secondaryKeywords: ["structural heart disease treatment", "device closure", "cat
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-30"
+lastReviewed: "2026-11-30"
+datePublished: "2026-11-30"
 category: "Structural heart disease"
 ogImage: "/images/s-valve.jpg"
 wordCount: 1162
 relatedPages: ["/treatments/congenital-heart-disease/", "/tests/2d-echo/", "/health-library/how-to-choose-a-cardiologist/"]
 cluster: "Valve, structural and congenital"
 nodeLevel: "L3"
-pillarPage: "/treatments/valve-disease/"
+pillarPage: "/treatments/structural-heart/"
 linksOut: ["/treatments/structural-heart/", "/treatments/valve-disease/", "valve-disease-medicine-or-surgery", "leaking-heart-valve", "congenital-heart-disease-adults", "/book/"]
 linksIn: ["leaking-heart-valve", "valve-disease-medicine-or-surgery", "congenital-heart-disease-adults"]
 faqs:

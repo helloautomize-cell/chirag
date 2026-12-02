@@ -12,8 +12,9 @@ secondaryKeywords: ["which doctor for high BP", "physician vs cardiologist", "BP
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-04"
+lastReviewed: "2026-11-04"
+datePublished: "2026-11-04"
 category: "High blood pressure"
 ogImage: "/images/s-bp.jpg"
 wordCount: 1246

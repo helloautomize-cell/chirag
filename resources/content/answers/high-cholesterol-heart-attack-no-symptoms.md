@@ -12,8 +12,9 @@ secondaryKeywords: ["silent heart disease", "cholesterol without symptoms", "pla
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-08"
+lastReviewed: "2026-11-08"
+datePublished: "2026-11-08"
 category: "Cholesterol"
 ogImage: "/images/s-lipid.jpg"
 wordCount: 1205

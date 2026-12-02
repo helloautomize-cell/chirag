@@ -31,12 +31,9 @@ const PROFILES = [
   (p) => p && !p.includes("[CONFIRM"),
 );
 
-/* Registry homepages that confirm the doctor's registration (site.person
-   carries the Maharashtra Medical Council number). */
-const REGISTRY_SAMEAS = [
-  "https://www.maharashtramedicalcouncil.org.in/",
-  "https://www.nmc.org.in/information-desk/indian-medical-register/",
-];
+/* Registry homepages are not profiles of the doctor, so they stay out of
+   sameAs. The registration number sits in `identifier` (still to be
+   confirmed with the doctor: council and number). */
 
 /* Public professional profiles — physician sameAs only, not clinic/org.
    ORCID 0009-0008-6836-7470 verified against the EHJ Case Reports paper. */
@@ -92,8 +89,20 @@ const AFFILIATIONS = [
   },
   ...site.opd
     .filter((o) => o.id !== "raipur")
-    .map((o) => ({ "@type": "Hospital", name: o.name })),
+    .map((o) => ({
+      "@type": "Hospital",
+      name: o.name,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: o.town,
+        addressRegion: site.address.region,
+        addressCountry: site.address.country,
+      },
+    })),
 ];
+
+/* Every town with an OPD (Raipur, Bhilai, Kharsia, Raigarh). */
+const OPD_TOWNS = Array.from(new Set(site.opd.map((o) => o.town)));
 
 /* Peer-reviewed publications verified via ORCID 0009-0008-6836-7470 —
    emitted as ScholarlyArticle nodes on /about/. */
@@ -252,26 +261,9 @@ function clinicNode(full: boolean): Node {
   base.email = site.email;
   // Directory listings carry these brand spellings (Doczone, Zospital).
   base.alternateName = ["Chirag Heart Clinic", "Chirag Care"];
-  // Amenities of the host facility the clinic operates inside
-  // (aarogyahospitalraipur.com). additionalProperty carries them because
-  // amenityFeature is only declared for LodgingBusiness/Accommodation.
-  base.additionalProperty = [
-    {
-      "@type": "PropertyValue",
-      name: "In-house pharmacy",
-      value: true,
-    },
-    {
-      "@type": "PropertyValue",
-      name: "Integrated diagnostics",
-      value: true,
-    },
-    {
-      "@type": "PropertyValue",
-      name: "24×7 cardiac emergency care",
-      value: true,
-    },
-  ];
+  // No amenity claims: the clinic runs an OPD only. It offers no emergency
+  // service, pharmacy or diagnostics of its own; in an emergency patients
+  // are told to call 108 or 112 (site.emergency).
   base.photos = [
     {
       "@type": "ImageObject",
@@ -290,9 +282,7 @@ function clinicNode(full: boolean): Node {
     },
   ];
   base.areaServed = [
-    ...site.areasServed
-      .filter((t) => t !== site.address.region)
-      .map((town) => ({
+    ...OPD_TOWNS.map((town) => ({
         "@type": "City",
         name: town,
         containedInPlace: state,
@@ -351,11 +341,6 @@ function physicianNode(full: boolean): Node {
     priceRange: PRICE_RANGE,
   };
   if (!full) return base as Node;
-  base.alternateName = (site.localWords["heart specialist"] ?? "")
-    .replace(/\s*\(Hindi\)\s*$/i, "")
-    .split(",")
-    .map((w) => w.trim())
-    .filter(Boolean);
   base.hasCredential = site.person.education.map((e) => ({
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "degree",
@@ -368,7 +353,13 @@ function physicianNode(full: boolean): Node {
       return {
         "@type": "CollegeOrUniversity",
         name: comma === -1 ? e.institution : e.institution.slice(0, comma).trim(),
-        address: comma === -1 ? undefined : e.institution.slice(comma + 1).trim(),
+        address:
+          comma === -1
+            ? undefined
+            : e.institution
+                .slice(comma + 1)
+                .replace(/\s*\(\d{4}\)\s*$/, "")
+                .trim(),
       };
     });
   base.award = [...site.person.awards];
@@ -393,7 +384,7 @@ function physicianNode(full: boolean): Node {
           },
         ]),
   ];
-  base.sameAs = [...PROFILES, ...PHYSICIAN_SAMEAS, ...REGISTRY_SAMEAS];
+  base.sameAs = [...PROFILES, ...PHYSICIAN_SAMEAS];
   return base as Node;
 }
 
@@ -469,11 +460,28 @@ function pageNode(p: ContentPage): Node {
     node.medicalAudience = PATIENT_AUDIENCE;
     node.audience = { "@type": "Patient" };
     node.breadcrumb = { "@id": `${abs(p.url)}#breadcrumb` };
-    // Every guide page opens with the "In one minute" quick-answer section.
+    // Test, treatment and answer pages open with the "#minute" quick-answer
+    // section; health-library guides open with the first block of #prose.
     node.speakable = {
       "@type": "SpeakableSpecification",
-      cssSelector: ["#minute"],
+      cssSelector: p.url.startsWith("/health-library/")
+        ? ["#prose > :first-child"]
+        : ["#minute"],
     };
+    if (p.datePublished) node.datePublished = p.datePublished;
+  }
+
+  if (t === "post" && p.url.startsWith("/answers/")) {
+    const pillar = p.fm.pillarPage ? entityFor(p.fm.pillarPage) : null;
+    const linked = bodyServiceLinks(p).filter((u) => u !== p.fm.pillarPage);
+    if (pillar) {
+      node.about = pillar;
+      node.significantLink = pillar.url;
+    }
+    const mentions = linked.map(entityFor).filter((e): e is Node => e !== null);
+    if (mentions.length) node.mentions = mentions;
+    const related = [...linked.map((u) => abs(u)), abs("/about/")];
+    node.relatedLink = related;
   }
 
   if (t === "test" || t === "treatment" || t === "procedure") {
@@ -487,47 +495,117 @@ function pageNode(p: ContentPage): Node {
     node.mainEntity = { "@id": `${abs(p.url)}#procedure` };
   }
 
-  const citations = referenceUrls(p.url);
+  const citations = citationsFor(p);
   if (citations.length) node.citation = citations;
 
   return node as Node;
 }
 
-/**
- * Local (Hindi) words patients use, mapped to the page where each belongs
- * (docs/seo/geo-aeo-plan.md section 1). They become `alternateName` on the
- * procedure node, and "dil ke doctor" sits on the physician for home/about.
- */
-const LOCAL_NAME_MAP: Record<string, string[]> = {
-  "/tests/ecg/": ["heart attack", "chest pain", "palpitations"],
-  "/tests/2d-echo/": ["breathlessness"],
-  "/tests/24-hour-bp-monitoring/": ["high blood pressure"],
-  "/tests/holter-monitoring/": ["palpitations"],
-  "/tests/coronary-risk-check/": ["cholesterol"],
-  "/treatments/high-blood-pressure/": ["high blood pressure"],
-  "/treatments/cholesterol/": ["cholesterol"],
-  "/treatments/heart-failure/": ["breathlessness"],
-  "/treatments/coronary-angiography/": ["heart attack", "chest pain"],
-  "/treatments/angioplasty-and-stents/": ["heart attack", "chest pain", "angioplasty"],
-  "/treatments/valve-disease/": ["breathlessness"],
-};
-
-/** "dil ka daura (Hindi)" -> "dil ka daura"; splits comma lists. */
-function localNames(url: string): string[] {
-  const keys = LOCAL_NAME_MAP[url];
-  if (!keys) return [];
-  const words = site.localWords as Record<string, string>;
-  return keys.flatMap((k: string) =>
-    (words[k] ?? "")
-      .replace(/\s*\(Hindi\)\s*$/i, "")
-      .split(",")
-      .map((w: string) => w.trim())
-      .filter(Boolean),
-  );
+/** Main entity of a test/treatment page, for answer pages to point at. */
+function entityFor(url: string): Node | null {
+  const q = allPages().find((x) => x.url === url);
+  if (!q || !PROCEDURE_TYPES[q.fm.type]) return null;
+  return {
+    "@type": CONDITION_PAGES.has(url) ? "MedicalCondition" : PROCEDURE_TYPES[q.fm.type],
+    "@id": `${abs(url)}#procedure`,
+    name: procedureName(q.fm.seoTitleBase),
+    url: abs(url),
+  } as Node;
 }
 
+/** Test and treatment pages an answer page links to in its body. */
+function bodyServiceLinks(p: ContentPage): string[] {
+  const out: string[] = [];
+  for (const m of p.markdown.matchAll(/\]\((\/(?:tests|treatments)\/[a-z0-9-]+\/)\)/g)) {
+    if (!out.includes(m[1])) out.push(m[1]);
+  }
+  return out;
+}
+
+/**
+ * Citations: references.json for the core pages; for answer pages, the
+ * numbered "## References" list that is visible on the page.
+ */
+function citationsFor(p: ContentPage): { "@type": string; name: string; url?: string }[] {
+  const fromFile = referenceUrls(p.url);
+  if (fromFile.length) return fromFile;
+  const section = p.markdown.split(/^## References\s*$/m)[1];
+  if (!section) return [];
+  const list = section.split(/^## /m)[0];
+  return list
+    .split("\n")
+    .map((l) => l.match(/^\d+\.\s+(.+)$/)?.[1]?.trim())
+    .filter((l): l is string => Boolean(l))
+    .map((l) => {
+      const url = l.match(/https?:\/\/\S+$/)?.[0];
+      const name = (url ? l.slice(0, -url.length) : l).trim().replace(/[.\s]+$/, "");
+      return { "@type": "CreativeWork", name, ...(url ? { url } : {}) };
+    });
+}
+
+/**
+ * Other names for each page's subject. Only true synonyms of the test,
+ * procedure or condition itself; symptom words (dil ka daura, seene mein
+ * dard, saans phoolna) are not names of a test or procedure, so they live in
+ * llms.txt and, for conditions, in signOrSymptom below.
+ */
+const ALT_NAMES: Record<string, string[]> = {
+  "/tests/ecg/": ["Electrocardiogram", "EKG"],
+  "/tests/2d-echo/": ["Echocardiogram", "Echo test", "2D echocardiography"],
+  "/tests/treadmill-test-tmt/": ["TMT", "Exercise stress test", "Exercise ECG"],
+  "/tests/24-hour-bp-monitoring/": ["ABPM", "Ambulatory blood pressure monitoring"],
+  "/tests/holter-monitoring/": ["Holter test", "24-hour ECG monitoring"],
+  "/tests/color-doppler/": ["Colour Doppler", "Doppler ultrasound"],
+  "/tests/coronary-risk-check/": ["Heart risk assessment", "Cardiovascular risk assessment"],
+  "/treatments/high-blood-pressure/": ["Hypertension", "High BP", "uchch raktchaap"],
+  "/treatments/cholesterol/": ["High cholesterol", "Dyslipidaemia"],
+  "/treatments/heart-failure/": ["Congestive heart failure", "Weak heart pumping"],
+  "/treatments/coronary-angiography/": ["Coronary angiogram", "Cardiac catheterisation"],
+  "/treatments/angioplasty-and-stents/": [
+    "Coronary angioplasty",
+    "PCI",
+    "Percutaneous coronary intervention",
+    "stent dalna",
+  ],
+  "/treatments/pacemaker/": ["Pacemaker implantation", "Permanent pacemaker"],
+  "/treatments/valve-disease/": ["Valvular heart disease", "Heart valve disease"],
+  "/treatments/structural-heart/": ["Structural heart intervention"],
+  "/treatments/congenital-heart-disease/": ["Congenital heart defect", "Hole in the heart"],
+};
+
+/** Symptoms the condition pages describe, with the words patients use. */
+const SYMPTOMS: Record<string, { name: string; alternateName?: string[] }[]> = {
+  "/treatments/heart-failure/": [
+    { name: "Breathlessness", alternateName: ["saans phoolna"] },
+    { name: "Swollen feet and ankles" },
+    { name: "Tiredness" },
+  ],
+  "/treatments/valve-disease/": [
+    { name: "Breathlessness", alternateName: ["saans phoolna"] },
+    { name: "Chest pain", alternateName: ["seene mein dard"] },
+    { name: "Palpitations", alternateName: ["dhadkan tez hona"] },
+  ],
+};
+
+/* Procedure type and body location, only where the page says so. */
+const PROCEDURE_DETAIL: Record<string, { procedureType?: string; bodyLocation: string }> = {
+  "/treatments/coronary-angiography/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Coronary arteries",
+  },
+  "/treatments/angioplasty-and-stents/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Coronary arteries",
+  },
+  "/treatments/structural-heart/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Heart",
+  },
+  "/treatments/pacemaker/": { bodyLocation: "Heart" },
+};
+
 function procedureNode(p: ContentPage): Node {
-  const alt = localNames(p.url);
+  const alt = ALT_NAMES[p.url] ?? [];
   const isCondition = CONDITION_PAGES.has(p.url);
   const node: Record<string, unknown> = {
     "@type": isCondition ? "MedicalCondition" : PROCEDURE_TYPES[p.fm.type],
@@ -541,6 +619,22 @@ function procedureNode(p: ContentPage): Node {
     ...(isCondition ? {} : { relevantSpecialty: "Cardiovascular" }),
   };
   if (WIKIPEDIA[p.url]) node.sameAs = WIKIPEDIA[p.url];
+  const detail = PROCEDURE_DETAIL[p.url];
+  if (detail && !isCondition) {
+    if (detail.procedureType) node.procedureType = detail.procedureType;
+    node.bodyLocation = detail.bodyLocation;
+  }
+  if (isCondition) {
+    node.associatedAnatomy = { "@type": "AnatomicalStructure", name: "Heart" };
+    const symptoms = SYMPTOMS[p.url];
+    if (symptoms) {
+      node.signOrSymptom = symptoms.map((s) => ({
+        "@type": "MedicalSignOrSymptom",
+        name: s.name,
+        ...(s.alternateName ? { alternateName: s.alternateName } : {}),
+      }));
+    }
+  }
   if (ICD10[p.url]) {
     node.code = {
       "@type": "MedicalCode",
@@ -559,7 +653,7 @@ function serviceNode(p: ContentPage): Node {
     name: p.fm.seoTitleBase,
     serviceType: procedureName(p.fm.seoTitleBase),
     provider: { "@id": IDS.clinic },
-    areaServed: { "@type": "City", name: site.address.city },
+    areaServed: OPD_TOWNS.map((town) => ({ "@type": "City", name: town })),
   } as Node;
 }
 
@@ -583,7 +677,7 @@ function scholarlyArticleNodes(): Node[] {
 }
 
 function articleNode(p: ContentPage): Node {
-  const citations = referenceUrls(p.url);
+  const citations = citationsFor(p);
   const node: Record<string, unknown> = {
     "@type": "BlogPosting",
     "@id": `${abs(p.url)}#article`,

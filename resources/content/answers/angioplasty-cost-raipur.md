@@ -12,8 +12,9 @@ secondaryKeywords: ["angiography cost Raipur", "stent price India", "angioplasty
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-19"
+lastReviewed: "2026-11-19"
+datePublished: "2026-11-19"
 category: "Angioplasty and stents"
 ogImage: "/images/s-angio.jpg"
 wordCount: 1206

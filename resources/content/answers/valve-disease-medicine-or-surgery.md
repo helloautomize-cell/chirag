@@ -12,8 +12,9 @@ secondaryKeywords: ["valve replacement vs repair", "aortic stenosis treatment", 
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-28"
+lastReviewed: "2026-11-28"
+datePublished: "2026-11-28"
 category: "Valve disease"
 ogImage: "/images/s-valve.jpg"
 wordCount: 1205

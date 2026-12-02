@@ -12,8 +12,9 @@ secondaryKeywords: ["second opinion angioplasty", "do I really need a stent", "m
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-21"
+lastReviewed: "2026-11-21"
+datePublished: "2026-11-21"
 category: "Angioplasty and stents"
 ogImage: "/images/s-angio.jpg"
 wordCount: 1180

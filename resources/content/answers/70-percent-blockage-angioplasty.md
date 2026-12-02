@@ -12,8 +12,9 @@ secondaryKeywords: ["70 blockage in heart artery", "is stent needed for 70 block
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-16"
+lastReviewed: "2026-11-16"
+datePublished: "2026-11-16"
 category: "Angioplasty and stents"
 ogImage: "/images/s-angio.jpg"
 wordCount: 1152

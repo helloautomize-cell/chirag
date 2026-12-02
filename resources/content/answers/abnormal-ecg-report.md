@@ -14,13 +14,14 @@ reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
 lastUpdated: "2026-11-26"
 lastReviewed: "2026-11-26"
+datePublished: "2026-11-26"
 category: "ECG findings"
 ogImage: "/images/s-pace.jpg"
 wordCount: 1145
 relatedPages: ["normal-ecg-but-risk-factors", "pacemaker-recovery-time", "/tests/2d-echo/"]
 cluster: "Rhythm and pacemaker"
 nodeLevel: "L3"
-pillarPage: "/treatments/pacemaker/"
+pillarPage: "/tests/ecg/"
 linksOut: ["/tests/ecg/", "/health-library/ecg-test-guide/", "slow-heartbeat-pacemaker", "/treatments/pacemaker/", "/tests/holter-monitoring/", "dizziness-fainting-irregular-heartbeat", "occasional-chest-discomfort", "/book/"]
 linksIn: ["normal-ecg-but-risk-factors", "occasional-chest-discomfort", "slow-heartbeat-pacemaker", "dizziness-fainting-irregular-heartbeat", "pacemaker-recovery-time"]
 faqs:

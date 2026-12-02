@@ -12,8 +12,9 @@ secondaryKeywords: ["diabetes heart check up", "sugar and cholesterol heart risk
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-09"
+lastReviewed: "2026-11-09"
+datePublished: "2026-11-09"
 category: "Preventive cardiology"
 ogImage: "/images/s-lipid.jpg"
 wordCount: 1138

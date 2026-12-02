@@ -12,8 +12,9 @@ secondaryKeywords: ["ECG normal but chest pain", "can ECG miss heart blockage", 
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-10"
+lastReviewed: "2026-11-10"
+datePublished: "2026-11-10"
 category: "Preventive cardiology"
 ogImage: "/images/s-lipid.jpg"
 wordCount: 1166

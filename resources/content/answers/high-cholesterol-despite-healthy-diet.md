@@ -12,8 +12,9 @@ secondaryKeywords: ["high cholesterol even after diet control", "cholesterol not
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-07"
+lastReviewed: "2026-11-07"
+datePublished: "2026-11-07"
 category: "Cholesterol"
 ogImage: "/images/s-lipid.jpg"
 wordCount: 1149

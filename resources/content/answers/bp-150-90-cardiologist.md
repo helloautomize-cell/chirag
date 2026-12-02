@@ -12,8 +12,9 @@ secondaryKeywords: ["150/90 BP is it high", "stage 2 hypertension", "BP 150 over
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-02"
+lastReviewed: "2026-11-02"
+datePublished: "2026-11-02"
 category: "High blood pressure"
 ogImage: "/images/s-bp.jpg"
 wordCount: 1237
