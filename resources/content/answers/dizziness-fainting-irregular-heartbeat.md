@@ -12,8 +12,9 @@ secondaryKeywords: ["fainting heart problem", "syncope causes", "irregular heart
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-24"
+lastReviewed: "2026-11-24"
+datePublished: "2026-11-24"
 category: "Heart rhythm"
 ogImage: "/images/s-pace.jpg"
 wordCount: 1134

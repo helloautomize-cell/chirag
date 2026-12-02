@@ -12,8 +12,9 @@ secondaryKeywords: ["heart failure life expectancy", "heart failure diet India",
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-14"
+lastReviewed: "2026-11-14"
+datePublished: "2026-11-14"
 category: "Heart failure"
 ogImage: "/images/s-hf.jpg"
 wordCount: 1115

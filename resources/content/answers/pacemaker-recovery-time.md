@@ -12,8 +12,9 @@ secondaryKeywords: ["pacemaker surgery recovery", "life after pacemaker", "pacem
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-25"
+lastReviewed: "2026-11-25"
+datePublished: "2026-11-25"
 category: "Pacemaker"
 ogImage: "/images/s-pace.jpg"
 wordCount: 1179

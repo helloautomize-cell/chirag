@@ -17,7 +17,7 @@ function registrationLine(): string {
 
 /** The strongest verifiable facts, one paragraph (llms.txt `>` + llms-full head). */
 function factsParagraph(): string {
-  return `${site.person.name} is an interventional cardiologist in ${site.address.city}, ${site.address.region}, India. He holds an MBBS with a gold medal and nine distinctions, an MD in Medicine with a gold medal, and a DM in Cardiology from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi. He has been in practice for more than 6 years and sees patients at Aarogya Hospital, Shankar Nagar, ${site.address.city}, at Sparsh Hospital, Bhilai, and at monthly OPDs in Kharsia.`;
+  return `${site.person.name} is an interventional cardiologist in ${site.address.city}, ${site.address.region}, India. He holds an MBBS with a gold medal and nine distinctions, an MD in Medicine with a gold medal, and a DM in Cardiology from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi. He has been in practice for more than 6 years and sees patients at Aarogya Hospital, Shankar Nagar, ${site.address.city}, at Sparsh Hospital, Bhilai, and at monthly OPDs in Kharsia and Raigarh.`;
 }
 
 function privateFactLines(): string[] {
@@ -68,7 +68,7 @@ export function llmsTxt(): string {
     "",
     `> ${factsParagraph()}`,
     `> ${site.reviewerLine}`,
-    `> ${registrationLine()} (Chhattisgarh Medical Council).`,
+    `> ${registrationLine()}.`,
     "",
     `Full content of every page in one file: ${SITE_URL}/llms-full.txt`,
     "",
@@ -78,7 +78,8 @@ export function llmsTxt(): string {
     `- Main OPD: ${site.address.hospital}, ${site.address.street}, ${site.address.city} ${site.address.postal}`,
     `- Phone and WhatsApp: ${site.phone.display}`,
     "- Booking: WhatsApp or phone. The website does not store booking requests.",
-    "- OPD: Raipur 11 am to 2 pm and 7 pm to 8 pm; Bhilai 3 pm to 5 pm; Kharsia second Sunday of the month",
+    "- OPD: Raipur (Aarogya Hospital) Monday to Saturday, 11 am to 2 pm and 7 pm to 8 pm; Bhilai (Sparsh Hospital) Monday to Saturday, 3 pm to 5 pm; Kharsia (Padmavati Hospital) second Sunday of the month, 11 am to 2 pm; Raigarh (Dr. R Patel's Urology and Multispeciality Hospital) second Sunday of the month, 3 pm to 6 pm",
+    "- The clinic is an OPD practice. It does not run an emergency service. In an emergency, call 108 (ambulance) or 112.",
     ...privateFactLines().map((l) => `- ${l}`),
     "- Emergency: call 108 or 112. Do not wait for an appointment with chest pain.",
     "",
@@ -98,7 +99,14 @@ export function llmsTxt(): string {
     ...sectionPages(["treatment", "procedure"]).map(pageEntry),
     "",
     "## Health library",
-    ...sectionPages(["post"]).map(pageEntry),
+    ...sectionPages(["post"])
+      .filter((p) => !p.url.startsWith("/answers/"))
+      .map(pageEntry),
+    "",
+    "## Patient answers (written and medically reviewed by Dr. Chirag Agrawal; one published each day, 1 to 30 November 2026)",
+    ...sectionPages(["post"])
+      .filter((p) => p.url.startsWith("/answers/"))
+      .map(pageEntry),
     "",
     "## About, visit and contact",
     ...aboutContact.map(pageEntry),
@@ -121,6 +129,7 @@ export function llmsFullTxt(): string {
       SEP,
       `${p.fm.type.toUpperCase()}: ${p.fm.seoTitleBase}`,
       abs(p.url),
+      ...(p.datePublished ? [`Published: ${p.datePublished}`] : []),
       `Last reviewed: ${p.fm.lastReviewed}`,
       "",
       p.text,

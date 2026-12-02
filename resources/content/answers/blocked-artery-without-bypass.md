@@ -12,8 +12,9 @@ secondaryKeywords: ["stent vs bypass", "heart blockage without surgery", "angiop
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-18"
+lastReviewed: "2026-11-18"
+datePublished: "2026-11-18"
 category: "Angioplasty and stents"
 ogImage: "/images/s-angio.jpg"
 wordCount: 1142

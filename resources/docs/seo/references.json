@@ -13,7 +13,8 @@
     "esc-echo": { "name": "EACVI/ESC - Echocardiography guidelines and recommendations", "url": "https://www.escardio.org/Guidelines" },
     "esc-hf": { "name": "ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure", "url": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045" },
     "nmc": { "name": "National Medical Commission - Indian Medical Register", "url": "https://www.nmc.org.in/information-desk/indian-medical-register/" },
-    "pci": { "name": "NICE NG185 - Stable angina: assessment and investigations", "url": "https://www.nice.org.uk/guidance/cg95" }
+    "pci": { "name": "NICE CG126 - Stable angina: management", "url": "https://www.nice.org.uk/guidance/cg126" },
+    "chestpain": { "name": "NICE CG95 - Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis", "url": "https://www.nice.org.uk/guidance/cg95" }
   },
   "pages": {
     "/tests/": {
@@ -82,7 +83,7 @@
       "refs": ["esc-hf", "csi"]
     },
     "/treatments/coronary-angiography/": {
-      "refs": ["pci", "csi"],
+      "refs": ["chestpain", "pci", "csi"],
       "tables": [
         {
           "id": "compare-angio",

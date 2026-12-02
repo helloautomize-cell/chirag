@@ -12,8 +12,9 @@ secondaryKeywords: ["heart failure treatment without surgery", "weak heart medic
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-13"
+lastReviewed: "2026-11-13"
+datePublished: "2026-11-13"
 category: "Heart failure"
 ogImage: "/images/s-hf.jpg"
 wordCount: 1163

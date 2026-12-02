@@ -12,8 +12,9 @@ secondaryKeywords: ["LDL above 190", "high bad cholesterol treatment", "LDL targ
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-06"
+lastReviewed: "2026-11-06"
+datePublished: "2026-11-06"
 category: "Cholesterol"
 ogImage: "/images/s-lipid.jpg"
 wordCount: 1178

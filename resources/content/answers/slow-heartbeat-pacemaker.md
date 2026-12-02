@@ -12,8 +12,9 @@ secondaryKeywords: ["bradycardia treatment", "heart rate below 50", "heart block
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-23"
+lastReviewed: "2026-11-23"
+datePublished: "2026-11-23"
 category: "Pacemaker"
 ogImage: "/images/s-pace.jpg"
 wordCount: 1128

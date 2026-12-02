@@ -12,8 +12,9 @@ secondaryKeywords: ["orthopnoea", "swelling in both legs heart", "breathlessness
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-12"
+lastReviewed: "2026-11-12"
+datePublished: "2026-11-12"
 category: "Heart failure"
 ogImage: "/images/s-hf.jpg"
 wordCount: 1174

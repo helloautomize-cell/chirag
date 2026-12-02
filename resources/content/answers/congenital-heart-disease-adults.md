@@ -12,15 +12,16 @@ secondaryKeywords: ["hole in the heart adult", "ASD closure adult", "adult conge
 author: "Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology)"
 reviewedBy: "Dr. Chirag Agrawal"
 reviewer: "Dr. Chirag Agrawal"
-lastUpdated: "2026-11-26"
-lastReviewed: "2026-11-26"
+lastUpdated: "2026-11-29"
+lastReviewed: "2026-11-29"
+datePublished: "2026-11-29"
 category: "Congenital heart disease"
 ogImage: "/images/s-valve.jpg"
 wordCount: 1142
 relatedPages: ["valve-disease-medicine-or-surgery", "/treatments/structural-heart/", "/tests/color-doppler/"]
 cluster: "Valve, structural and congenital"
 nodeLevel: "L3"
-pillarPage: "/treatments/valve-disease/"
+pillarPage: "/treatments/congenital-heart-disease/"
 linksOut: ["/treatments/congenital-heart-disease/", "/treatments/valve-disease/", "/tests/2d-echo/", "structural-heart-without-open-surgery", "leaking-heart-valve", "/book/"]
 linksIn: ["leaking-heart-valve", "valve-disease-medicine-or-surgery", "structural-heart-without-open-surgery"]
 faqs:

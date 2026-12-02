@@ -46,6 +46,13 @@ const frontmatterSchema = z.object({
   ogImage: z.string().min(1),
   reviewer: z.string().optional(),
   lastReviewed: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  /** Publication (= doctor approval) date; answer pages carry it here. */
+  datePublished: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/)
+    .optional(),
+  /** Main treatment/test page an answer page belongs to. */
+  pillarPage: z.string().optional(),
   previewFile: z.string().optional(),
   wordCount: z.number().int().positive(),
   faqs: z.array(faqSchema).default([]),
@@ -207,7 +214,7 @@ export function allPages(): ContentPage[] {
       html: renderHtml(content),
       text,
       markdown: mdMirror(content),
-      datePublished: publishedFromBody(content),
+      datePublished: fm.datePublished ?? publishedFromBody(content),
       bodyWords: text.split(/\s+/).filter(Boolean).length,
     };
     return page;
