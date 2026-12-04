@@ -25,7 +25,7 @@ PAGE = {
         "big": ("A blocked artery, a race against the clock.", "Most heart attacks begin when a fatty patch inside a heart artery cracks and a clot forms on it. Blood stops reaching part of the heart. The sooner the artery is opened, the more heart muscle is saved, and the better the heart pumps for the rest of your life."),
         "tiles": [
             ("warn", "The warning signs", "Chest pain, pressure or heaviness for more than a few minutes, often with sweating, breathlessness or pain in the arm or jaw."),
-            ("phone", "The first call", "Call Chirag Heart Care on +91 81200 12121, and 108 or 112 for an ambulance. Do not drive yourself."),
+            ("phone", "The first call", "Call Chirag Heart Care on +91 81200 12121, and call 108 or 112 for an ambulance. Do not drive yourself."),
             ("stent", "The treatment", "Primary angioplasty: a balloon and a stent open the blocked artery, usually through the wrist."),
             ("clock", "The goal", "Open the artery as fast as safely possible. Ideally within 90 minutes of reaching the hospital."),
         ],
@@ -148,8 +148,8 @@ PAGE = {
     ],
     "refs": [
         ("esc-acs-2023", "ESC 2023 Guidelines for the management of acute coronary syndromes", "https://doi.org/10.1093/eurheartj/ehad191"),
-        ("nice-ng185", "NICE NG185 - Acute coronary syndromes", "https://www.nice.org.uk/guidance/ng185"),
-        ("who", "WHO - Cardiovascular diseases fact sheet", "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"),
+        ("nice-ng185", "NICE NG185: Acute coronary syndromes", "https://www.nice.org.uk/guidance/ng185"),
+        ("who", "WHO: Cardiovascular diseases fact sheet", "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"),
         ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
     ],
     "faqs": [

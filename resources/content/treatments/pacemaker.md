@@ -330,7 +330,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
+[Call Chirag Heart Care on +91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance
 
 Dizzy spells or blackouts?
 
@@ -340,7 +340,7 @@ Book a visit. Dr. Chirag will find out whether a slow heart is the reason, and w
 
 [Book a visit](/book/) [All treatment](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
@@ -348,7 +348,7 @@ Raipur · Bhilai
 
 ## Sources and further reading
 
-- [European Society of Cardiology - Guidelines](https://www.escardio.org/Guidelines)
+- [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)
 - [Cardiological Society of India](https://www.csi.org.in/)
 
 

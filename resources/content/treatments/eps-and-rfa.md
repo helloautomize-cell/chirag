@@ -9,7 +9,7 @@ ogImage: "/images/s-holter.jpg"
 reviewer: "Dr. Chirag Agrawal"
 lastReviewed: "2026-12-04"
 previewFile: "generated: scripts/treatment-pages/pages/eps_and_rfa.py"
-wordCount: 2279
+wordCount: 2280
 faqs:
   - q: "Is RFA an operation?"
     a: "No. There is no cut. Thin wires go through a vein in the groin, and you usually go home the next day."
@@ -290,7 +290,7 @@ Sources and further reading
 
 - [ESC 2019 Guidelines for the management of patients with supraventricular tachycardia](https://doi.org/10.1093/eurheartj/ehz467)
 - [ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death](https://doi.org/10.1093/eurheartj/ehac262)
-- [European Society of Cardiology - Guidelines](https://www.escardio.org/Guidelines)
+- [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)
 - [Cardiological Society of India](https://www.csi.org.in/)
 
 Questions
@@ -344,7 +344,7 @@ Related
 
 Medically reviewed by Dr. Chirag Agrawal · 4 December 2026. This guide explains the usual approach and does not replace advice about your own heart.
 
-**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108 or 112](tel:108) for an ambulance.
+**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Heart racing out of nowhere?
 
@@ -354,6 +354,6 @@ Book a visit and bring any ECG taken during an episode. Dr. Chirag will find the
 
 [Book a visit](/book/) [All treatments](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Raipur · Bhilai

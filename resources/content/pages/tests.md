@@ -249,7 +249,7 @@ Book a visit for your symptom or your report. Dr. Chirag examines you first and 
 
 [Book a visit](/book/) [See treatments](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-explain.jpg)
 

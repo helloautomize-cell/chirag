@@ -9,7 +9,7 @@ ogImage: "/images/s-bp.jpg"
 reviewer: "Dr. Chirag Agrawal"
 lastReviewed: "2026-12-04"
 previewFile: "generated: scripts/treatment-pages/pages/renal_artery_stenting.py"
-wordCount: 2111
+wordCount: 2110
 faqs:
   - q: "Will I stop BP tablets after a stent?"
     a: "Usually not completely. Many people need fewer tablets, but most still need some."
@@ -290,9 +290,9 @@ Sources and further reading
 ## What this page is based on.
 
 - [ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases](https://doi.org/10.1093/eurheartj/ehae179)
-- [CORAL trial - Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)](https://doi.org/10.1056/NEJMoa1310753)
-- [NIDDK - Renal artery stenosis](https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis)
-- [NICE NG136 - Hypertension in adults](https://www.nice.org.uk/guidance/ng136)
+- [CORAL trial: Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)](https://doi.org/10.1056/NEJMoa1310753)
+- [NIDDK: Renal artery stenosis](https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis)
+- [NICE NG136: Hypertension in adults](https://www.nice.org.uk/guidance/ng136)
 
 Questions
 
@@ -345,7 +345,7 @@ Related
 
 Medically reviewed by Dr. Chirag Agrawal · 4 December 2026. This guide explains the usual approach and does not replace advice about your own heart.
 
-**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108 or 112](tel:108) for an ambulance.
+**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 BP high on three tablets?
 
@@ -355,6 +355,6 @@ Book a visit with your BP diary and tablet list. Dr. Chirag will look for the re
 
 [Book a visit](/book/) [All treatments](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Raipur · Bhilai

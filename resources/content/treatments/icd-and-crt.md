@@ -9,7 +9,7 @@ ogImage: "/images/s-pace.jpg"
 reviewer: "Dr. Chirag Agrawal"
 lastReviewed: "2026-12-04"
 previewFile: "generated: scripts/treatment-pages/pages/icd_and_crt.py"
-wordCount: 2378
+wordCount: 2379
 faqs:
   - q: "Does an ICD shock hurt?"
     a: "It is a sudden kick in the chest that lasts a second. Many fast rhythms are stopped by painless rapid pacing before a shock is needed."
@@ -236,7 +236,7 @@ If anxiety or low mood persists, say so. It can be treated, and settings can som
 
 The wound is checked at about one week. The device is checked at around four to six weeks, then every three to six months, with an echo after CRT to see how the heart is responding.
 
-Call +91 81200 12121 the same day after a single shock if you feel well. Call at once, and 108 or 112 for an ambulance, after two or more shocks, a shock with chest pain or breathlessness, or fainting. Redness, swelling or discharge at the wound also needs a quick check.
+Call +91 81200 12121 the same day after a single shock if you feel well. After two or more shocks, a shock with chest pain or breathlessness, or fainting, call at once and call 108 or 112 for an ambulance. Redness, swelling or discharge at the wound also needs a quick check.
 
 ### Cost and cover
 
@@ -286,8 +286,8 @@ Sources and further reading
 
 - [ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death](https://doi.org/10.1093/eurheartj/ehac262)
 - [ESC 2021 Guidelines on cardiac pacing and cardiac resynchronisation therapy](https://doi.org/10.1093/eurheartj/ehab364)
-- [NICE TA314 - Implantable cardioverter defibrillators and cardiac resynchronisation therapy](https://www.nice.org.uk/guidance/ta314)
-- [ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure](https://academic.oup.com/eurheartj/article/42/36/3599/6358045)
+- [NICE TA314: Implantable cardioverter defibrillators and cardiac resynchronisation therapy](https://www.nice.org.uk/guidance/ta314)
+- [ESC: Guidelines for the diagnosis and treatment of acute and chronic heart failure](https://academic.oup.com/eurheartj/article/42/36/3599/6358045)
 
 Questions
 
@@ -340,7 +340,7 @@ Related
 
 Medically reviewed by Dr. Chirag Agrawal · 4 December 2026. This guide explains the usual approach and does not replace advice about your own heart.
 
-**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108 or 112](tel:108) for an ambulance.
+**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Told you have a weak heart?
 
@@ -350,6 +350,6 @@ Book a visit with your echo and ECG reports. Dr. Chirag will explain whether med
 
 [Book a visit](/book/) [All treatments](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Raipur · Bhilai

@@ -2,23 +2,23 @@
   "comment": "geo-aeo-plan.md §2 items 4 and 5. refs become a 'Sources and further reading' block on the page AND `citation` in JSON-LD; tables become HTML <table> sections. Drafted for Dr. Chirag to approve - listed in the Phase 8 report. URLs verified stable as of Nov 2026.",
   "shared": {
     "who": {
-      "name": "WHO - Cardiovascular diseases fact sheet",
+      "name": "WHO: Cardiovascular diseases fact sheet",
       "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
     },
     "esc": {
-      "name": "European Society of Cardiology - Guidelines",
+      "name": "European Society of Cardiology: Guidelines",
       "url": "https://www.escardio.org/Guidelines"
     },
     "acc": {
-      "name": "American College of Cardiology - Guidelines and clinical documents",
+      "name": "American College of Cardiology: Guidelines and clinical documents",
       "url": "https://www.acc.org/guidelines"
     },
     "aha": {
-      "name": "American Heart Association - Guidelines and statements",
+      "name": "American Heart Association: Guidelines and statements",
       "url": "https://professional.heart.org/en/guidelines-and-statements"
     },
     "icmr": {
-      "name": "ICMR - Indian Council of Medical Research",
+      "name": "ICMR: Indian Council of Medical Research",
       "url": "https://www.icmr.gov.in/"
     },
     "csi": {
@@ -26,35 +26,35 @@
       "url": "https://www.csi.org.in/"
     },
     "nice-htn": {
-      "name": "NICE NG136 - Hypertension in adults",
+      "name": "NICE NG136: Hypertension in adults",
       "url": "https://www.nice.org.uk/guidance/ng136"
     },
     "esc-htn": {
-      "name": "ESC/ESH - Guidelines for the management of arterial hypertension",
+      "name": "ESC/ESH: Guidelines for the management of arterial hypertension",
       "url": "https://academic.oup.com/eurheartj/article/39/33/3021/5079119"
     },
     "nice-lipids": {
-      "name": "NICE NG238 - Cardiovascular disease: risk assessment and reduction, including lipid modification",
+      "name": "NICE NG238: Cardiovascular disease: risk assessment and reduction, including lipid modification",
       "url": "https://www.nice.org.uk/guidance/ng238"
     },
     "esc-echo": {
-      "name": "EACVI/ESC - Echocardiography guidelines and recommendations",
+      "name": "EACVI/ESC: Echocardiography guidelines and recommendations",
       "url": "https://www.escardio.org/Guidelines"
     },
     "esc-hf": {
-      "name": "ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+      "name": "ESC: Guidelines for the diagnosis and treatment of acute and chronic heart failure",
       "url": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"
     },
     "nmc": {
-      "name": "National Medical Commission - Indian Medical Register",
+      "name": "National Medical Commission: Indian Medical Register",
       "url": "https://www.nmc.org.in/information-desk/indian-medical-register/"
     },
     "pci": {
-      "name": "NICE CG126 - Stable angina: management",
+      "name": "NICE CG126: Stable angina: management",
       "url": "https://www.nice.org.uk/guidance/cg126"
     },
     "chestpain": {
-      "name": "NICE CG95 - Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis",
+      "name": "NICE CG95: Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis",
       "url": "https://www.nice.org.uk/guidance/cg95"
     },
     "esc-acs-2023": {
@@ -62,7 +62,7 @@
       "url": "https://doi.org/10.1093/eurheartj/ehad191"
     },
     "nice-ng185": {
-      "name": "NICE NG185 - Acute coronary syndromes",
+      "name": "NICE NG185: Acute coronary syndromes",
       "url": "https://www.nice.org.uk/guidance/ng185"
     },
     "esc-va-2022": {
@@ -74,7 +74,7 @@
       "url": "https://doi.org/10.1093/eurheartj/ehab364"
     },
     "nice-ta314": {
-      "name": "NICE TA314 - Implantable cardioverter defibrillators and cardiac resynchronisation therapy",
+      "name": "NICE TA314: Implantable cardioverter defibrillators and cardiac resynchronisation therapy",
       "url": "https://www.nice.org.uk/guidance/ta314"
     },
     "esc-svt-2019": {
@@ -90,7 +90,7 @@
       "url": "https://doi.org/10.1093/eurheartj/ehab395"
     },
     "nice-ng208": {
-      "name": "NICE NG208 - Heart valve disease presenting in adults",
+      "name": "NICE NG208: Heart valve disease presenting in adults",
       "url": "https://www.nice.org.uk/guidance/ng208"
     },
     "esc-pad-2024": {
@@ -98,15 +98,15 @@
       "url": "https://doi.org/10.1093/eurheartj/ehae179"
     },
     "nice-cg147": {
-      "name": "NICE CG147 - Peripheral arterial disease: diagnosis and management",
+      "name": "NICE CG147: Peripheral arterial disease: diagnosis and management",
       "url": "https://www.nice.org.uk/guidance/cg147"
     },
     "coral-2014": {
-      "name": "CORAL trial - Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)",
+      "name": "CORAL trial: Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)",
       "url": "https://doi.org/10.1056/NEJMoa1310753"
     },
     "niddk-ras": {
-      "name": "NIDDK - Renal artery stenosis",
+      "name": "NIDDK: Renal artery stenosis",
       "url": "https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis"
     }
   },

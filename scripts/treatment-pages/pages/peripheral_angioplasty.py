@@ -140,8 +140,8 @@ PAGE = {
     ],
     "refs": [
         ("esc-pad-2024", "ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases", "https://doi.org/10.1093/eurheartj/ehae179"),
-        ("nice-cg147", "NICE CG147 - Peripheral arterial disease: diagnosis and management", "https://www.nice.org.uk/guidance/cg147"),
-        ("who", "WHO - Cardiovascular diseases fact sheet", "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"),
+        ("nice-cg147", "NICE CG147: Peripheral arterial disease: diagnosis and management", "https://www.nice.org.uk/guidance/cg147"),
+        ("who", "WHO: Cardiovascular diseases fact sheet", "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"),
         ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
     ],
     "faqs": [

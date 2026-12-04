@@ -37,6 +37,9 @@ In the cath lab
 
 6+ years in practice
 
+MBBS **·** JNMC, DMIMS, Wardha **·** 2017 **✦** MD Medicine **·** Nalanda, Patna **·** 2022 **✦** DM Cardiology **·** VMMC and Safdarjung **·** 2025 **✦** Chirag Heart Care in Raipur and Bhilai **✦**
+MBBS **·** JNMC, DMIMS, Wardha **·** 2017 **✦** MD Medicine **·** Nalanda, Patna **·** 2022 **✦** DM Cardiology **·** VMMC and Safdarjung **·** 2025 **✦** Chirag Heart Care in Raipur and Bhilai **✦**
+
 In his words
 
 My job is not only to treat your heart. It is to help you understand it, so that every decision about medicines, tests or a procedure is one you make with your eyes open.
@@ -47,17 +50,17 @@ At a glance
 
 ## The short version.
 
-Training, experience and where to find him, on one screen. 
+Training, experience and where to find him, on one screen.
 
 Training
 
 ### Three degrees, two gold medals.
 
 **MBBS** Jawaharlal Nehru Medical College, DMIMS, Wardha, 2017. Graduated with nine distinctions.
-*★* Gold medal
+★ Gold medal
 
 **MD, Internal Medicine** Nalanda Medical College and Hospital, Patna, 2022. The whole body first, before the heart alone.
-*★* Gold medal
+★ Gold medal
 
 **DM, Cardiology** Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, 2025.
 
@@ -75,7 +78,9 @@ In the cath lab
 
 Angiography shows the narrowing. Angioplasty opens it with a small balloon, and a stent keeps it open. Where possible, through the wrist.
 
-Right now[See every OPD and timing →](/locations-and-timings/)Where he sees patients
+Right now[See every OPD and timing →](/locations-and-timings/)
+
+Where he sees patients
 
 ### Two centres across Chhattisgarh.
 
@@ -87,13 +92,35 @@ Languages
 
 Registration
 
-### Chhattisgarh Medical Council, Reg. No. CGMC 17355/2026
+### Chhattisgarh Medical Council
 
-
+CGMC 17355/2026
 
 ![The lit signboard for Dr. Chirag Agrawal at Chirag Heart Care at Aarogya Hospital, Raipur](/images/sign.jpg)The sign at Chirag Heart Care at Aarogya Hospital, Shankar Nagar
 
 [Not sure if you need him? **Send your question or a photo of your report on WhatsApp.** Ask on WhatsApp →](#)
+
+Published work
+
+## Two papers in medical journals.
+
+Case reports written during his cardiology training at VMMC & Safdarjung Hospital, Delhi, and indexed on his [ORCID](https://orcid.org/0009-0008-6836-7470) record.
+
+European Heart Journal: Case Reports 2024
+
+### Accidental cannulation of amoebic liver abscess during pericardiocentesis: a case report
+
+Somil Verma · **Chirag Agrawal** · Puneet Gupta · Anunay Gupta
+
+[doi.org/10.1093/ehjcr/ytae482→](https://doi.org/10.1093/ehjcr/ytae482)
+
+BMJ Case Reports 2025
+
+### Cardiac tamponade secondary to ruptured amoebic liver abscess
+
+Abhinav Aggarwal · **Chirag Agrawal** · Vaibhav Kumar Mishra · +5 co-authors
+
+[doi.org/10.1136/bcr-2025-267813→](https://doi.org/10.1136/bcr-2025-267813)
 
 How he practises
 
@@ -111,7 +138,6 @@ Tap or hover to turn over
 
 Your pulse, blood pressure and heart sounds are checked by the cardiologist you came to see, before any report is read.
 
-
 02
 
 ### You understand before you agree.
@@ -122,7 +148,6 @@ Tap or hover to turn over
 
 Every test or procedure is explained first: why it is needed, what happens, and what the other options are. Then you decide.
 
-
 03
 
 ### Prevention counts as treatment.
@@ -132,7 +157,6 @@ Tap or hover to turn over
 ### Years, not minutes.
 
 Blood pressure, sugar, cholesterol, tobacco and sleep. Most heart attacks are built slowly, and much of that can be slowed down.
-
 
 04
 
@@ -168,7 +192,7 @@ Point at any item to see what it means in one line. Each one opens its own page 
 
 **Point at a procedure** to see what it involves.
 
-Medically reviewed by Dr. Chirag Agrawal · 25 November 2026
+Medically reviewed by Dr. Chirag Agrawal · 25 November 2026Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Chirag Heart Care, Raipur.
 
 Meet him
 
@@ -182,7 +206,7 @@ Book on WhatsApp in under a minute, or call the clinic. Dr. Chirag sees you hims
 
 [Book a visit](/book/) [Call 81200 12121](tel:+918120012121)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient's family](/images/d-explain.jpg)
 
@@ -282,7 +306,7 @@ What you will find is plain information about qualifications, where and when Dr.
 
 The easiest way to reach the clinic is WhatsApp on +91 81200 12121, or a call during OPD hours. Email is available for documents and non-urgent questions.
 
-For emergencies, always call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance first.
+For emergencies, always call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 ### Feedback is welcome
 

@@ -104,7 +104,7 @@ A 42-year-old bank employee from Raipur was alarmed when his pre-employment ECG 
 
 ## When to See a Doctor
 
-See a cardiologist within a week for an abnormal ECG without symptoms. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for an abnormal ECG with:
+See a cardiologist within a week for an abnormal ECG without symptoms. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, for an abnormal ECG with any of these:
 
 - Chest pain or pressure
 - Fainting or near-fainting

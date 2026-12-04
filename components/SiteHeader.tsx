@@ -7,6 +7,7 @@ import * as Nav from "@radix-ui/react-navigation-menu";
 import Icon from "./Icon";
 import { MEGA_GROUPS, NAV, hasDarkHero, sectionOf } from "@/lib/nav";
 import { useOpdText } from "@/lib/useOpdStatus";
+import { site } from "@/lib/site";
 
 /**
  * Fixed site header + Treatments mega menu + full-screen mobile sheet.
@@ -62,6 +63,8 @@ const arrow = (
     <path d="M5 12h14M13 6l6 6-6 6" />
   </svg>
 );
+
+const EMERGENCY_GROUP = "Heart attack and emergencies";
 
 export default function SiteHeader() {
   const pathname = usePathname() ?? "/";
@@ -141,19 +144,47 @@ export default function SiteHeader() {
                     </Nav.Trigger>
                     <Nav.Content className="mcontent">
                       <div className="mgrid">
-                        <Nav.Link asChild>
-                          <Link href="/treatments/" className="mfeat">
-                            {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src="/images/s-angio.jpg" alt="" loading="lazy" />
-                            <span className="mfo">
-                              <small>17 treatments</small>
-                              <b>From the first tablet to the cath lab</b>
-                              <span className="mgo">See all treatments {arrow}</span>
-                            </span>
-                          </Link>
-                        </Nav.Link>
-                        {MEGA_GROUPS.map((g) => (
-                          <div className={`mcol${g.kicker === "Heart attack and emergencies" ? " memergency" : ""}`} key={g.kicker}>
+                        <div className="mside">
+                          {MEGA_GROUPS.filter((g) => g.kicker === EMERGENCY_GROUP).map((g) => (
+                            <div className="mcol memergency" key={g.kicker}>
+                              <p className="mk">{g.kicker}</p>
+                              <ul>
+                                {g.items.map((l) => (
+                                  <li key={l.href}>
+                                    <Nav.Link asChild>
+                                      <Link href={l.href}>
+                                        <span className="mi">
+                                          <Icon name={l.icon} size={21} />
+                                        </span>
+                                        <span>
+                                          <b>{l.title}</b>
+                                          <small>{l.blurb}</small>
+                                        </span>
+                                      </Link>
+                                    </Nav.Link>
+                                  </li>
+                                ))}
+                              </ul>
+                              <a className="mtel" href={`tel:${site.phone.e164}`}>
+                                <small>Heart emergency? Call</small>
+                                <b>{site.phone.display}</b>
+                              </a>
+                            </div>
+                          ))}
+                          <Nav.Link asChild>
+                            <Link href="/treatments/" className="mfeat">
+                              {/* eslint-disable-next-line @next/next/no-img-element */}
+                              <img src="/images/s-angio.jpg" alt="" loading="lazy" />
+                              <span className="mfo">
+                                <small>17 treatments</small>
+                                <b>From the first tablet to the cath lab</b>
+                                <span className="mgo">See all treatments {arrow}</span>
+                              </span>
+                            </Link>
+                          </Nav.Link>
+                        </div>
+                        {MEGA_GROUPS.filter((g) => g.kicker !== EMERGENCY_GROUP).map((g) => (
+                          <div className="mcol" key={g.kicker}>
                             <p className="mk">{g.kicker}</p>
                             <ul>
                               {g.items.map((l) => (
@@ -161,7 +192,7 @@ export default function SiteHeader() {
                                   <Nav.Link asChild>
                                     <Link href={l.href}>
                                       <span className="mi">
-                                        <Icon name={l.icon} size={26} />
+                                        <Icon name={l.icon} size={20} />
                                       </span>
                                       <span>
                                         <b>{l.title}</b>

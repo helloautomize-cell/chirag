@@ -90,7 +90,7 @@ A 61-year-old retired teacher from Raipur came with her son, who had noticed her
 
 ## When to See a Doctor
 
-See a doctor within one to two weeks if your BP is repeatedly above 140/90. Go to emergency care the same day (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) if BP is above 180/120 with:
+See a doctor within one to two weeks if your BP is repeatedly above 140/90. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if BP is above 180/120 with any of these:
 
 - Severe headache, vomiting or blurred vision
 - Chest pain or breathlessness

@@ -186,7 +186,7 @@ def build_html(p: dict, refs: list[tuple[str, str]], rc_arts: dict) -> str:
         w(
             '<div class="wrap"><div class="sos2" style="margin-top:28px"><b>'
             f'{esc(u["title"])}</b><p>{rich(u["text"])}</p>'
-            f'<a href="{TEL}">Call Chirag Heart Care on {PHONE}</a>, or <a href="tel:108">108 or 112 for an ambulance</a></div></div>\n'
+            f'<a href="{TEL}">Call Chirag Heart Care on {PHONE}</a>, or <a href="tel:108">108</a> or <a href="tel:112">112</a> for an ambulance</div></div>\n'
         )
 
     # ---------- centres
@@ -381,14 +381,14 @@ def build_html(p: dict, refs: list[tuple[str, str]], rc_arts: dict) -> str:
     w(
         '<div class="wrap"><div class="sos2"><b>Chest pain right now?</b><p>Pain or pressure in the chest that lasts more than a few minutes, '
         "with sweating or breathlessness, can be a heart attack.</p>"
-        f'<a href="{TEL}">Call Chirag Heart Care on {PHONE}</a>, or <a href="tel:108">108 or 112 for an ambulance</a></div></div>\n'
+        f'<a href="{TEL}">Call Chirag Heart Care on {PHONE}</a>, or <a href="tel:108">108</a> or <a href="tel:112">112</a> for an ambulance</div></div>\n'
     )
     cb = p["band"]
     w(
         f'<section class="ctaband" aria-labelledby="cb-h">{BAND_PULSE}\n<div class="wrap cx-grid"><div class="cx-copy"><p class="kicker">{esc(cb["kicker"])}</p>'
         f'<h2 id="cb-h" class="rise">{h2(*cb["h2"])}</h2><p class="lead rv d1">{rich(cb["lead"])}</p>\n'
         f'<div class="row2 rv d2"><a class="btn btn-red mag" href="/book/">Book a visit {ARROW18}</a><a class="btn btn-ghost mag" href="/treatments/">All treatments</a></div>'
-        f'<p class="cx-em">Chest pain right now? Do not wait for an appointment. Call <a href="{TEL}">{PHONE}</a>, or <a href="tel:108">108</a> for an ambulance.</p></div>'
+        f'<p class="cx-em">Chest pain right now? Do not wait for an appointment. Call <a href="{TEL}">{PHONE}</a>, or <a href="tel:108">108</a> or <a href="tel:112">112</a> for an ambulance.</p></div>'
         f'<figure class="cx-ph rv d2"><img src="/images/{cb["img"]}" alt="{esc(cb["alt"])}" loading="lazy"><figcaption><span class="pip"></span>Raipur · Bhilai</figcaption></figure></div>\n</section>'
     )
     return "".join(o)
@@ -435,7 +435,7 @@ def build_md(p: dict, refs: list[tuple[str, str]], rc_arts: dict, words: int) ->
     a("[Book a visit](/book/) · [Ask on WhatsApp](https://wa.me/918120012121)")
     a("")
     if p.get("urgent"):
-        a(f"> **{p['urgent']['title']}** {md_text(p['urgent']['text'])} Call Chirag Heart Care on [{PHONE}]({TEL}), or [108 or 112](tel:108) for an ambulance.")
+        a(f"> **{p['urgent']['title']}** {md_text(p['urgent']['text'])} Call Chirag Heart Care on [{PHONE}]({TEL}), or [108](tel:108) or [112](tel:112) for an ambulance.")
         a("")
     a("At Chirag Heart Care")
     a("")
@@ -578,7 +578,7 @@ def build_md(p: dict, refs: list[tuple[str, str]], rc_arts: dict, words: int) ->
     a("")
     a("Medically reviewed by Dr. Chirag Agrawal · 4 December 2026. This guide explains the usual approach and does not replace advice about your own heart.")
     a("")
-    a(f"**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [{PHONE}]({TEL}), or [108 or 112](tel:108) for an ambulance.")
+    a(f"**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [{PHONE}]({TEL}), or [108](tel:108) or [112](tel:112) for an ambulance.")
     a("")
     cb = p["band"]
     a(cb["kicker"])
@@ -589,7 +589,7 @@ def build_md(p: dict, refs: list[tuple[str, str]], rc_arts: dict, words: int) ->
     a("")
     a(f"[Book a visit](/book/) [All treatments](/treatments/)")
     a("")
-    a(f"Chest pain right now? Do not wait for an appointment. Call [{PHONE}]({TEL}), or [108](tel:108) for an ambulance.")
+    a(f"Chest pain right now? Do not wait for an appointment. Call [{PHONE}]({TEL}), or [108](tel:108) or [112](tel:112) for an ambulance.")
     a("")
     a("Raipur · Bhilai")
     a("")

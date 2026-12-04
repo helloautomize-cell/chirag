@@ -141,8 +141,8 @@ PAGE = {
     ],
     "refs": [
         ("esc-vhd-2021", "ESC/EACTS 2021 Guidelines for the management of valvular heart disease", "https://doi.org/10.1093/eurheartj/ehab395"),
-        ("nice-ng208", "NICE NG208 - Heart valve disease presenting in adults", "https://www.nice.org.uk/guidance/ng208"),
-        ("acc", "American College of Cardiology - Guidelines and clinical documents", "https://www.acc.org/guidelines"),
+        ("nice-ng208", "NICE NG208: Heart valve disease presenting in adults", "https://www.nice.org.uk/guidance/ng208"),
+        ("acc", "American College of Cardiology: Guidelines and clinical documents", "https://www.acc.org/guidelines"),
         ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
     ],
     "faqs": [

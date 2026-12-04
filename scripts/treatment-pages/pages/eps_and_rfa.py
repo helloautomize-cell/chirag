@@ -141,7 +141,7 @@ PAGE = {
     "refs": [
         ("esc-svt-2019", "ESC 2019 Guidelines for the management of patients with supraventricular tachycardia", "https://doi.org/10.1093/eurheartj/ehz467"),
         ("esc-va-2022", "ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death", "https://doi.org/10.1093/eurheartj/ehac262"),
-        ("esc", "European Society of Cardiology - Guidelines", "https://www.escardio.org/Guidelines"),
+        ("esc", "European Society of Cardiology: Guidelines", "https://www.escardio.org/Guidelines"),
         ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
     ],
     "faqs": [

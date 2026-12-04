@@ -26,7 +26,7 @@ Three layers of care
 
 Scroll, and each layer settles on top of the last. Tap any treatment to jump straight to it.
 
-01 *Most people*
+01 Most people
 
 ### Everyday care
 
@@ -34,21 +34,21 @@ Medicines and habits, reviewed over years. This is where most heart care happens
 
 [High blood pressure](#t-bp) [Cholesterol care](#t-lipid) [Prevention plan](#t-prevent) [Heart failure care](#t-hf)
 
-02 *Some people*
+02 Some people
 
 ### The cath lab
 
 Tests and treatments through a thin tube, usually from the wrist, with you awake.
 
-[Coronary angiography](#t-angio) [Angioplasty and stents](#t-angioplasty) [Pacemaker](#t-pacemaker)
+[Coronary angiography](#t-angio) [Angioplasty and stents](#t-angioplasty) [Pacemaker](#t-pacemaker) [Heart attack care](#t-heart-attack) [ICD and CRT](#t-icd-crt) [EPS and RFA](#t-eps-rfa) [Peripheral angioplasty](#t-peripheral) [Renal artery stenting](#t-renal)
 
-03 *A few people*
+03 A few people
 
 ### Valves and structure
 
 Problems with the heart's doors and walls, watched closely and treated at the right time.
 
-[Valve disease](#t-valve) [Structural heart care](#t-structural) [Congenital heart disease](#t-congenital)
+[Valve disease](#t-valve) [Structural heart care](#t-structural) [Congenital heart disease](#t-congenital) [ASD device closure](#t-asd) [TAVI](#t-tavi)
 
 Every treatment
 
@@ -56,7 +56,13 @@ Every treatment
 
 Drag the row, or use the arrows. Press **+** on any card for the plain-words version.
 
-All 10 Everyday 4 Cath lab 3 Valves 3
+All 10
+
+Everyday 4
+
+Cath lab 3
+
+Valves 3
 
 Everyday care
 
@@ -66,7 +72,9 @@ The right tablet, the right dose, and targets you can check at home.
 
 Treatment starts with knowing your true BP, then finding a medicine plan that keeps it in range through the whole day with the fewest side effects. You learn to check it at home and what numbers mean you should call.
 
-[Read the full guide](/treatments/high-blood-pressure/) Everyday care
+[Read the full guide](/treatments/high-blood-pressure/)
+
+Everyday care
 
 ### Cholesterol care
 
@@ -74,7 +82,9 @@ What diet can do, what medicine should do, and checking the numbers move.
 
 Your lipid report is read alongside your other risks, because the right target depends on your whole heart picture. Some people need food changes only; many need medicine as well.
 
-[Read the full guide](/treatments/cholesterol/) Everyday care
+[Read the full guide](/treatments/cholesterol/)
+
+Everyday care
 
 ### Prevention plan
 
@@ -82,7 +92,9 @@ For people with risk but no symptoms yet.
 
 A written plan for food, walking, sleep, tobacco and check ups, made around your life in Chhattisgarh, with clear dates for when to recheck.
 
-[Read the full guide](/treatments/prevention-plan/) Everyday care
+[Read the full guide](/treatments/prevention-plan/)
+
+Everyday care
 
 ### Heart failure care
 
@@ -90,7 +102,9 @@ Medicines, fluid and salt advice, and regular review when the heart pumps weakly
 
 Heart failure means the heart is not pumping or filling as well as it should. Modern medicines can ease breathlessness and swelling and help many people live more fully. Close follow-up is the key.
 
-[Read the full guide](/treatments/heart-failure/) The cath lab
+[Read the full guide](/treatments/heart-failure/)
+
+The cath lab
 
 ### Coronary angiography
 
@@ -98,7 +112,9 @@ Dye and X-ray show exactly where an artery is narrowed.
 
 A thin tube is passed, usually from the wrist, to the heart arteries. A little dye makes them visible on X-ray. It is the test that decides whether you need medicines alone, a stent, or bypass surgery.
 
-[Read the full guide](/treatments/coronary-angiography/) The cath lab
+[Read the full guide](/treatments/coronary-angiography/)
+
+The cath lab
 
 ### Angioplasty and stents
 
@@ -106,7 +122,39 @@ A balloon opens the artery and a stent holds it open.
 
 Through the same route as angiography, a balloon opens the narrowed part and a small mesh tube called a stent keeps it open. In a heart attack, it restores blood flow as fast as possible.
 
-[Read the full guide](/treatments/angioplasty-and-stents/) The cath lab
+[Read the full guide](/treatments/angioplasty-and-stents/)
+
+The cath lab
+
+### Renal artery stenting
+
+Selected treatment for significant narrowing of a kidney artery.
+
+Renal artery stenting is considered only when narrowing is clearly important, such as difficult blood pressure or declining kidney function in the right setting.
+
+[Read the full guide](/treatments/renal-artery-stenting/)
+
+The cath lab
+
+### Peripheral angioplasty
+
+Opening narrowed leg arteries to improve walking and wound healing.
+
+Peripheral artery disease can cause leg pain while walking or non-healing wounds. Angioplasty opens selected narrowings, while exercise and risk-factor control protect the result.
+
+[Read the full guide](/treatments/peripheral-angioplasty/)
+
+The cath lab
+
+### Heart attack care
+
+Emergency treatment and primary angioplasty when minutes matter.
+
+In a heart attack, the blocked artery is opened as quickly and safely as possible. The page explains what to do first, what primary angioplasty means and how recovery is planned.
+
+[Read the full guide](/treatments/heart-attack-care/)
+
+The cath lab
 
 ### Pacemaker
 
@@ -114,7 +162,29 @@ A small device that steps in when the heart beats too slowly.
 
 A device the size of a matchbox is placed under the skin below the collarbone, with a thin wire to the heart. It watches every beat and steps in only when your own rhythm is too slow or pauses.
 
-[Read the full guide](/treatments/pacemaker/) Valves and structure
+[Read the full guide](/treatments/pacemaker/)
+
+The cath lab
+
+### EPS and RFA
+
+Mapping and treating selected fast heart rhythms at their source.
+
+An electrophysiology study shows where an abnormal rhythm starts. Radiofrequency ablation can treat selected rhythms through a vein, often reducing or preventing episodes.
+
+[Read the full guide](/treatments/eps-and-rfa/)
+
+The cath lab
+
+### ICD and CRT
+
+Devices that protect against dangerous rhythms or coordinate a weak heart.
+
+ICDs and CRT devices are considered after careful echo, ECG and heart-failure review. Learn who benefits, how implantation works and what living with a device means.
+
+[Read the full guide](/treatments/icd-and-crt/)
+
+Valves and structure
 
 ### Valve disease
 
@@ -122,7 +192,19 @@ Tight or leaky valves, followed with echo and treated at the right time.
 
 Many valve problems are watched for years with regular echo. When a valve gets too tight or leaky, the timing of treatment matters, and so does choosing between a catheter procedure and surgery.
 
-[Read the full guide](/treatments/valve-disease/) Valves and structure
+[Read the full guide](/treatments/valve-disease/)
+
+Valves and structure
+
+### TAVI
+
+A new aortic valve through a vessel for selected severe aortic stenosis.
+
+TAVI replaces a severely narrowed aortic valve without opening the chest. Suitability depends on symptoms, echo, CT measurements, surgical risk and patient priorities.
+
+[Read the full guide](/treatments/tavi/)
+
+Valves and structure
 
 ### Structural heart care
 
@@ -130,7 +212,19 @@ Holes, leaks and other problems in the heart's structure.
 
 Some structural problems can be closed or repaired with devices passed through a vein, without opening the chest. Each case is assessed with echo and other imaging first.
 
-[Read the full guide](/treatments/structural-heart/) Valves and structure
+[Read the full guide](/treatments/structural-heart/)
+
+Valves and structure
+
+### ASD device closure
+
+Closing a suitable hole in the heart through a vein.
+
+Selected atrial septal defects can be closed with a device rather than open surgery. Echo measurements decide whether device closure is safe and worthwhile.
+
+[Read the full guide](/treatments/asd-device-closure/)
+
+Valves and structure
 
 ### Congenital heart disease
 
@@ -138,7 +232,11 @@ Conditions present from birth, in children and adults.
 
 Holes in the heart and other conditions present from birth may be found in childhood or only in adult life. Some need a procedure; many need only careful follow-up.
 
-[Read the full guide](/treatments/congenital-heart-disease/) 01 / 10
+[Read the full guide](/treatments/congenital-heart-disease/)
+
+01 / 10
+
+Drag
 
 Inside the cath lab
 
@@ -178,13 +276,15 @@ Your team
 
 Dr. Chirag does the procedure himself and talks to your family afterwards.
 
+DR RN RN TECH
+
 Chest pain right now?
 
 ### Do not wait for a booking.
 
 In a heart attack, every minute matters. Call an ambulance first.
 
-[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
+[Call Chirag Heart Care on +91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance
 
 Our promise
 
@@ -216,7 +316,7 @@ When you can go home, return to work, drive and travel.
 
 Which medicines to take, for how long, and when your next check is.
 
-Medically reviewed by Dr. Chirag Agrawal · 25 November 2026
+Medically reviewed by Dr. Chirag Agrawal · 25 November 2026Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Chirag Heart Care, Raipur.
 
 How decisions are made
 
@@ -274,19 +374,8 @@ Bring your angiography CD or report. Dr. Chirag will go through it with you and 
 
 [Book a visit](/book/) [See heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
 Raipur · Bhilai
-
-
-Additional procedures
-
-- [Heart attack care](/treatments/heart-attack-care/) - emergency care and primary angioplasty.
-- [ICD and CRT](/treatments/icd-and-crt/) - device therapy for dangerous rhythms and selected heart failure.
-- [EPS and RFA](/treatments/eps-and-rfa/) - mapping and ablation for selected fast rhythms.
-- [ASD device closure](/treatments/asd-device-closure/) - closure of a suitable hole in the heart through a vein.
-- [TAVI](/treatments/tavi/) - transcatheter aortic valve implantation for selected severe aortic stenosis.
-- [Peripheral angioplasty](/treatments/peripheral-angioplasty/) - opening narrowed leg arteries.
-- [Renal artery stenting](/treatments/renal-artery-stenting/) - selected treatment for significant kidney artery narrowing.

@@ -252,7 +252,7 @@ Severe narrowing of the neck arteries may need a procedure to reduce stroke risk
 
 Strokes caused by narrowed neck arteries can sometimes be prevented. People with a mini-stroke (sudden weakness, numbness, loss of speech or vision that recovers within minutes or hours) should have a carotid Doppler quickly, as the risk of a full stroke is highest in the following days.
 
-Sudden weakness, facial drooping or slurred speech is an emergency. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away.
+Sudden weakness, facial drooping or slurred speech is an emergency. Call Chirag Heart Care on +91 81200 12121 straight away, or 108 or 112 for an ambulance.
 
 ![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
 
@@ -320,7 +320,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
+[Call Chirag Heart Care on +91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance
 
 Told you have a leaky valve?
 
@@ -330,7 +330,7 @@ Book a visit. Dr. Chirag will look at your scans with you and explain how seriou
 
 [Book a visit](/book/) [All heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-explain.jpg)
 
@@ -338,5 +338,5 @@ Raipur · Bhilai
 
 ## Sources and further reading
 
-- [EACVI/ESC - Echocardiography guidelines and recommendations](https://www.escardio.org/Guidelines)
-- [American Heart Association - Guidelines and statements](https://professional.heart.org/en/guidelines-and-statements)
+- [EACVI/ESC: Echocardiography guidelines and recommendations](https://www.escardio.org/Guidelines)
+- [American Heart Association: Guidelines and statements](https://professional.heart.org/en/guidelines-and-statements)

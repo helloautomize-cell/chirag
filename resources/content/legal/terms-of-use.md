@@ -182,7 +182,7 @@ These terms, together with the privacy policy, medical disclaimer and appointmen
 
 ## Emergencies, once more
 
-Nothing on this website, and no message to the clinic, is a substitute for emergency care. If you or someone near you has chest pain, severe breathlessness, fainting, or signs of a stroke, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away and go to the nearest emergency department.
+Nothing on this website, and no message to the clinic, is a substitute for emergency care. If you or someone near you has chest pain, severe breathlessness, fainting, or signs of a stroke, call 108 or 112 for an ambulance straight away. For heart symptoms, you can also call Chirag Heart Care on +91 81200 12121.
 
 ## Common questions
 

@@ -290,8 +290,8 @@ Sources and further reading
 ## What this page is based on.
 
 - [ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases](https://doi.org/10.1093/eurheartj/ehae179)
-- [NICE CG147 - Peripheral arterial disease: diagnosis and management](https://www.nice.org.uk/guidance/cg147)
-- [WHO - Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))
+- [NICE CG147: Peripheral arterial disease: diagnosis and management](https://www.nice.org.uk/guidance/cg147)
+- [WHO: Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))
 - [Cardiological Society of India](https://www.csi.org.in/)
 
 Questions
@@ -345,7 +345,7 @@ Related
 
 Medically reviewed by Dr. Chirag Agrawal · 4 December 2026. This guide explains the usual approach and does not replace advice about your own heart.
 
-**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108 or 112](tel:108) for an ambulance.
+**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Legs hurting on your walk?
 
@@ -355,6 +355,6 @@ Book a visit. Dr. Chirag will check the pulses in your legs, arrange a Doppler i
 
 [Book a visit](/book/) [All treatments](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Raipur · Bhilai

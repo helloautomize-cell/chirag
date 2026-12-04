@@ -173,7 +173,7 @@ Book a visit, or send your question with a photo of your report on WhatsApp.
 
 [Book a visit](/book/) [Common questions](/faq/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
 

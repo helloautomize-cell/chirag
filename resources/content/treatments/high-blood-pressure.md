@@ -304,7 +304,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
+[Call Chirag Heart Care on +91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance
 
 BP not in range?
 
@@ -314,7 +314,7 @@ Book a visit with your home readings and tablets. Dr. Chirag will build a plan t
 
 [Book a visit](/book/) [All treatment](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
@@ -322,6 +322,6 @@ Raipur · Bhilai
 
 ## Sources and further reading
 
-- [NICE NG136 - Hypertension in adults](https://www.nice.org.uk/guidance/ng136)
-- [ESC/ESH - Guidelines for the management of arterial hypertension](https://academic.oup.com/eurheartj/article/39/33/3021/5079119)
-- [WHO - Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))
+- [NICE NG136: Hypertension in adults](https://www.nice.org.uk/guidance/ng136)
+- [ESC/ESH: Guidelines for the management of arterial hypertension](https://academic.oup.com/eurheartj/article/39/33/3021/5079119)
+- [WHO: Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))

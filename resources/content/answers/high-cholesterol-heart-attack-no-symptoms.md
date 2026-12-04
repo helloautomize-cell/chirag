@@ -109,7 +109,7 @@ A 47-year-old contractor from Raipur came for a routine check before a family we
 
 ## When to See a Doctor
 
-See a doctor for a heart check if you have high cholesterol plus diabetes, high BP, smoking or a family history. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
+See a doctor for a heart check if you have high cholesterol plus diabetes, high BP, smoking or a family history. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Chest pain lasting more than 10 minutes
 - Chest pain with sweating, vomiting or breathlessness

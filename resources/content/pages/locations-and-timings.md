@@ -16,7 +16,7 @@ OPD locations and timings
 
 # Two centres. One doctor.
 
-Dr. Chirag sees patients every day except Sunday in Raipur, in the afternoons in Bhilai. Pick the one closest to you. The same doctor, the same care, the same follow-up.
+Dr. Chirag sees patients at Chirag Heart Care, Raipur every day except Sunday, and at Chirag Heart Care, Bhilai in the afternoons. Pick the centre closest to you. The same doctor, the same care, the same follow-up.
 
 Right now **Checking…**
 
@@ -32,8 +32,6 @@ This week
 
 Every OPD on one board. The red line is the time now in Raipur. Switch a hospital off to see only the ones you can reach.
 
-Striped blocks run only on the second Sunday of the month.
-
 The hospitals
 
 ## Pick the one nearest you.
@@ -42,9 +40,9 @@ Directions open in Google Maps. Calls and WhatsApp messages go to the same clini
 
 ![Aarogya Hospital and Research Center, Shankar Nagar, Raipur](/images/hospital.jpg)
 
-Main OPD
+Main centre
 
-### Aarogya Hospital and Research Center
+### Chirag Heart Care, Raipur
 
 Near Saicus Gym, Shankar Nagar, Raipur, Chhattisgarh 492004
 
@@ -53,11 +51,11 @@ Near Saicus Gym, Shankar Nagar, Raipur, Chhattisgarh 492004
 - Evening: 7 pm to 8 pm
 - Tests and the cath lab on site
 
-[Directions](https://www.google.com/maps/search/?api=1&query=Chirag+Heart+Care+Shankar+Nagar+Raipur) [Call](tel:+918120012121) [Book here](/book/)
+[Directions](https://maps.app.goo.gl/dof6tqat7FdgxyPc7) [Call](tel:+918120012121) [Book here](/book/)
 
-Afternoon OPD
+Afternoon centre
 
-### Sparsh Hospital
+### Chirag Heart Care, Bhilai
 
 Bhilai
 
@@ -71,6 +69,9 @@ Coming to Raipur
 ## Your first walk in.
 
 Real photos of what you will see, from the road to the consultation room.
+
+![](/images/hospital.jpg)![](/images/sign.jpg)![](/images/reception.jpg)![](/images/consult.jpg)
+01 / 04
 
 01
 
@@ -108,11 +109,11 @@ Before you travel
 
 ## Small things that save a trip.
 
-Monthly OPDs
+Payment and schemes
 
-### Next second Sunday
+### Ask before admission
 
-Ayushman Bharat, TPA cashless, BSKY and SECL are accepted at Chirag Heart Care, Raipur. Whether these apply at Sparsh Hospital, Bhilai, is being confirmed.
+Ayushman Bharat, TPA cashless, BSKY and SECL are accepted at Chirag Heart Care, Raipur. Whether these apply at Sparsh Hospital, Bhilai, is being confirmed. The team will explain the paperwork.
 
 From another town?
 
@@ -122,9 +123,9 @@ Hours can change around festivals and holidays. A WhatsApp message the day befor
 
 Emergency
 
-### 108 · 112
+### +91 81200 12121
 
-Chest pain right now, with sweating or spreading to the arm or jaw? Do not travel to an OPD. Call an ambulance.
+Chest pain right now, with sweating or spreading to the arm or jaw? Call Chirag Heart Care first for guidance. For an ambulance, call 108 or 112. Do not drive yourself.
 
 Parking and access
 
@@ -150,13 +151,13 @@ Practical details for each OPD, so the visit is as easy as possible.
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 
-### Raipur: Aarogya Hospital, Shankar Nagar
+### Raipur: Chirag Heart Care, Shankar Nagar
 
 The main OPD is at Chirag Heart Care at Aarogya Hospital and Research Center, near Saicus Gym in Shankar Nagar. Morning OPD runs from 11 am to 2 pm and evening OPD from 7 pm to 8 pm, Monday to Saturday.
 
 Look for the lit signboard with Dr. Chirag's name at the entrance. Tell the reception that you have an appointment with Dr. Chirag Agrawal. Parking is available near the hospital.
 
-### Bhilai: Sparsh Hospital
+### Bhilai: Chirag Heart Care
 
 The Bhilai OPD at Chirag Heart Care at Sparsh Hospital runs Monday to Saturday from 3 pm to 5 pm. It is convenient for patients from Bhilai, Durg and nearby areas.
 
@@ -180,9 +181,7 @@ If you are running late or need to change your time, send a message on WhatsApp 
 
 ### In an emergency
 
-Do not travel to an OPD with severe chest pain, breathlessness at rest or fainting. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance for an ambulance and go to the nearest hospital emergency.
-
-Tell the emergency team the name of your cardiologist and show your latest prescription.
+For severe chest pain, call Chirag Heart Care on +91 81200 12121. The team will guide you to the nearest appropriate emergency or cath-lab facility. For an ambulance, call 108 or 112. Do not drive yourself with severe chest pain.
 
 ### Coming with an elderly parent
 
@@ -202,9 +201,7 @@ Let the team know when booking that you were last seen at a different location.
 
 ### Tests at each location
 
-ECG is available at every OPD. Echo, treadmill test, Holter and 24-hour BP monitoring are usually done in Raipur. If you are seen elsewhere and need one of these tests, the team will help you book it.
-
-Blood tests can usually be done at the hospital laboratory at each location, or at a laboratory near your home.
+OPD consultation and ECG are available at both centres. Echo, TMT, Holter, ambulatory BP and cath-lab procedures are coordinated through the appropriate centre, with reports reviewed by Dr. Chirag.
 
 ### Finding us on the map
 
@@ -240,15 +237,13 @@ Bring water, your medicines and something to read, especially on busy days.
 
 A family member or friend is welcome to join the consultation. A second person often remembers details of the plan that the patient may miss, and can help with medicines at home.
 
-Chosen your OPD?
-
 ## Coming from outside Raipur.
 
 Many patients travel in from other towns and districts of Chhattisgarh. A little planning means one trip can cover the consultation and most tests.
 
 ### Plan the day around the tests
 
-If you think you may need an echo, a treadmill test or blood tests, come to the Raipur OPD and arrive early in the morning OPD. Dr. Chirag decides the right tests for you after examining you, so no test is repeated or wasted. Most routine tests can be done the same day, and he goes through the results with you before you leave.
+If you think you may need an echo, a treadmill test or blood tests, come to Chirag Heart Care, Raipur and arrive early in the morning OPD. Dr. Chirag decides the right tests for you after examining you, so no test is repeated or wasted. Most routine tests can be done the same day, and he goes through the results with you before you leave.
 
 ### If a fasting test may be needed
 
@@ -260,15 +255,19 @@ Old ECGs, echo reports, discharge papers, angiography CDs and the strips of ever
 
 ### Follow-up without another long trip
 
-After the first visit, many follow-ups can be planned at the OPD nearest your home, at Bhilai or at the monthly Sunday OPDs. Questions about reports can be sent on WhatsApp to +91 81200 12121, and the team will tell you whether a visit is needed.
+After the first visit, many follow-ups can be planned at the centre nearest your home, Chirag Heart Care, Raipur or Chirag Heart Care, Bhilai. Questions about reports can be sent on WhatsApp to +91 81200 12121, and the team will tell you whether a visit is needed.
 
-Patients usually come from:.
+
+Chosen your OPD?
+
+
+Chosen your OPD?
 
 ## Book the day. We will confirm the time.
 
 [Book a visit](/book/) [Call 81200 12121](tel:+918120012121)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
 

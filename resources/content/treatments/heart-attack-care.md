@@ -9,7 +9,7 @@ ogImage: "/images/s-angio.jpg"
 reviewer: "Dr. Chirag Agrawal"
 lastReviewed: "2026-12-04"
 previewFile: "generated: scripts/treatment-pages/pages/heart_attack_care.py"
-wordCount: 2683
+wordCount: 2684
 faqs:
   - q: "Is it gas or a heart attack?"
     a: "You cannot tell at home. Pain with sweating, breathlessness or spreading to the arm or jaw needs an ECG straight away. Call +91 81200 12121."
@@ -65,7 +65,7 @@ Chest pain, pressure or heaviness for more than a few minutes, often with sweati
 
 ### The first call
 
-Call Chirag Heart Care on +91 81200 12121, and 108 or 112 for an ambulance. Do not drive yourself.
+Call Chirag Heart Care on +91 81200 12121, and call 108 or 112 for an ambulance. Do not drive yourself.
 
 ### The treatment
 
@@ -291,8 +291,8 @@ Sources and further reading
 ## What this page is based on.
 
 - [ESC 2023 Guidelines for the management of acute coronary syndromes](https://doi.org/10.1093/eurheartj/ehad191)
-- [NICE NG185 - Acute coronary syndromes](https://www.nice.org.uk/guidance/ng185)
-- [WHO - Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))
+- [NICE NG185: Acute coronary syndromes](https://www.nice.org.uk/guidance/ng185)
+- [WHO: Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))
 - [Cardiological Society of India](https://www.csi.org.in/)
 
 Questions
@@ -346,7 +346,7 @@ Related
 
 Medically reviewed by Dr. Chirag Agrawal · 4 December 2026. This guide explains the usual approach and does not replace advice about your own heart.
 
-**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108 or 112](tel:108) for an ambulance.
+**Chest pain right now?** Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack. Call Chirag Heart Care on [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Had a heart attack, or afraid of one?
 
@@ -356,6 +356,6 @@ Book a follow-up or a risk check. Dr. Chirag will review your reports, medicines
 
 [Book a visit](/book/) [All treatments](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 Raipur · Bhilai

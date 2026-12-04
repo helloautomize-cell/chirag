@@ -98,7 +98,7 @@ A 34-year-old software engineer working from home in Raipur came with BP around 
 
 ## When to See a Doctor
 
-Book a cardiology review if you are under 40 and your BP is repeatedly above 140/90. Seek same-day emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
+Book a cardiology review if you are under 40 and your BP is repeatedly above 140/90. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - BP above 180/120 with severe headache or blurred vision
 - Chest pain or breathlessness

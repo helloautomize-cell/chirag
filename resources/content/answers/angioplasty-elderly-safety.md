@@ -32,7 +32,7 @@ faqs:
  - q: "How long should elderly patients take blood thinners after a stent?"
    a: "Typically, two blood thinners are taken for 6 to 12 months after a stent, followed by one long term. In elderly patients at high bleeding risk, shorter durations of dual therapy, such as one to three months, may be used. Your cardiologist will choose based on bleeding and clot risk."
  - q: "My father had a heart attack and doctors recommend angioplasty. Which hospital should we consider in Raipur?"
-   a: "Choose a hospital with a 24-hour cath lab, an interventional cardiologist, ICU and emergency support. Speed matters in a heart attack. Dr. Chirag Agrawal performs angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance at once for chest pain."
+   a: "Choose a hospital with a 24-hour cath lab, an interventional cardiologist, ICU and emergency support. Speed matters in a heart attack. Dr. Chirag Agrawal performs angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. For chest pain, call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance."
  - q: "Can elderly patients have angioplasty under local anaesthesia?"
    a: "Yes. Angioplasty is routinely done under local anaesthesia at the wrist or groin, with mild sedation if needed. General anaesthesia is rarely required. This makes it suitable for elderly patients who may not tolerate general anaesthesia well. Patients can usually talk and eat soon after."
  - q: "What are the alternatives to angioplasty for elderly patients?"
@@ -103,7 +103,7 @@ A 78-year-old retired headmaster from Raipur, with diabetes and mild kidney dise
 
 ## When to See a Doctor
 
-For elderly patients, symptoms of heart attack can be subtle. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
+For elderly patients, symptoms of heart attack can be subtle. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Chest discomfort, pressure or pain
 - Sudden breathlessness, sweating or weakness
@@ -130,7 +130,7 @@ Typically, two blood thinners are taken for 6 to 12 months after a stent, follow
 
 ### My father had a heart attack and doctors recommend angioplasty. Which hospital should we consider in Raipur?
 
-Choose a hospital with a 24-hour cath lab, an interventional cardiologist, ICU and emergency support. Speed matters in a heart attack. Dr. Chirag Agrawal performs angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance at once for chest pain.
+Choose a hospital with a 24-hour cath lab, an interventional cardiologist, ICU and emergency support. Speed matters in a heart attack. Dr. Chirag Agrawal performs angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. For chest pain, call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance.
 
 ### Can elderly patients have angioplasty under local anaesthesia?
 

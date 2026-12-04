@@ -137,9 +137,9 @@ PAGE = {
     ],
     "refs": [
         ("esc-pad-2024", "ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases", "https://doi.org/10.1093/eurheartj/ehae179"),
-        ("coral-2014", "CORAL trial - Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)", "https://doi.org/10.1056/NEJMoa1310753"),
-        ("niddk-ras", "NIDDK - Renal artery stenosis", "https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis"),
-        ("nice-htn", "NICE NG136 - Hypertension in adults", "https://www.nice.org.uk/guidance/ng136"),
+        ("coral-2014", "CORAL trial: Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)", "https://doi.org/10.1056/NEJMoa1310753"),
+        ("niddk-ras", "NIDDK: Renal artery stenosis", "https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis"),
+        ("nice-htn", "NICE NG136: Hypertension in adults", "https://www.nice.org.uk/guidance/ng136"),
     ],
     "faqs": [
         ("Will I stop BP tablets after a stent?", "Usually not completely. Many people need fewer tablets, but most still need some."),

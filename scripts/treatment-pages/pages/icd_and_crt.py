@@ -116,7 +116,7 @@ PAGE = {
         "followup": [
             ("Your follow-up schedule", [
                 "The wound is checked at about one week. The device is checked at around four to six weeks, then every three to six months, with an echo after CRT to see how the heart is responding.",
-                "Call +91 81200 12121 the same day after a single shock if you feel well. Call at once, and 108 or 112 for an ambulance, after two or more shocks, a shock with chest pain or breathlessness, or fainting. Redness, swelling or discharge at the wound also needs a quick check.",
+                "Call +91 81200 12121 the same day after a single shock if you feel well. After two or more shocks, a shock with chest pain or breathlessness, or fainting, call at once and call 108 or 112 for an ambulance. Redness, swelling or discharge at the wound also needs a quick check.",
             ]),
         ],
         "cost": [
@@ -144,8 +144,8 @@ PAGE = {
     "refs": [
         ("esc-va-2022", "ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death", "https://doi.org/10.1093/eurheartj/ehac262"),
         ("esc-pacing-2021", "ESC 2021 Guidelines on cardiac pacing and cardiac resynchronisation therapy", "https://doi.org/10.1093/eurheartj/ehab364"),
-        ("nice-ta314", "NICE TA314 - Implantable cardioverter defibrillators and cardiac resynchronisation therapy", "https://www.nice.org.uk/guidance/ta314"),
-        ("esc-hf", "ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"),
+        ("nice-ta314", "NICE TA314: Implantable cardioverter defibrillators and cardiac resynchronisation therapy", "https://www.nice.org.uk/guidance/ta314"),
+        ("esc-hf", "ESC: Guidelines for the diagnosis and treatment of acute and chronic heart failure", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"),
     ],
     "faqs": [
         ("Does an ICD shock hurt?", "It is a sudden kick in the chest that lasts a second. Many fast rhythms are stopped by painless rapid pacing before a shock is needed."),

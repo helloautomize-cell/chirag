@@ -140,8 +140,8 @@ PAGE = {
     ],
     "refs": [
         ("esc-achd-2020", "ESC 2020 Guidelines for the management of adult congenital heart disease", "https://doi.org/10.1093/eurheartj/ehaa554"),
-        ("aha", "American Heart Association - Guidelines and statements", "https://professional.heart.org/en/guidelines-and-statements"),
-        ("esc", "European Society of Cardiology - Guidelines", "https://www.escardio.org/Guidelines"),
+        ("aha", "American Heart Association: Guidelines and statements", "https://professional.heart.org/en/guidelines-and-statements"),
+        ("esc", "European Society of Cardiology: Guidelines", "https://www.escardio.org/Guidelines"),
         ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
     ],
     "faqs": [

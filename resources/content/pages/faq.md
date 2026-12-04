@@ -48,9 +48,9 @@ faqs:
  - q: "Can I exercise if I have a heart condition?"
    a: "Usually yes, and it often helps, but the right amount depends on your condition. Ask for a plan: how long, how hard, and which warning signs mean you should stop."
  - q: "What are the warning signs of a heart attack?"
-   a: "Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away. Do not drive yourself."
+   a: "Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call Chirag Heart Care on +91 81200 12121 straight away, or 108 or 112 for an ambulance. Do not drive yourself."
  - q: "Can I message the clinic on WhatsApp in an emergency?"
-   a: "No. WhatsApp is for bookings and reports, and it is not watched every minute. In an emergency, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance and go to the nearest hospital with emergency care."
+   a: "No. WhatsApp is for bookings and reports, and it is not watched every minute. In a heart emergency, call Chirag Heart Care on +91 81200 12121 so the team can guide you and get the cath lab ready at Aarogya Hospital, Raipur. If you need an ambulance, call 108 or 112."
 ---
 
 Questions and answers
@@ -63,7 +63,13 @@ Search questions
 
 Asked most often
 
-*01* **If my ECG is normal, is my heart fine?** *02* **What is the difference between angiography and angioplasty?** *03* **Is every chest pain a heart problem?** [Visits and booking6](#visits) [Heart tests4](#tests) [Procedures4](#procedures) [Living with it4](#living) [Emergencies2](#urgent)
+01 **If my ECG is normal, is my heart fine?**
+
+02 **What is the difference between angiography and angioplasty?**
+
+03 **Is every chest pain a heart problem?**
+
+[Visits and booking8](#visits) [Heart tests4](#tests) [Procedures9](#procedures) [Living with it4](#living) [Emergencies4](#urgent)
 
 ## Visits and booking
 
@@ -90,6 +96,14 @@ Yes, and it often helps. Someone who knows your history can remember details you
 What does a consultation cost?
 
 The clinic tells you the consultation fee when it confirms your time, and test charges are explained before any test is done.
+
+Can I use Ayushman Bharat, TPA cashless, BSKY or SECL?
+
+At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are accepted. Whether these schemes apply at Sparsh Hospital, Bhilai, is being confirmed. Please ask before admission so the paperwork is clear.
+
+Do I need a referral for a procedure?
+
+No. Bring your reports or book a consultation first. Dr. Chirag will confirm whether a procedure is needed, explain alternatives and plan admission at the appropriate centre.
 
 ## Heart tests
 
@@ -127,6 +141,26 @@ Will I need medicines after a stent?
 
 Yes. Blood-thinning medicines are essential after a stent, usually for months, and some heart medicines are long term. Never stop them on your own, even for a dental or other procedure, without asking Dr. Chirag first.
 
+Are procedures done at both centres?
+
+Yes. Angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, peripheral angioplasty and renal artery stenting are done at both Chirag Heart Care centres.
+
+What are ICD and CRT?
+
+An ICD protects against dangerous fast heart rhythms. CRT helps selected weak hearts beat in better coordination. Both are implanted only after echo, ECG and medicine review.
+
+What are EPS and RFA?
+
+EPS maps the heart's electrical signals. RFA treats selected fast rhythms at their source through a catheter.
+
+Can a hole in the heart be closed without open surgery?
+
+Selected atrial septal defects can be closed with a device through a vein. Echo measurements decide whether this is safe and suitable.
+
+What is TAVI?
+
+TAVI replaces a severely narrowed aortic valve through a blood vessel, usually from the groin, in selected patients after heart-team assessment.
+
 ## Living with it
 
 My BP is normal at home but high at the clinic. Which one is right?
@@ -149,11 +183,19 @@ Usually yes, and it often helps, but the right amount depends on your condition.
 
 What are the warning signs of a heart attack?
 
-Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away. Do not drive yourself.
+Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call Chirag Heart Care on +91 81200 12121 straight away, or 108 or 112 for an ambulance. Do not drive yourself.
 
 Can I message the clinic on WhatsApp in an emergency?
 
-No. WhatsApp is for bookings and reports, and it is not watched every minute. In an emergency, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance and go to the nearest hospital with emergency care.
+No. WhatsApp is for bookings and reports, and it is not watched every minute. In a heart emergency, call Chirag Heart Care on +91 81200 12121 so the team can guide you and get the cath lab ready at Aarogya Hospital, Raipur. If you need an ambulance, call 108 or 112.
+
+What should I do if chest pain is happening now?
+
+Call Chirag Heart Care on +91 81200 12121 for guidance, or 108 or 112 for an ambulance. Do not drive yourself with severe chest pain, sweating, breathlessness or collapse.
+
+Can a heart attack be treated at Chirag Heart Care?
+
+Primary angioplasty is done at both centres. The first step is emergency assessment and activation of the safest cath-lab pathway for your location and condition.
 
 ### No answer here yet.
 
@@ -161,7 +203,7 @@ Ask the clinic directly. Your question is already written into the message.
 
 [Ask on WhatsApp](#)
 
-Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. General information, not a diagnosis.
+Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. General information, not a diagnosis.Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Chirag Heart Care, Raipur.
 
 Still unsure?
 
@@ -230,43 +272,3 @@ Never stop either type without asking, especially after a stent. Tell any doctor
 Cardiac rehabilitation is a supervised programme of exercise, education and support after a heart attack, stent, bypass or with heart failure. It helps people regain strength and confidence and lowers the chance of another event.
 
 Ask whether a programme or a home-based plan suits you.
-
-
-Additional questions
-
-### Can I use Ayushman Bharat, TPA cashless, BSKY or SECL?
-
-At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are accepted. Whether these schemes apply at Sparsh Hospital, Bhilai, is being confirmed. Please ask before admission so the paperwork is clear.
-
-### Do I need a referral for a procedure?
-
-No. Bring your reports or book a consultation first. Dr. Chirag will confirm whether a procedure is needed, explain alternatives and plan admission at the appropriate centre.
-
-### Are procedures done at both centres?
-
-Yes. Angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, peripheral angioplasty and renal artery stenting are done at both Chirag Heart Care centres.
-
-### What are ICD and CRT?
-
-An ICD protects against dangerous fast heart rhythms. CRT helps selected weak hearts beat in better coordination. Both are implanted only after echo, ECG and medicine review.
-
-### What are EPS and RFA?
-
-EPS maps the heart's electrical signals. RFA treats selected fast rhythms at their source through a catheter.
-
-### Can a hole in the heart be closed without open surgery?
-
-Selected atrial septal defects can be closed with a device through a vein. Echo measurements decide whether this is safe and suitable.
-
-### What is TAVI?
-
-TAVI replaces a severely narrowed aortic valve through a blood vessel, usually from the groin, in selected patients after heart-team assessment.
-
-### What should I do if chest pain is happening now?
-
-Call Chirag Heart Care on +91 81200 12121 for guidance, or 108 or 112 for an ambulance. Do not drive yourself with severe chest pain, sweating, breathlessness or collapse.
-
-### Can a heart attack be treated at Chirag Heart Care?
-
-Primary angioplasty is done at both centres. The first step is emergency assessment and activation of the safest cath-lab pathway for your location and condition.
-
