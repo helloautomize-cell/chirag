@@ -18,7 +18,7 @@ export default function MotionRoot() {
     // Per-page DOM bindings in chc-runtime re-run on every route change.
     document.dispatchEvent(new Event("chc:route"));
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const els = Array.from(document.querySelectorAll<HTMLElement>(".rv,.rise,.strip"));
+    const els = Array.from(document.querySelectorAll<HTMLElement>(".rv,.rise,.strip,.inview"));
     if (reduce) {
       els.forEach((el) => el.classList.add("in"));
       return;

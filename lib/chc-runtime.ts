@@ -42,10 +42,10 @@ function ist(){return new Date(Date.now()+(330+new Date().getTimezoneOffset())*6
 var PLACES=${placesJs};
 function runsOn(p,d){return p.days.indexOf(d.getDay())>-1}
 function fmt(x){var h=Math.floor(x/60),m=x%60,ap=h>=12?'pm':'am';return(h%12||12)+(m?':'+(m<10?'0':'')+m:'')+' '+ap}
-function status(){var d=ist(),m=d.getHours()*60+d.getMinutes(),open=[],next=null;
-  PLACES.forEach(function(p){if(runsOn(p,d))p.slots.forEach(function(s){if(m>=s[0]&&m<s[1])open.push({p:p,s:s})})});
+function status(id){var d=ist(),m=d.getHours()*60+d.getMinutes(),open=[],next=null,L=id?PLACES.filter(function(p){return p.id===id}):PLACES;
+  L.forEach(function(p){if(runsOn(p,d))p.slots.forEach(function(s){if(m>=s[0]&&m<s[1])open.push({p:p,s:s})})});
   for(var k=0;k<40&&!next;k++){var dd=new Date(d.getTime()+k*864e5);
-    PLACES.forEach(function(p){if(!runsOn(p,dd))return;p.slots.forEach(function(s){if(k===0&&s[0]<=m)return;var t=k*1440+s[0]-m;if(!next||t<next.t)next={p:p,s:s,t:t,day:k,date:dd}})})}
+    L.forEach(function(p){if(!runsOn(p,dd))return;p.slots.forEach(function(s){if(k===0&&s[0]<=m)return;var t=k*1440+s[0]-m;if(!next||t<next.t)next={p:p,s:s,t:t,day:k,date:dd}})})}
   return{open:open,next:next,now:d,min:m}}
 /* GA4 exists only after cookie consent; events drop silently before that */
 function track(n,p){if(typeof window.gtag==='function')window.gtag('event',n,p||{})}
@@ -72,6 +72,11 @@ document.addEventListener('toggle',function(e){var d=e.target;
   [].forEach.call(g.querySelectorAll('details[open]'),function(o){if(o!==d)o.open=false})},true);
 /* live OPD chips */
 function live(){var s=status();document.querySelectorAll('[data-live]').forEach(function(el){
+  /* data-live="raipur" or "bhilai" shows that centre only */
+  var id=el.getAttribute('data-live');if(id){var q=status(id);
+    if(q.open.length)el.innerHTML='<i class="pip on"></i>Open now, until '+fmt(q.open[0].s[1]);
+    else if(q.next){var w=q.next.day===0?'today':q.next.day===1?'tomorrow':q.next.date.toLocaleDateString('en-IN',{weekday:'long'});el.innerHTML='<i class="pip"></i>Next OPD '+w+' at '+fmt(q.next.s[0])}
+    return}
   if(s.open.length){var o=s.open[0];el.innerHTML='<i class="pip on"></i>Open now at '+o.p.n+' ('+o.p.v+'), until '+fmt(o.s[1])}
   else if(s.next){var n=s.next,when=n.day===0?'today':n.day===1?'tomorrow':n.date.toLocaleDateString('en-IN',{weekday:'long'});
     el.innerHTML='<i class="pip"></i>Next OPD '+when+' at '+fmt(n.s[0])+', '+n.p.n+(n.p.confirm?' <span class="confirm">CONFIRM</span>':'')}})}

@@ -38,31 +38,39 @@ The hospitals
 
 Directions open in Google Maps. Calls and WhatsApp messages go to the same clinic number, whichever OPD you choose.
 
-![Aarogya Hospital and Research Center, Shankar Nagar, Raipur](/images/hospital.jpg)
+![Aarogya Hospital and Research Center, Shankar Nagar, Raipur](/images/hospital.jpg) Cath lab on site
 
 Main centre
 
 ### Chirag Heart Care, Raipur
+
+at Aarogya Hospital and Research Center
 
 Near Saicus Gym, Shankar Nagar, Raipur, Chhattisgarh 492004
 
 - Monday to Saturday
 - Morning: 11 am to 2 pm
 - Evening: 7 pm to 8 pm
-- Tests and the cath lab on site
+- Tests, procedures and the cath lab on site
 
 [Directions](https://maps.app.goo.gl/dof6tqat7FdgxyPc7) [Call](tel:+918120012121) [Book here](/book/)
+
+Afternoon OPD
 
 Afternoon centre
 
 ### Chirag Heart Care, Bhilai
 
-Bhilai
+at Sparsh Hospital
 
-- 3 pm to 5 pm
+Bhilai, Chhattisgarh
+
 - Monday to Saturday
+- Afternoon: 3 pm to 5 pm
+- Consultation, ECG and procedures
+- Same doctor, same follow-up as Raipur
 
-[Directions](https://www.google.com/maps/search/?api=1&query=Sparsh+Hospital+Bhilai) [Book](/book/)
+[Directions](https://www.google.com/maps/search/?api=1&query=Sparsh+Hospital+Bhilai) [Call](tel:+918120012121) [Book here](/book/)
 
 Coming to Raipur
 
@@ -113,7 +121,14 @@ Payment and schemes
 
 ### Ask before admission
 
-Ayushman Bharat, TPA cashless, BSKY and SECL are accepted at Chirag Heart Care, Raipur. Whether these apply at Sparsh Hospital, Bhilai, is being confirmed. The team will explain the paperwork.
+Accepted at Chirag Heart Care, Raipur:
+
+- Ayushman Bharat
+- TPA cashless
+- BSKY
+- SECL
+
+Whether these apply at Chirag Heart Care, Bhilai (Sparsh Hospital) is being confirmed. Before any procedure you get a written estimate, and the team explains the paperwork.
 
 From another town?
 
@@ -256,9 +271,6 @@ Old ECGs, echo reports, discharge papers, angiography CDs and the strips of ever
 ### Follow-up without another long trip
 
 After the first visit, many follow-ups can be planned at the centre nearest your home, Chirag Heart Care, Raipur or Chirag Heart Care, Bhilai. Questions about reports can be sent on WhatsApp to +91 81200 12121, and the team will tell you whether a visit is needed.
-
-
-Chosen your OPD?
 
 
 Chosen your OPD?
