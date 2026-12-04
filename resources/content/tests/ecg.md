@@ -86,7 +86,7 @@ Urgent
 
 ### Chest pain or pressure
 
-An ECG can show a heart attack in progress. If the pain is happening now, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance first.
+An ECG can show a heart attack in progress. If the pain is happening now, do not wait for a test. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 Symptoms
 
@@ -298,7 +298,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
+[Call Chirag Heart Care on +91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance
 
 Have a symptom?
 
@@ -308,7 +308,7 @@ Book a visit and tell Dr. Chirag what you feel. An ECG is often done the same da
 
 [Book a visit](/book/) [All heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) or [112](tel:112) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-explain.jpg)
 
@@ -316,6 +316,6 @@ Raipur · Bhilai
 
 ## Sources and further reading
 
-- [American College of Cardiology - Guidelines and clinical documents](https://www.acc.org/guidelines)
-- [American Heart Association - Guidelines and statements](https://professional.heart.org/en/guidelines-and-statements)
+- [American College of Cardiology: Guidelines and clinical documents](https://www.acc.org/guidelines)
+- [American Heart Association: Guidelines and statements](https://professional.heart.org/en/guidelines-and-statements)
 - [Cardiological Society of India](https://www.csi.org.in/)

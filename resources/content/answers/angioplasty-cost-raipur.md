@@ -107,7 +107,7 @@ A 59-year-old farmer from a village near Raipur was advised angioplasty elsewher
 
 ## When to See a Doctor
 
-Do not delay treatment because of cost during a heart attack. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
+Do not delay treatment because of cost during a heart attack. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Chest pain lasting more than 10 minutes
 - Chest pain with sweating, vomiting or breathlessness

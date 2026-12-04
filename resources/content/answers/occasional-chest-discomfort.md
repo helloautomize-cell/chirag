@@ -88,7 +88,7 @@ Common non-heart causes include acidity and reflux, muscle strain, costochondrit
 
 ## When is chest discomfort an emergency?
 
-Chest discomfort is an emergency when it lasts more than 10 minutes, comes at rest, is severe, or comes with sweating, breathlessness, vomiting, fainting or a feeling of doom. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately. Do not drive yourself.
+Chest discomfort is an emergency when it lasts more than 10 minutes, comes at rest, is severe, or comes with sweating, breathlessness, vomiting, fainting or a feeling of doom. Call Chirag Heart Care on +91 81200 12121 immediately, or 108 or 112 for an ambulance. Do not drive yourself.
 
 ## Who is at higher risk of heart-related chest pain?
 
@@ -100,7 +100,7 @@ A 44-year-old IT manager from Raipur had chest heaviness on climbing stairs for 
 
 ## When to See a Doctor
 
-See a cardiologist within a few days for chest discomfort on exertion. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
+See a cardiologist within a few days for chest discomfort on exertion. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Chest pain lasting more than 10 minutes
 - Chest pain at rest or waking you from sleep

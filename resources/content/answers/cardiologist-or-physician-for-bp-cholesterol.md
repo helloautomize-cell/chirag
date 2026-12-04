@@ -110,7 +110,7 @@ See a cardiologist soon if, along with high BP or cholesterol, you notice:
 - Palpitations or fainting
 - Swelling of the feet
 
-For chest pain lasting more than 10 minutes, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately.
+For chest pain lasting more than 10 minutes, call Chirag Heart Care on +91 81200 12121 immediately, or 108 or 112 for an ambulance.
 
 ## Doctor's Note
 

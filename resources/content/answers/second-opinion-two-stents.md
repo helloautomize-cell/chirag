@@ -115,7 +115,7 @@ A 52-year-old shop owner from Bhilai was advised two stents after a positive tre
 
 ## When to See a Doctor
 
-Seek emergency care immediately (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) if, while deciding, you have:
+While you decide, call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Chest pain at rest or lasting more than 10 minutes
 - Chest pain with sweating, breathlessness or vomiting

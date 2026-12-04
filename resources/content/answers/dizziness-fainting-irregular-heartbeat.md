@@ -113,7 +113,7 @@ A 69-year-old homemaker from Raipur fainted three times in two months, once inju
 
 ## When to See a Doctor
 
-See a cardiologist soon for repeated dizziness or any unexplained faint. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
+See a cardiologist soon for repeated dizziness or any unexplained faint. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Fainting with chest pain or breathlessness
 - Fainting during exertion

@@ -91,7 +91,7 @@ A 34-year-old school teacher from Raipur was told she had a "leaking valve" duri
 
 ## When to See a Doctor
 
-See a cardiologist soon if your echo shows a moderate or severe leak. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
+See a cardiologist soon if your echo shows a moderate or severe leak. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Sudden severe breathlessness
 - Fainting

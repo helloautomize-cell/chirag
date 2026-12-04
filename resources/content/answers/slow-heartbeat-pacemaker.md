@@ -105,7 +105,7 @@ A 74-year-old retired clerk from Raipur fainted twice in a month. His family tho
 
 ## When to See a Doctor
 
-See a cardiologist soon if you have a slow pulse with tiredness or breathlessness. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
+See a cardiologist soon if you have a slow pulse with tiredness or breathlessness. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Fainting or near-fainting
 - Heart rate below 40 with dizziness or confusion

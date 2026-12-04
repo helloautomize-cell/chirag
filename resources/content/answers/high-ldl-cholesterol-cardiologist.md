@@ -109,7 +109,7 @@ See a cardiologist if your LDL is 190 or above, or if you have high LDL with:
 - Breathlessness on exertion
 - A close relative with early heart attack
 
-Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance if chest pain lasts more than 10 minutes.
+If chest pain lasts more than 10 minutes, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 ## Doctor's Note
 

@@ -97,7 +97,7 @@ A 63-year-old farmer from near Raipur was brought by his son with breathlessness
 
 ## When to See a Doctor
 
-See a cardiologist soon if your echo shows EF below 50 percent. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
+See a cardiologist soon if your echo shows EF below 50 percent. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Breathlessness at rest or waking up gasping
 - Chest pain

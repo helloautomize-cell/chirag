@@ -27,7 +27,7 @@ export default function SiteFooter() {
               height="48"
             />
             <p>
-              {site.address.hospital}, {site.address.street.toLowerCase()}, {site.address.city}{" "}
+              {site.address.hospital}, {site.address.street.charAt(0).toLowerCase() + site.address.street.slice(1)}, {site.address.city}{" "}
               {site.address.postal}
             </p>
             <p style={{ marginTop: 10 }}>

@@ -111,7 +111,7 @@ const PUBLICATIONS = [
     title:
       "Accidental cannulation of amoebic liver abscess during pericardiocentesis: a case report",
     authors: "Somil Verma, Chirag Agrawal, Puneet Gupta, Anunay Gupta",
-    journal: "European Heart Journal - Case Reports",
+    journal: "European Heart Journal: Case Reports",
     datePublished: "2024-09-19",
     doi: "https://doi.org/10.1093/ehjcr/ytae482",
   },

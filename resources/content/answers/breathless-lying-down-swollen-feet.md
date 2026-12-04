@@ -108,7 +108,7 @@ A 72-year-old grandmother from Raipur was brought by her daughter because she ha
 
 ## When to See a Doctor
 
-See a cardiologist within a few days if you have swollen feet with breathlessness on lying flat. Go to emergency care immediately (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
+See a cardiologist within a few days if you have swollen feet with breathlessness on lying flat. Call Chirag Heart Care on +91 81200 12121 at once, or 108 or 112 for an ambulance, if you have any of these:
 
 - Breathlessness at rest or waking up gasping
 - Frothy or pink sputum
