@@ -35,7 +35,7 @@ const PROFILES = [
    sameAs. The registration number sits in `identifier` (still to be
    confirmed with the doctor: council and number). */
 
-/* Public professional profiles — physician sameAs only, not clinic/org.
+/* Public professional profiles - physician sameAs only, not clinic/org.
    ORCID 0009-0008-6836-7470 verified against the EHJ Case Reports paper. */
 const ORCID_URL = "https://orcid.org/0009-0008-6836-7470";
 const PHYSICIAN_SAMEAS = [
@@ -44,7 +44,7 @@ const PHYSICIAN_SAMEAS = [
 ];
 
 /* LocalBusiness price signals: fees shared on confirmation (book.md), so a
-   relative band only — Practo shows Raipur cardiologists at ₹300–₹1,050. */
+   relative band only - Practo shows Raipur cardiologists at ₹300-₹1,050. */
 const PRICE_RANGE = "₹₹";
 const PAYMENT_ACCEPTED = "Cash, Credit Card, Debit Card, UPI, Net Banking";
 const CURRENCIES = "INR";
@@ -101,10 +101,10 @@ const AFFILIATIONS = [
     })),
 ];
 
-/* Every town with an OPD (Raipur, Bhilai, Kharsia, Raigarh). */
+/* Every town with an OPD (Raipur and Bhilai). */
 const OPD_TOWNS = Array.from(new Set(site.opd.map((o) => o.town)));
 
-/* Peer-reviewed publications verified via ORCID 0009-0008-6836-7470 —
+/* Peer-reviewed publications verified via ORCID 0009-0008-6836-7470 -
    emitted as ScholarlyArticle nodes on /about/. */
 const PUBLICATIONS = [
   {
@@ -136,7 +136,14 @@ const WIKIPEDIA: Record<string, string> = {
   "/tests/treadmill-test-tmt/": "https://en.wikipedia.org/wiki/Cardiac_stress_test",
   "/treatments/coronary-angiography/": "https://en.wikipedia.org/wiki/Coronary_catheterization",
   "/treatments/angioplasty-and-stents/": "https://en.wikipedia.org/wiki/Percutaneous_coronary_intervention",
+  "/treatments/heart-attack-care/": "https://en.wikipedia.org/wiki/Myocardial_infarction",
   "/treatments/pacemaker/": "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker",
+  "/treatments/icd-and-crt/": "https://en.wikipedia.org/wiki/Implantable_cardioverter-defibrillator",
+  "/treatments/eps-and-rfa/": "https://en.wikipedia.org/wiki/Cardiac_electrophysiology",
+  "/treatments/asd-device-closure/": "https://en.wikipedia.org/wiki/Atrial_septal_defect",
+  "/treatments/tavi/": "https://en.wikipedia.org/wiki/Transcatheter_aortic_valve_replacement",
+  "/treatments/peripheral-angioplasty/": "https://en.wikipedia.org/wiki/Peripheral_artery_disease",
+  "/treatments/renal-artery-stenting/": "https://en.wikipedia.org/wiki/Renal_artery_stenosis",
   "/treatments/high-blood-pressure/": "https://en.wikipedia.org/wiki/Hypertension",
   "/treatments/cholesterol/": "https://en.wikipedia.org/wiki/Hypercholesterolemia",
   "/treatments/heart-failure/": "https://en.wikipedia.org/wiki/Heart_failure",
@@ -261,14 +268,13 @@ function clinicNode(full: boolean): Node {
   base.email = site.email;
   // Directory listings carry these brand spellings (Doczone, Zospital).
   base.alternateName = ["Chirag Heart Clinic", "Chirag Care"];
-  // No amenity claims: the clinic runs an OPD only. It offers no emergency
-  // service, pharmacy or diagnostics of its own; in an emergency patients
-  // are told to call 108 or 112 (site.emergency).
+  // Emergency and appointment contact points are declared explicitly below.
+  // The practice does not claim a pharmacy or diagnostics business of its own.
   base.photos = [
     {
       "@type": "ImageObject",
       contentUrl: abs("/images/hospital.jpg"),
-      name: "Aarogya Hospital, Shankar Nagar — Chirag Heart Care's building",
+      name: "Aarogya Hospital, Shankar Nagar - Chirag Heart Care's building",
     },
     {
       "@type": "ImageObject",
@@ -299,16 +305,51 @@ function clinicNode(full: boolean): Node {
   base.employee = { "@id": IDS.physician };
   base.parentOrganization = { "@id": IDS.organization };
   base.availableService = serviceList();
+  const centreNodes = site.opd.map((o) => ({
+    "@type": "MedicalClinic",
+    "@id": `${SITE_URL}/#clinic-${o.id}`,
+    name: o.brandName,
+    telephone: site.phone.e164,
+    containedInPlace: {
+      "@type": "Hospital",
+      name: o.venue,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: o.town,
+        addressRegion: site.address.region,
+        addressCountry: site.address.country,
+      },
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: o.town,
+      addressRegion: site.address.region,
+      addressCountry: site.address.country,
+    },
+    availableService: serviceList(),
+  }));
+  base.department = centreNodes;
+  base.location = centreNodes.map((n) => ({ "@id": n["@id"] }));
   base.openingHoursSpecification = OPD_SPEC;
   base.isAcceptingNewPatients = true;
   base.knowsLanguage = [...site.person.knownLanguages];
-  base.contactPoint = {
-    "@type": "ContactPoint",
-    telephone: site.phone.e164,
-    contactType: "appointments",
-    availableLanguage: [...site.person.knownLanguages],
-    url: `https://wa.me/${site.whatsapp}`,
-  };
+  base.contactPoint = [
+    {
+      "@type": "ContactPoint",
+      telephone: site.phone.e164,
+      contactType: "emergency",
+      areaServed: "IN",
+      availableLanguage: [...site.person.knownLanguages],
+    },
+    {
+      "@type": "ContactPoint",
+      telephone: site.phone.e164,
+      contactType: "appointments",
+      areaServed: "IN",
+      availableLanguage: [...site.person.knownLanguages],
+      url: `https://wa.me/${site.whatsapp}`,
+    },
+  ];
   // The /book/ flow builds a WhatsApp appointment request.
   base.potentialAction = {
     "@type": "ReserveAction",
@@ -345,23 +386,25 @@ function physicianNode(full: boolean): Node {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "degree",
     name: e.note ? `${e.degree} (${e.note})` : e.degree,
+    description: e.institution,
   }));
-  base.alumniOf = site.person.education
-    .filter((e) => !e.institution.includes("[CONFIRM"))
-    .map((e) => {
-      const comma = e.institution.lastIndexOf(",");
-      return {
-        "@type": "CollegeOrUniversity",
-        name: comma === -1 ? e.institution : e.institution.slice(0, comma).trim(),
-        address:
-          comma === -1
-            ? undefined
-            : e.institution
-                .slice(comma + 1)
-                .replace(/\s*\(\d{4}\)\s*$/, "")
-                .trim(),
-      };
-    });
+  base.alumniOf = [
+    {
+      "@type": "CollegeOrUniversity",
+      name: "Jawaharlal Nehru Medical College, Datta Meghe Institute of Medical Sciences",
+      address: "Sawangi (Meghe), Wardha",
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      name: "Nalanda Medical College and Hospital",
+      address: "Patna",
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      name: "Vardhman Mahavir Medical College and Safdarjung Hospital",
+      address: "New Delhi",
+    },
+  ];
   base.award = [...site.person.awards];
   base.knowsAbout = [...site.person.knowsAbout];
   base.honorificSuffix = site.person.qualifications;
@@ -379,8 +422,8 @@ function physicianNode(full: boolean): Node {
       : [
           {
             "@type": "PropertyValue",
-            propertyID: "Medical Council Registration",
-            value: site.person.registration,
+            propertyID: "Chhattisgarh Medical Council",
+            value: "CGMC 17355/2026",
           },
         ]),
   ];
@@ -560,14 +603,22 @@ const ALT_NAMES: Record<string, string[]> = {
   "/treatments/high-blood-pressure/": ["Hypertension", "High BP", "uchch raktchaap"],
   "/treatments/cholesterol/": ["High cholesterol", "Dyslipidaemia"],
   "/treatments/heart-failure/": ["Congestive heart failure", "Weak heart pumping"],
-  "/treatments/coronary-angiography/": ["Coronary angiogram", "Cardiac catheterisation"],
+  "/treatments/coronary-angiography/": ["Coronary angiogram", "Cardiac catheterisation", "CAG"],
   "/treatments/angioplasty-and-stents/": [
     "Coronary angioplasty",
     "PCI",
     "Percutaneous coronary intervention",
+    "PTCA",
     "stent dalna",
   ],
   "/treatments/pacemaker/": ["Pacemaker implantation", "Permanent pacemaker"],
+  "/treatments/heart-attack-care/": ["Primary angioplasty", "Primary PCI", "Heart attack treatment", "STEMI care"],
+  "/treatments/icd-and-crt/": ["ICD implantation", "CRT implantation", "Cardiac resynchronisation therapy"],
+  "/treatments/eps-and-rfa/": ["Electrophysiology study", "Radiofrequency ablation", "Rhythm ablation"],
+  "/treatments/asd-device-closure/": ["ASD closure", "Hole in the heart device closure"],
+  "/treatments/tavi/": ["Transcatheter aortic valve implantation", "TAVR"],
+  "/treatments/peripheral-angioplasty/": ["Peripheral angioplasty", "Leg artery angioplasty", "PAD treatment"],
+  "/treatments/renal-artery-stenting/": ["Renal artery angioplasty", "Renal artery stenosis treatment"],
   "/treatments/valve-disease/": ["Valvular heart disease", "Heart valve disease"],
   "/treatments/structural-heart/": ["Structural heart intervention"],
   "/treatments/congenital-heart-disease/": ["Congenital heart defect", "Hole in the heart"],
@@ -602,6 +653,31 @@ const PROCEDURE_DETAIL: Record<string, { procedureType?: string; bodyLocation: s
     bodyLocation: "Heart",
   },
   "/treatments/pacemaker/": { bodyLocation: "Heart" },
+  "/treatments/heart-attack-care/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Coronary arteries",
+  },
+  "/treatments/icd-and-crt/": { bodyLocation: "Heart" },
+  "/treatments/eps-and-rfa/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Heart",
+  },
+  "/treatments/asd-device-closure/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Atrial septum",
+  },
+  "/treatments/tavi/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Aortic valve",
+  },
+  "/treatments/peripheral-angioplasty/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Leg arteries",
+  },
+  "/treatments/renal-artery-stenting/": {
+    procedureType: "https://schema.org/PercutaneousProcedure",
+    bodyLocation: "Renal arteries",
+  },
 };
 
 function procedureNode(p: ContentPage): Node {
@@ -614,7 +690,7 @@ function procedureNode(p: ContentPage): Node {
     ...(alt.length ? { alternateName: alt } : {}),
     url: abs(p.url),
     description: p.fm.description,
-    // provider is declared on Service/Action, not MedicalEntity — the page's
+    // provider is declared on Service/Action, not MedicalEntity - the page's
     // Service node carries that link instead.
     ...(isCondition ? {} : { relevantSpecialty: "Cardiovascular" }),
   };
@@ -685,7 +761,7 @@ function articleNode(p: ContentPage): Node {
     description: p.fm.description,
     image: abs(p.fm.ogImage),
     author: { "@id": IDS.physician },
-    // reviewedBy is a WebPage property — the MedicalWebPage node carries it.
+    // reviewedBy is a WebPage property - the MedicalWebPage node carries it.
     publisher: { "@id": IDS.organization },
     mainEntityOfPage: { "@id": `${abs(p.url)}#webpage` },
     ...(p.datePublished ? { datePublished: p.datePublished } : {}),

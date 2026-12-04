@@ -17,7 +17,7 @@ function registrationLine(): string {
 
 /** The strongest verifiable facts, one paragraph (llms.txt `>` + llms-full head). */
 function factsParagraph(): string {
-  return `${site.person.name} is an interventional cardiologist in ${site.address.city}, ${site.address.region}, India. He holds an MBBS with a gold medal and nine distinctions, an MD in Medicine with a gold medal, and a DM in Cardiology from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi. He has been in practice for more than 6 years and sees patients at Aarogya Hospital, Shankar Nagar, ${site.address.city}, at Sparsh Hospital, Bhilai, and at monthly OPDs in Kharsia and Raigarh.`;
+  return `${site.person.name} is a consultant interventional cardiologist at Chirag Heart Care in Raipur and Bhilai, Chhattisgarh, India. He holds an MBBS from Jawaharlal Nehru Medical College, DMIMS, Sawangi (Meghe), Wardha (2017) with a gold medal and nine distinctions; an MD in Medicine from Nalanda Medical College and Hospital, Patna (2022) with a gold medal; and a DM in Cardiology from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi (2025). He sees patients at Chirag Heart Care at Aarogya Hospital, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai. Every procedure is done by Dr. Chirag himself at both centres.`;
 }
 
 function privateFactLines(): string[] {
@@ -75,19 +75,21 @@ export function llmsTxt(): string {
     "## Key facts",
     `- ${site.person.name}, ${site.person.title}, ${site.address.city}, ${site.address.region}`,
     `- Qualifications: MBBS (gold medal, nine distinctions); MD Medicine (gold medal); DM Cardiology, VMMC and Safdarjung Hospital, New Delhi`,
-    `- Main OPD: ${site.address.hospital}, ${site.address.street}, ${site.address.city} ${site.address.postal}`,
-    `- Phone and WhatsApp: ${site.phone.display}`,
+    `- Main centre: Chirag Heart Care at Aarogya Hospital, ${site.address.street}, ${site.address.city} ${site.address.postal}`,
+    "- Bhilai centre: Chirag Heart Care at Sparsh Hospital, Bhilai",
+    `- Phone, WhatsApp and heart emergencies: ${site.phone.display}`,
     "- Booking: WhatsApp or phone. The website does not store booking requests.",
-    "- OPD: Raipur (Aarogya Hospital) Monday to Saturday, 11 am to 2 pm and 7 pm to 8 pm; Bhilai (Sparsh Hospital) Monday to Saturday, 3 pm to 5 pm; Kharsia (Padmavati Hospital) second Sunday of the month, 11 am to 2 pm; Raigarh (Dr. R Patel's Urology and Multispeciality Hospital) second Sunday of the month, 3 pm to 6 pm",
-    "- The clinic is an OPD practice. It does not run an emergency service. In an emergency, call 108 (ambulance) or 112.",
+    "- OPD: Chirag Heart Care, Raipur Monday to Saturday, 11 am to 2 pm and 7 pm to 8 pm; Chirag Heart Care, Bhilai Monday to Saturday, 3 pm to 5 pm",
+    "- Procedures: angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, peripheral angioplasty and renal artery stenting are done at both centres",
+    `- Heart emergency: call Chirag Heart Care on ${site.phone.display}; for an ambulance call 108 or 112`,
+    `- Payment at Raipur: ${site.payments.raipur}`,
     ...privateFactLines().map((l) => `- ${l}`),
-    "- Emergency: call 108 or 112. Do not wait for an appointment with chest pain.",
     "",
     "## Questions patients ask, and the page that answers each",
     ...QUESTIONS.map(([q, u]) => `- ${q}: ${abs(u)}`),
     "",
     "## Which doctor for heart problems",
-    "A cardiologist diagnoses and treats diseases of the heart and blood vessels: chest pain, palpitations, breathlessness, high blood pressure, high cholesterol, heart failure, valve disease and heart conditions present from birth. An interventional cardiologist also treats blocked arteries and rhythm problems through a thin tube in the cath lab, for example angiography, angioplasty with stents and pacemakers.",
+    "A cardiologist diagnoses and treats diseases of the heart and blood vessels: chest pain, palpitations, breathlessness, high blood pressure, high cholesterol, heart failure, valve disease and heart conditions present from birth. An interventional cardiologist also treats blocked arteries, rhythm problems and some structural heart problems through a thin tube in the cath lab, for example angiography, angioplasty with stents, pacemakers, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, and peripheral and renal artery procedures.",
     "",
     "## Words patients use (English plus local languages)",
     ...Object.entries(site.localWords).map(([term, words]) => `- ${term}: ${words}`),

@@ -52,7 +52,7 @@ Problems with the heart's doors and walls, watched closely and treated at the ri
 
 Every treatment
 
-## Ten ways we help.
+## Seventeen ways we help.
 
 Drag the row, or use the arrows. Press **+** on any card for the plain-words version.
 
@@ -184,7 +184,7 @@ Chest pain right now?
 
 In a heart attack, every minute matters. Call an ambulance first.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Our promise
 
@@ -274,8 +274,19 @@ Bring your angiography CD or report. Dr. Chirag will go through it with you and 
 
 [Book a visit](/book/) [See heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
+
+
+Additional procedures
+
+- [Heart attack care](/treatments/heart-attack-care/) - emergency care and primary angioplasty.
+- [ICD and CRT](/treatments/icd-and-crt/) - device therapy for dangerous rhythms and selected heart failure.
+- [EPS and RFA](/treatments/eps-and-rfa/) - mapping and ablation for selected fast rhythms.
+- [ASD device closure](/treatments/asd-device-closure/) - closure of a suitable hole in the heart through a vein.
+- [TAVI](/treatments/tavi/) - transcatheter aortic valve implantation for selected severe aortic stenosis.
+- [Peripheral angioplasty](/treatments/peripheral-angioplasty/) - opening narrowed leg arteries.
+- [Renal artery stenting](/treatments/renal-artery-stenting/) - selected treatment for significant kidney artery narrowing.

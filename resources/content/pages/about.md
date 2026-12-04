@@ -21,9 +21,9 @@ An interventional cardiologist in Raipur, trained in Delhi, who looks after the 
 
 In Hindi, patients also say: dil ke doctor, hriday rog visheshagya.
 
-- MBBS Gold medal, nine distinctions
-- MD Medicine, gold medal
-- DM Cardiology, VMMC and Safdarjung
+- MBBS Jawaharlal Nehru Medical College, DMIMS, Wardha, 2017
+- MD Nalanda Medical College, Patna, 2022
+- DM VMMC and Safdarjung Hospital, New Delhi, 2025
 
 [Book a visit](/book/) [Where he sees patients](/locations-and-timings/)
 
@@ -47,19 +47,19 @@ At a glance
 
 ## The short version.
 
-Training, experience and where to find him, on one screen. Details marked CONFIRM are still being checked with Dr. Chirag before the site goes live.
+Training, experience and where to find him, on one screen. 
 
 Training
 
 ### Three degrees, two gold medals.
 
-**MBBS** Graduated with nine distinctions.
+**MBBS** Jawaharlal Nehru Medical College, DMIMS, Wardha, 2017. Graduated with nine distinctions.
 *★* Gold medal
 
-**MD, Internal Medicine** The whole body first, before the heart alone.
+**MD, Internal Medicine** Nalanda Medical College and Hospital, Patna, 2022. The whole body first, before the heart alone.
 *★* Gold medal
 
-**DM, Cardiology** VMMC and Safdarjung Hospital, New Delhi.
+**DM, Cardiology** Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, 2025.
 
 **Raipur** Now seeing patients from across Chhattisgarh.
 
@@ -77,7 +77,7 @@ Angiography shows the narrowing. Angioplasty opens it with a small balloon, and 
 
 Right now[See every OPD and timing →](/locations-and-timings/)Where he sees patients
 
-### Four OPDs across Chhattisgarh.
+### Two centres across Chhattisgarh.
 
 NOT TO SCALE
 
@@ -87,11 +87,11 @@ Languages
 
 Registration
 
-### Maharashtra Medical Council 2019041239
+### Chhattisgarh Medical Council, Reg. No. CGMC 17355/2026
 
 
 
-![The lit signboard for Dr. Chirag Agrawal at Aarogya Hospital, Raipur](/images/sign.jpg)The sign at Aarogya Hospital, Shankar Nagar
+![The lit signboard for Dr. Chirag Agrawal at Chirag Heart Care at Aarogya Hospital, Raipur](/images/sign.jpg)The sign at Chirag Heart Care at Aarogya Hospital, Shankar Nagar
 
 [Not sure if you need him? **Send your question or a photo of your report on WhatsApp.** Ask on WhatsApp →](#)
 
@@ -182,11 +182,11 @@ Book on WhatsApp in under a minute, or call the clinic. Dr. Chirag sees you hims
 
 [Book a visit](/book/) [Call 81200 12121](tel:+918120012121)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient's family](/images/d-explain.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 In practice
 
@@ -208,7 +208,7 @@ Families are welcome in the consultation room. Many decisions about the heart ar
 
 ### Training that shapes the approach
 
-After his MBBS with nine distinctions and a gold medal, and an MD in Medicine with a second gold medal, Dr. Chirag completed his DM in Cardiology at VMMC and Safdarjung Hospital, New Delhi, one of the busiest public hospitals in the country.
+Dr. Chirag completed his MBBS at Jawaharlal Nehru Medical College, Datta Meghe Institute of Medical Sciences, Sawangi (Meghe), Wardha, in 2017 with nine distinctions and a gold medal. He completed his MD in Medicine at Nalanda Medical College and Hospital, Patna, in 2022 with a gold medal, and his DM in Cardiology at Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, in 2025.
 
 Training in a high-volume government hospital means seeing a very wide range of heart conditions, from common blood pressure problems to complex emergencies, and learning to make careful decisions when resources and time are limited.
 
@@ -220,7 +220,7 @@ Because the same doctor follows the patient from the first visit to the procedur
 
 ### Care across the region
 
-Alongside his Raipur OPD at Aarogya Hospital, Dr. Chirag holds regular OPDs in Bhilai and on set Sundays in other towns, so patients from across Chhattisgarh can be seen closer to home.
+Alongside his Raipur OPD at Chirag Heart Care at Aarogya Hospital, Dr. Chirag holds regular OPDs in Bhilai and on set Sundays in other towns, so patients from across Chhattisgarh can be seen closer to home.
 
 Follow-up questions and report reviews can often be handled on WhatsApp, saving patients from long journeys when a visit is not needed.
 
@@ -238,9 +238,9 @@ Many patients are referred by their family doctors and continue to see them betw
 
 ### Emergencies and the cath lab
 
-Dr. Chirag's clinic is an OPD. It does not run an emergency service. Planned angiography and angioplasty are done in the hospital's cath lab. In a heart attack, a quick angiogram and angioplasty can save heart muscle, so time matters more than anything else.
+Chirag Heart Care coordinates emergency guidance and cath-lab care. Planned angiography, angioplasty and device procedures are done in the hospital cath lab. In a heart attack, quick angiography and primary angioplasty can save heart muscle, so time matters more than anything else.
 
-If you have severe chest pain, call 108 (ambulance) or 112 straight away and go to the nearest hospital emergency department, rather than waiting for an OPD appointment.
+If you have severe chest pain, call Chirag Heart Care on +91 81200 12121 for guidance, or 108 or 112 for an ambulance, rather than waiting for an OPD appointment.
 
 ### What a follow-up looks like
 
@@ -282,7 +282,7 @@ What you will find is plain information about qualifications, where and when Dr.
 
 The easiest way to reach the clinic is WhatsApp on +91 81200 12121, or a call during OPD hours. Email is available for documents and non-urgent questions.
 
-For emergencies, always call 108 or 112 first.
+For emergencies, always call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance first.
 
 ### Feedback is welcome
 

@@ -58,7 +58,7 @@ You may need an ECG test if you have:
 - Palpitations (a racing or irregular heartbeat)
 - High blood pressure
 
-If you notice any of these, see a cardiologist so the cause can be checked properly. Sudden or severe chest pain is an emergency: call 108 or 112.
+If you notice any of these, see a cardiologist so the cause can be checked properly. Sudden or severe chest pain is an emergency: call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 ## How is an ECG test done?
 
@@ -138,7 +138,7 @@ Related guides
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Questions after reading?
 
@@ -148,11 +148,11 @@ Book a visit and bring your reports. Dr. Chirag will explain what this means for
 
 [Book a visit](/book/) [Back to the library](/health-library/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 

@@ -10,7 +10,7 @@ export function istNow(from: Date = new Date()): Date {
 
 export interface OpenStatus {
   open: boolean;
-  /** e.g. "Open now in Raipur, until 2 pm" or "Opens today at 7 pm in Raipur". */
+  /** e.g. "Open now at Chirag Heart Care, Raipur, until 2 pm" or "Opens today at 7 pm in Raipur". */
   text: string;
   /** JS day of week in IST (0 = Sunday). */
   day: number;
@@ -39,9 +39,9 @@ export function mainOpdStatus(from: Date = new Date()): OpenStatus {
       if (mins < s[0] && !nx) nx = s;
     }
   }
-  if (on) return { open: true, text: `Open now in Raipur, until ${fmtMinutes(on[1])}`, day };
+  if (on) return { open: true, text: `Open now at Chirag Heart Care, Raipur, until ${fmtMinutes(on[1])}`, day };
   const text = nx
-    ? `Opens today at ${fmtMinutes(nx[0])} in Raipur`
+    ? `Opens today at ${fmtMinutes(nx[0])} at Chirag Heart Care, Raipur`
     : `OPD Raipur · Mon to Sat, ${raipur.hours.replace(" and ", ", ")}`;
   return { open: false, text, day };
 }

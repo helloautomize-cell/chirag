@@ -120,7 +120,7 @@ p{margin:0}
 .hx .fi{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .hx.go .fi{opacity:1;transform:none}
 .hx .fi.d1{transition-delay:.35s}.hx .fi.d2{transition-delay:.5s}.hx .fi.d3{transition-delay:.65s}.hx .fi.d4{transition-delay:.8s}
-/* header over the light half — .top.home rules live in globals.css */
+/* header over the light half - .top.home rules live in globals.css */
 @media (max-width:1180px){.hx .quote{left:-40px}.hx .seal{right:-24px}.hx .vert{display:none}}
 @media (max-width:1000px){
   .hx{min-height:auto}

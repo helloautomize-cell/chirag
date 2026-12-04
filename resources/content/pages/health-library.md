@@ -101,7 +101,7 @@ Bring your home log to every visit. A list of readings with dates is far more us
 
 ### When to call rather than wait
 
-If a report shows something that worries you and you also have symptoms such as chest pain, breathlessness, fainting or a racing heartbeat, do not wait for the next appointment. Contact the clinic, and in an emergency call 108 or 112.
+If a report shows something that worries you and you also have symptoms such as chest pain, breathlessness, fainting or a racing heartbeat, do not wait for the next appointment. Contact the clinic, and in an emergency call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 If you feel well, send a photo of the report on WhatsApp or bring it to your next visit.
 
@@ -173,8 +173,8 @@ Book a visit, or send your question with a photo of your report on WhatsApp.
 
 [Book a visit](/book/) [Common questions](/faq/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai

@@ -65,10 +65,9 @@ export function cleanField(value: string | undefined, cap = 200): string {
 }
 
 /** True when the OPD runs on the given day-of-week/date (IST). */
-export function opdRunsOn(placeId: string, day: number, dateOfMonth: number): boolean {
+export function opdRunsOn(placeId: string, day: number): boolean {
   const o = site.opd.find((p) => p.id === placeId);
   if (!o) return true; // free-text place: no day rule to enforce
-  if (o.weekly[6] === 2) return day === 0 && dateOfMonth >= 8 && dateOfMonth <= 14;
   return o.weekly[day === 0 ? 6 : day - 1] === 1;
 }
 
@@ -96,8 +95,7 @@ export function formatBookingDate(ymd: string): string {
 function opdLabel(place: string): string {
   const o = site.opd.find((p) => p.id === place);
   if (o) {
-    const town = o.town.startsWith("[CONFIRM") ? "" : `, ${o.town}`;
-    return `${o.name}${town}`;
+    return `${o.brandName} (at ${o.venue})`;
   }
   return cleanField(place, 120);
 }
@@ -147,13 +145,8 @@ export function validateBooking(v: BookingValues): BookingError[] {
         });
       } else {
         const day = picked.getUTCDay();
-        const dom = picked.getUTCDate();
-        if (!opdRunsOn(v.place, day, dom)) {
-          const o = site.opd.find((p) => p.id === v.place);
-          const msg =
-            o && o.weekly[6] === 2
-              ? `${site.person.name}'s ${o.town.startsWith("[CONFIRM") ? "OPD" : o.town} OPD runs on the second Sunday of the month. Please choose that day.`
-              : `${site.person.name} does not consult on ${DAY_NAMES[day]}s. Please choose another day.`;
+        if (!opdRunsOn(v.place, day)) {
+          const msg = `${site.person.name} does not consult on ${DAY_NAMES[day]}s. Please choose another day.`;
           errors.push({ field: "f-day", message: msg });
         }
       }

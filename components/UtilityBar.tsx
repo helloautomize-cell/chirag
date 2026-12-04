@@ -79,8 +79,13 @@ export default function UtilityBar() {
           >
             <path d="M3 12h4l2-5 3 10 2.5-7 1.5 2H21" />
           </svg>
-          <span>
-            Medical emergency? Call <a href="tel:108">108</a> or <a href="tel:112">112</a>.
+          <span className="ub-full">
+            <b>Heart emergency?</b> Call Chirag Heart Care:{' '}
+            <a href={`tel:${site.phone.e164}`}>{site.phone.display}</a> · Ambulance:{' '}
+            <a href="tel:108">108</a> / <a href="tel:112">112</a>
+          </span>
+          <span className="ub-short">
+            Heart emergency: <a href={`tel:${site.phone.e164}`}>{site.phone.short}</a>
           </span>
         </p>
         <div className="ub-right">

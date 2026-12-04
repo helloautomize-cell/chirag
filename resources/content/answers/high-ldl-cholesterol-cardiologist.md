@@ -26,7 +26,7 @@ linksOut: ["/treatments/prevention-plan/", "/treatments/cholesterol/", "high-cho
 linksIn: ["cardiologist-or-physician-for-bp-cholesterol", "prevent-heart-disease-family-history", "high-cholesterol-despite-healthy-diet", "high-cholesterol-heart-attack-no-symptoms", "diabetes-cholesterol-heart-risk-assessment", "blocked-artery-without-bypass"]
 faqs:
  - q: "Do I need to consult a cardiologist in Raipur for very high LDL?"
-   a: "If your LDL is 190 mg/dL or more, you have a family history of early heart disease, or you already have heart disease, a cardiologist review is advisable. Dr. Chirag Agrawal sees patients for cholesterol management at Aarogya Hospital, Shankar Nagar, Raipur."
+   a: "If your LDL is 190 mg/dL or more, you have a family history of early heart disease, or you already have heart disease, a cardiologist review is advisable. Dr. Chirag Agrawal sees patients for cholesterol management at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur."
  - q: "What is a dangerous LDL level?"
    a: "There is no single dangerous level because risk depends on other factors. LDL of 190 or more is very high for everyone. For someone with a previous heart attack, even 100 mg/dL is too high, because their target is below 55. Your doctor sets the target after assessing overall risk."
  - q: "Can I stop statins once my LDL is normal?"
@@ -109,7 +109,7 @@ See a cardiologist if your LDL is 190 or above, or if you have high LDL with:
 - Breathlessness on exertion
 - A close relative with early heart attack
 
-Call 108 or 112 if chest pain lasts more than 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance if chest pain lasts more than 10 minutes.
 
 ## Doctor's Note
 
@@ -119,7 +119,7 @@ Patients sometimes tell me they will "control cholesterol with diet first" when 
 
 ### Do I need to consult a cardiologist in Raipur for very high LDL?
 
-If your LDL is 190 mg/dL or more, you have a family history of early heart disease, or you already have heart disease, a cardiologist review is advisable. Dr. Chirag Agrawal sees patients for cholesterol management at Aarogya Hospital, Shankar Nagar, Raipur.
+If your LDL is 190 mg/dL or more, you have a family history of early heart disease, or you already have heart disease, a cardiologist review is advisable. Dr. Chirag Agrawal sees patients for cholesterol management at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur.
 
 ### What is a dangerous LDL level?
 
@@ -143,7 +143,7 @@ Check the lipid profile 6 to 8 weeks after starting or changing treatment. Once 
 
 ## Consult Dr. Chirag Agrawal
 
-For very high LDL cholesterol, Dr. Chirag Agrawal offers assessment and treatment plans at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For very high LDL cholesterol, Dr. Chirag Agrawal offers assessment and treatment plans at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

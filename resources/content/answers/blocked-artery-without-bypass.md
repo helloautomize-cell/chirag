@@ -32,7 +32,7 @@ faqs:
  - q: "Can blockages be removed without stents or surgery?"
    a: "Medicines cannot remove large blockages, but they stabilise plaque and can slightly shrink it. Claims that herbal remedies, chelation or diet alone remove blockages are not supported by evidence. Proven treatments are medicines, angioplasty and bypass. Be cautious of any clinic promising otherwise."
  - q: "My father has blocked arteries. Which cardiologist should we consult?"
-   a: "Consult an interventional cardiologist who can review the angiography, discuss medicines, stents and bypass openly, and coordinate with a cardiac surgeon if needed. Dr. Chirag Agrawal sees patients with blocked heart arteries at Aarogya Hospital, Shankar Nagar, Raipur. Bring all reports and the angiography CD."
+   a: "Consult an interventional cardiologist who can review the angiography, discuss medicines, stents and bypass openly, and coordinate with a cardiac surgeon if needed. Dr. Chirag Agrawal sees patients with blocked heart arteries at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur. Bring all reports and the angiography CD."
  - q: "What is the recovery time after bypass compared to angioplasty?"
    a: "After angioplasty, most patients walk the next day and return to desk work within about a week. After bypass, the hospital stay is about a week, and full recovery takes six to eight weeks, with the breastbone healing over about three months."
  - q: "Can blockages come back after angioplasty?"
@@ -108,7 +108,7 @@ See a cardiologist promptly if you have known blocked arteries and notice:
 - Chest pain at rest
 - Breathlessness or sweating with chest discomfort
 
-Call 108 or 112 for chest pain lasting more than 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain lasting more than 10 minutes.
 
 ## Doctor's Note
 
@@ -130,7 +130,7 @@ Medicines cannot remove large blockages, but they stabilise plaque and can sligh
 
 ### My father has blocked arteries. Which cardiologist should we consult?
 
-Consult an interventional cardiologist who can review the angiography, discuss medicines, stents and bypass openly, and coordinate with a cardiac surgeon if needed. Dr. Chirag Agrawal sees patients with blocked heart arteries at Aarogya Hospital, Shankar Nagar, Raipur. Bring all reports and the angiography CD.
+Consult an interventional cardiologist who can review the angiography, discuss medicines, stents and bypass openly, and coordinate with a cardiac surgeon if needed. Dr. Chirag Agrawal sees patients with blocked heart arteries at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur. Bring all reports and the angiography CD.
 
 ### What is the recovery time after bypass compared to angioplasty?
 
@@ -142,7 +142,7 @@ Yes, re-narrowing inside the stent can occur but is uncommon with modern stents.
 
 ## Consult Dr. Chirag Agrawal
 
-To discuss treatment for blocked heart arteries, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+To discuss treatment for blocked heart arteries, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

@@ -16,7 +16,7 @@ faqs:
  - q: "How do I book an appointment?"
    a: "The quickest way is the booking page: three short steps write a WhatsApp message for you, and the clinic replies with a time. You can also call +91 81200 12121 during OPD hours."
  - q: "Which days and times is the OPD open?"
-   a: "In Raipur, at Aarogya Hospital, Monday to Saturday from 11 am to 2 pm and 7 pm to 8 pm. Bhilai, Kharsia and Dr. R Patel's Hospital have their own timings, all on the locations page."
+   a: "At Chirag Heart Care, Raipur, Monday to Saturday, 11 am to 2 pm and 7 pm to 8 pm. At Chirag Heart Care, Bhilai, Monday to Saturday, 3 pm to 5 pm."
  - q: "What should I bring to my first visit?"
    a: "Every old report you have, including ECG papers, echo and TMT reports, angiography CDs and discharge summaries, plus all your current medicines in their strips. If you check BP at home, write a few readings down with the date and time."
  - q: "Can a family member come in with me?"
@@ -48,9 +48,9 @@ faqs:
  - q: "Can I exercise if I have a heart condition?"
    a: "Usually yes, and it often helps, but the right amount depends on your condition. Ask for a plan: how long, how hard, and which warning signs mean you should stop."
  - q: "What are the warning signs of a heart attack?"
-   a: "Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call 108 or 112 straight away. Do not drive yourself."
+   a: "Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away. Do not drive yourself."
  - q: "Can I message the clinic on WhatsApp in an emergency?"
-   a: "No. WhatsApp is for bookings and reports, and it is not watched every minute. In an emergency, call 108 or 112 and go to the nearest hospital with emergency care."
+   a: "No. WhatsApp is for bookings and reports, and it is not watched every minute. In an emergency, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance and go to the nearest hospital with emergency care."
 ---
 
 Questions and answers
@@ -77,7 +77,7 @@ The quickest way is the [booking page](/book/): three short steps write a WhatsA
 
 Which days and times is the OPD open?
 
-In Raipur, at Aarogya Hospital, Monday to Saturday from 11 am to 2 pm and 7 pm to 8 pm. Bhilai, Kharsia and Dr. R Patel's Hospital have their own timings, all on the [locations page](/locations-and-timings/).
+At Chirag Heart Care, Raipur, Monday to Saturday, 11 am to 2 pm and 7 pm to 8 pm. At Chirag Heart Care, Bhilai, Monday to Saturday, 3 pm to 5 pm. See the [locations page](/locations-and-timings/).
 
 What should I bring to my first visit?
 
@@ -149,11 +149,11 @@ Usually yes, and it often helps, but the right amount depends on your condition.
 
 What are the warning signs of a heart attack?
 
-Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call 108 or 112 straight away. Do not drive yourself.
+Pressure, tightness or pain in the chest lasting more than a few minutes, which may spread to the arm, jaw or back; sweating; breathlessness; nausea or sudden weakness. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away. Do not drive yourself.
 
 Can I message the clinic on WhatsApp in an emergency?
 
-No. WhatsApp is for bookings and reports, and it is not watched every minute. In an emergency, call 108 or 112 and go to the nearest hospital with emergency care.
+No. WhatsApp is for bookings and reports, and it is not watched every minute. In an emergency, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance and go to the nearest hospital with emergency care.
 
 ### No answer here yet.
 
@@ -187,7 +187,7 @@ Reports and consultations use words that are rarely explained. Here are the most
 
 Angina is chest discomfort that happens when the heart muscle gets too little blood, usually on effort, and settles with rest. It is a warning sign of narrowed arteries.
 
-A heart attack (myocardial infarction) happens when an artery is suddenly blocked, usually by a clot on a plaque, and part of the heart muscle starts to die. It needs emergency treatment: call 108 or 112.
+A heart attack (myocardial infarction) happens when an artery is suddenly blocked, usually by a clot on a plaque, and part of the heart muscle starts to die. It needs emergency treatment: call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 ### Arrhythmia, AF and ectopics
 
@@ -230,3 +230,43 @@ Never stop either type without asking, especially after a stent. Tell any doctor
 Cardiac rehabilitation is a supervised programme of exercise, education and support after a heart attack, stent, bypass or with heart failure. It helps people regain strength and confidence and lowers the chance of another event.
 
 Ask whether a programme or a home-based plan suits you.
+
+
+Additional questions
+
+### Can I use Ayushman Bharat, TPA cashless, BSKY or SECL?
+
+At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are accepted. Whether these schemes apply at Sparsh Hospital, Bhilai, is being confirmed. Please ask before admission so the paperwork is clear.
+
+### Do I need a referral for a procedure?
+
+No. Bring your reports or book a consultation first. Dr. Chirag will confirm whether a procedure is needed, explain alternatives and plan admission at the appropriate centre.
+
+### Are procedures done at both centres?
+
+Yes. Angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, peripheral angioplasty and renal artery stenting are done at both Chirag Heart Care centres.
+
+### What are ICD and CRT?
+
+An ICD protects against dangerous fast heart rhythms. CRT helps selected weak hearts beat in better coordination. Both are implanted only after echo, ECG and medicine review.
+
+### What are EPS and RFA?
+
+EPS maps the heart's electrical signals. RFA treats selected fast rhythms at their source through a catheter.
+
+### Can a hole in the heart be closed without open surgery?
+
+Selected atrial septal defects can be closed with a device through a vein. Echo measurements decide whether this is safe and suitable.
+
+### What is TAVI?
+
+TAVI replaces a severely narrowed aortic valve through a blood vessel, usually from the groin, in selected patients after heart-team assessment.
+
+### What should I do if chest pain is happening now?
+
+Call Chirag Heart Care on +91 81200 12121 for guidance, or 108 or 112 for an ambulance. Do not drive yourself with severe chest pain, sweating, breathlessness or collapse.
+
+### Can a heart attack be treated at Chirag Heart Care?
+
+Primary angioplasty is done at both centres. The first step is emergency assessment and activation of the safest cath-lab pathway for your location and condition.
+

@@ -1,10 +1,10 @@
 ---
 title: "Cardiologist in Raipur, Dr. Chirag | Chirag Heart Care"
 seoTitleBase: "Cardiologist in Raipur, Dr. Chirag"
-h1: "Gold-medal training. Unhurried care."
+h1: "Careful cardiology, close to home."
 url: "/"
 type: "home"
-description: "Dr. Chirag Agrawal, DM Cardiology, sees patients in Raipur, Bhilai and Kharsia for heart tests, BP, cholesterol, angiography and angioplasty. Book on WhatsApp."
+description: "Dr. Chirag Agrawal, consultant interventional cardiologist, leads Chirag Heart Care in Raipur and Bhilai for heart tests, BP, cholesterol, angiography, angioplasty and device care. Book on WhatsApp."
 ogImage: "/images/whitecoat.jpg"
 reviewer: "Dr. Chirag Agrawal"
 lastReviewed: "2026-11-25"
@@ -39,10 +39,10 @@ OPD Raipur · Mon to Sat
 
 **Two gold medals** MBBS with 9 distinctions, and MD Medicine
 
-1. MBBS **9 distinctions** Gold medal for the course
-2. MD Medicine **Gold medal** Second gold medal, in internal medicine
-3. DM Cardiology **VMMC and Safdarjung** Super-speciality training, New Delhi
-4. Today **Raipur, 6+ years** Tests, angiography, angioplasty and follow-up care
+1. MBBS **Jawaharlal Nehru Medical College, DMIMS, Wardha, 2017** Gold medal with 9 distinctions
+2. MD Medicine **Nalanda Medical College, Patna, 2022** Gold medal
+3. DM Cardiology **VMMC and Safdarjung Hospital, New Delhi, 2025**
+4. Today **Chirag Heart Care, 6+ years** More than 1,000 coronary angioplasties and more than 100 pacemaker and ICD implants
 
 Start here
 
@@ -52,7 +52,7 @@ Heart trouble rarely arrives the way it does in films. It usually begins with so
 
 Breath Two flights of stairs feel like five. Breath that runs out sooner than it used to. What it can mean Chest A tight chest on your evening walk. Heaviness that comes with effort and eases with rest. What it can mean Rhythm A flutter, a skip, a sudden race. Beats that feel loud, fast or out of step. What it can mean Pressure BP that stays high, even on tablets. Readings that will not settle where they should. What it can mean Swelling Tired all day, ankles puffy by night. Swelling that leaves a dent when you press it. What it can mean Family A parent had a heart attack young. A family story worth an early check. What it can mean
 
-Chest pain right now, with sweating, or spreading to the arm or jaw? Do not wait for an appointment. Call 108 or 112.
+Chest pain right now, with sweating, or spreading to the arm or jaw? Do not wait for an appointment. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 How your heart works
 
@@ -146,7 +146,7 @@ Your doctor
 
 Trained in internal medicine and then in cardiology at VMMC and Safdarjung Hospital, Delhi, Dr. Chirag treats heart problems from the first warning sign to the cath lab. He examines you himself, explains every test before it is done, and stays your doctor through follow-up.
 
-**MBBS** Gold medal, nine distinctions
+**MBBS** Jawaharlal Nehru Medical College, DMIMS, Wardha, 2017
 
 **MD Medicine** Gold medal
 
@@ -154,13 +154,13 @@ Trained in internal medicine and then in cardiology at VMMC and Safdarjung Hospi
 
 **Raipur** Seeing patients across Chhattisgarh
 
-Registration Maharashtra Medical Council 2019041239
+Registration Chhattisgarh Medical Council, Reg. No. CGMC 17355/2026
 
 In practice More than 6 years
 
 Languages Hindi, English
 
-OPD Raipur, Bhilai, Kharsia
+OPD Raipur, Bhilai
 
 [Read his full story](/about/)
 
@@ -168,12 +168,10 @@ Timings
 
 ## Where he is this week.
 
-Dr. Chirag sees patients in Raipur every weekday, in Bhilai in the afternoon, and travels out of town on the second Sunday of each month. [See the full week →](/locations-and-timings/)
+Dr. Chirag sees patients at Chirag Heart Care in Raipur every weekday and at Chirag Heart Care in Bhilai in the afternoon. [See the full week →](/locations-and-timings/)
 
 01 **Aarogya Hospital, Raipur** 11 am to 2 pm · 7 pm to 8 pm
 02 **Sparsh Hospital, Bhilai** 3 pm to 5 pm
-03 **Padmavati Hospital, Kharsia** 2nd Sunday · 11 am to 2 pm
-04 **Dr. R Patel's Hospital** 2nd Sunday · 3 pm to 6 pm
 
 ![Aarogya Hospital and Research Center, Shankar Nagar, Raipur](/images/hospital.jpg)Main OPD
 
@@ -205,7 +203,7 @@ Age
 
 Coming from
 
-WhereAarogya Hospital, RaipurSparsh Hospital, BhilaiPadmavati Hospital, KharsiaDr. R Patel's Hospital
+WhereChirag Heart Care, RaipurChirag Heart Care, Bhilai
 
 Preferred day
 

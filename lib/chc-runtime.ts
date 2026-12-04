@@ -15,14 +15,14 @@ const bctxJs = JSON.stringify(BOOKING_CONTEXT).replace(/</g, "\\u003c");
 const places = site.opd.map((o) => ({
   id: o.id,
   k: o.label,
-  n: o.name,
+  n: o.brandName,
+  v: o.venue,
   town: o.town.startsWith("[CONFIRM") ? "town to be confirmed" : o.town,
   slots: o.sessions,
   // site.weekly is Mon-first; JS getDay() is Sun-first
   days: o.weekly
     .map((v, i) => (v === 1 ? (i + 1) % 7 : -1))
     .filter((v) => v >= 0),
-  second: o.weekly[6] === 2,
   rule:
     o.daysConfirm && o.days.startsWith("[CONFIRM")
       ? "Days to be confirmed"
@@ -39,9 +39,8 @@ var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
 var WA='${site.whatsapp}';
 function wa(m){return 'https://wa.me/'+WA+(m?'?text='+encodeURIComponent(m):'')}
 function ist(){return new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000)}
-function secondSunday(d){return d.getDay()===0&&d.getDate()>=8&&d.getDate()<=14}
 var PLACES=${placesJs};
-function runsOn(p,d){return p.second?secondSunday(d):p.days.indexOf(d.getDay())>-1}
+function runsOn(p,d){return p.days.indexOf(d.getDay())>-1}
 function fmt(x){var h=Math.floor(x/60),m=x%60,ap=h>=12?'pm':'am';return(h%12||12)+(m?':'+(m<10?'0':'')+m:'')+' '+ap}
 function status(){var d=ist(),m=d.getHours()*60+d.getMinutes(),open=[],next=null;
   PLACES.forEach(function(p){if(runsOn(p,d))p.slots.forEach(function(s){if(m>=s[0]&&m<s[1])open.push({p:p,s:s})})});
@@ -50,7 +49,7 @@ function status(){var d=ist(),m=d.getHours()*60+d.getMinutes(),open=[],next=null
   return{open:open,next:next,now:d,min:m}}
 /* GA4 exists only after cookie consent; events drop silently before that */
 function track(n,p){if(typeof window.gtag==='function')window.gtag('event',n,p||{})}
-window.CHC={reduce:reduce,clamp:clamp,wa:wa,ist:ist,PLACES:PLACES,runsOn:runsOn,fmt:fmt,status:status,secondSunday:secondSunday,track:track};
+window.CHC={reduce:reduce,clamp:clamp,wa:wa,ist:ist,PLACES:PLACES,runsOn:runsOn,fmt:fmt,status:status,track:track};
 /* everything below needs the parsed DOM; this script sits at body top */
 function ready(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn)}
 ready(function(){
@@ -73,7 +72,7 @@ document.addEventListener('toggle',function(e){var d=e.target;
   [].forEach.call(g.querySelectorAll('details[open]'),function(o){if(o!==d)o.open=false})},true);
 /* live OPD chips */
 function live(){var s=status();document.querySelectorAll('[data-live]').forEach(function(el){
-  if(s.open.length){var o=s.open[0];el.innerHTML='<i class="pip on"></i>Open now at '+o.p.n+', '+o.p.town+', until '+fmt(o.s[1])}
+  if(s.open.length){var o=s.open[0];el.innerHTML='<i class="pip on"></i>Open now at '+o.p.n+' ('+o.p.v+'), until '+fmt(o.s[1])}
   else if(s.next){var n=s.next,when=n.day===0?'today':n.day===1?'tomorrow':n.date.toLocaleDateString('en-IN',{weekday:'long'});
     el.innerHTML='<i class="pip"></i>Next OPD '+when+' at '+fmt(n.s[0])+', '+n.p.n+(n.p.confirm?' <span class="confirm">CONFIRM</span>':'')}})}
 setInterval(live,60000);
@@ -119,9 +118,7 @@ function bookInit(form){
     if(day&&day.value){var d=new Date(day.value+'T00:00:00Z');
       if(day.value<day.min)e.push(['f-day','Please choose today or a coming day.']);
       else if(day.value>day.max)e.push(['f-day','Please choose a date within the next 60 days.']);
-      else{var p=place();if(p&&!runsOn(p,d))e.push(['f-day',p.second
-        ?"${site.person.name}'s "+(p.town||'monthly')+" OPD runs on the second Sunday of the month. Please choose that day."
-        :"${site.person.name} does not consult on "+DAYN[d.getUTCDay()]+"s. Please choose another day."])}}
+      else{var p=place();if(p&&!runsOn(p,d))e.push(['f-day',"${site.person.name} does not consult on "+DAYN[d.getUTCDay()]+"s. Please choose another day."])}}
     var ok=F('f-ok');if(ok&&!ok.checked)e.push(['f-ok','Please tick the consent box so the clinic can contact you.']);
     return e}
   function withGuardian(url){var g=(F('f-guard')||{value:''}).value.trim();if(!g)return url;

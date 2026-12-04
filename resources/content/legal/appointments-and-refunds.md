@@ -131,7 +131,7 @@ Procedures such as angiography, angioplasty and pacemaker implantation are carri
 
 Your follow-up date is written on your prescription. Book it a few days in advance by WhatsApp. Follow-up visits are usually shorter and focus on reviewing reports and adjusting medicines.
 
-If your condition changes before the follow-up date, do not wait. Book an earlier visit, or call 108 or 112 in an emergency.
+If your condition changes before the follow-up date, do not wait. Book an earlier visit, or call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance in an emergency.
 
 ## Online report reviews
 

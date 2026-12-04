@@ -4,7 +4,7 @@ seoTitleBase: "Medical Disclaimer"
 h1: "General information, not a diagnosis."
 url: "/medical-disclaimer/"
 type: "legal"
-description: "The information on this website is general heart health education. It is not a diagnosis or a treatment plan. In an emergency, call 108 or 112."
+description: "The information on this website is general heart health education. It is not a diagnosis or a treatment plan. In an emergency, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance."
 ogImage: "/images/og-default.jpg"
 lastReviewed: "2026-11-25"
 previewFile: "preview/disclaimer.html"
@@ -31,7 +31,7 @@ Do not start, stop or change any medicine because of what you read here.
 
 03 **Emergency first**
 
-Chest pain, breathlessness or fainting: call 108 or 112.
+Chest pain, breathlessness or fainting: call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 On this page
 
@@ -91,7 +91,7 @@ They describe what usually happens and what is generally recommended. Your own s
 
 Chest pain, breathlessness, palpitations and dizziness have many causes, some harmless and some serious. Reading about a symptom online cannot tell you which applies to you.
 
-If you have new, severe or worsening symptoms, see a doctor. If symptoms are sudden and severe, such as chest pain lasting more than a few minutes, call 108 or 112.
+If you have new, severe or worsening symptoms, see a doctor. If symptoms are sudden and severe, such as chest pain lasting more than a few minutes, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 ## Tests, numbers and ranges
 
@@ -191,7 +191,7 @@ We hope the information on this site helps you feel more prepared and less anxio
 
 **Who reviews the content?** Dr. Chirag Agrawal reviews every medical page. See the editorial policy for details.
 
-**What should I do in an emergency?** Call 108 or 112. Do not rely on websites or messages.
+**What should I do in an emergency?** Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. Do not rely on websites or messages.
 
 **Can I trust online symptom checkers?** They can be a starting point but often overestimate or underestimate risk. A doctor's assessment is more reliable.
 

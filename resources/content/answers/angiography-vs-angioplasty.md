@@ -30,7 +30,7 @@ faqs:
  - q: "Is angiography risky?"
    a: "Angiography is a safe procedure. Serious complications are uncommon, occurring in well under 1 percent of patients. Minor bruising at the puncture site is more common. Risks are slightly higher in people with kidney disease, so kidney function is checked before the test."
  - q: "Where should I get angiography done in Raipur?"
-   a: "Choose a hospital with a cath lab, an interventional cardiologist, and emergency and ICU support. Dr. Chirag Agrawal performs coronary angiography and angioplasty at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, usually through the wrist. Ask whether the wrist route is used routinely."
+   a: "Choose a hospital with a cath lab, an interventional cardiologist, and emergency and ICU support. Dr. Chirag Agrawal performs coronary angiography and angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, usually through the wrist. Ask whether the wrist route is used routinely."
  - q: "Can angiography be done through the wrist?"
    a: "Yes. Radial (wrist) access is preferred by many cardiologists because it causes less bleeding, allows earlier walking and is more comfortable. The groin route is used when wrist arteries are small or difficult. Your cardiologist checks the wrist pulse before choosing the route."
  - q: "Does every angiography lead to angioplasty?"
@@ -109,7 +109,7 @@ See a cardiologist if you have:
 - A positive treadmill test or abnormal echo
 - Been advised angiography and want to discuss it
 
-Call 108 or 112 for chest pain lasting more than 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain lasting more than 10 minutes.
 
 ## Doctor's Note
 
@@ -127,7 +127,7 @@ Angiography is a safe procedure. Serious complications are uncommon, occurring i
 
 ### Where should I get angiography done in Raipur?
 
-Choose a hospital with a cath lab, an interventional cardiologist, and emergency and ICU support. Dr. Chirag Agrawal performs coronary angiography and angioplasty at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, usually through the wrist. Ask whether the wrist route is used routinely.
+Choose a hospital with a cath lab, an interventional cardiologist, and emergency and ICU support. Dr. Chirag Agrawal performs coronary angiography and angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, usually through the wrist. Ask whether the wrist route is used routinely.
 
 ### Can angiography be done through the wrist?
 
@@ -147,7 +147,7 @@ Often yes. After angiography through the wrist, many patients go home the same e
 
 ## Consult Dr. Chirag Agrawal
 
-To discuss angiography or angioplasty, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+To discuss angiography or angioplasty, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

@@ -30,7 +30,7 @@ Three short steps, and your WhatsApp message is written for you. Press Send in W
 
 [**WhatsApp*FASTEST*** Fill three steps below. The message writes itself. ↓](#wizard)
  [**Call the clinic** +91 81200 12121, during OPD hours →](tel:+918120012121)
- [**Come during OPD** Walk-in at Aarogya Hospital →](/locations-and-timings/)
+ [**Come during OPD** Walk-in at Chirag Heart Care at Aarogya Hospital →](/locations-and-timings/)
 
 Three steps
 
@@ -131,7 +131,7 @@ The written report says what was seen. The video shows it. Bring the CD or pen d
 
 Not an emergency service
 
-### Chest pain right now? Call 108 or 112.
+### Chest pain right now? Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 WhatsApp is for bookings and reports. It is not watched every minute, and it is never the right place for an emergency.
 
@@ -245,7 +245,7 @@ Bring the child's birth and vaccination records and any earlier echo reports.
 
 If WhatsApp messages are not answered quickly, call the clinic number during OPD hours. Replies can be slower late in the evening and on Sundays.
 
-For anything urgent, such as chest pain, severe breathlessness or fainting, do not wait for a reply. Call 108 or 112.
+For anything urgent, such as chest pain, severe breathlessness or fainting, do not wait for a reply. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 ### After you book
 

@@ -30,7 +30,7 @@ faqs:
  - q: "What heart rate is too slow?"
    a: "A resting heart rate below 60 is called bradycardia, but it is often normal in fit people. A rate below 40 to 50 with symptoms such as dizziness, fainting or breathlessness is concerning. Pauses of more than three seconds while awake are also significant."
  - q: "Which cardiologist in Raipur performs pacemaker implantation?"
-   a: "Pacemakers are implanted by cardiologists trained in cardiac procedures. Dr. Chirag Agrawal, an interventional cardiologist, performs pacemaker implantation at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers. Device follow-up is arranged at the same centre."
+   a: "Pacemakers are implanted by cardiologists trained in cardiac procedures. Dr. Chirag Agrawal, an interventional cardiologist, performs pacemaker implantation at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers. Device follow-up is arranged at the same centre."
  - q: "Can a slow heartbeat be treated with medicines?"
    a: "There are no good long-term medicines to speed up a slow heart. Treatment focuses on removing causes, such as reducing rate-slowing medicines or treating thyroid problems. If the slow rhythm persists and causes symptoms, a pacemaker is the effective treatment."
  - q: "Is a slow heartbeat dangerous during sleep?"
@@ -105,7 +105,7 @@ A 74-year-old retired clerk from Raipur fainted twice in a month. His family tho
 
 ## When to See a Doctor
 
-See a cardiologist soon if you have a slow pulse with tiredness or breathlessness. Seek emergency care (call 108 or 112) for:
+See a cardiologist soon if you have a slow pulse with tiredness or breathlessness. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
 
 - Fainting or near-fainting
 - Heart rate below 40 with dizziness or confusion
@@ -128,7 +128,7 @@ A resting heart rate below 60 is called bradycardia, but it is often normal in f
 
 ### Which cardiologist in Raipur performs pacemaker implantation?
 
-Pacemakers are implanted by cardiologists trained in cardiac procedures. Dr. Chirag Agrawal, an interventional cardiologist, performs pacemaker implantation at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers. Device follow-up is arranged at the same centre.
+Pacemakers are implanted by cardiologists trained in cardiac procedures. Dr. Chirag Agrawal, an interventional cardiologist, performs pacemaker implantation at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers. Device follow-up is arranged at the same centre.
 
 ### Can a slow heartbeat be treated with medicines?
 
@@ -144,7 +144,7 @@ A pacemaker battery typically lasts 8 to 12 years, depending on how often it pac
 
 ## Consult Dr. Chirag Agrawal
 
-If you or a family member has a slow heartbeat, Dr. Chirag Agrawal evaluates rhythm problems and performs pacemaker implantation at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If you or a family member has a slow heartbeat, Dr. Chirag Agrawal evaluates rhythm problems and performs pacemaker implantation at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

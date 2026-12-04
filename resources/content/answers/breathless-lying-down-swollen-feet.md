@@ -26,7 +26,7 @@ linksOut: ["/treatments/heart-failure/", "low-ejection-fraction", "bp-150-90-car
 linksIn: ["bp-high-despite-medicines", "bp-150-90-cardiologist", "low-ejection-fraction", "heart-failure-medicines-or-surgery", "living-normal-life-heart-failure", "breathless-after-short-walk"]
 faqs:
  - q: "My father gets breathless while lying down and his feet are swollen. Which specialist should we see?"
-   a: "See a cardiologist soon. These symptoms commonly point to heart failure, which is confirmed with an ECG, echo and blood tests. If he is breathless at rest, take him to emergency care. Dr. Chirag Agrawal sees such patients at Aarogya Hospital, Shankar Nagar, Raipur."
+   a: "See a cardiologist soon. These symptoms commonly point to heart failure, which is confirmed with an ECG, echo and blood tests. If he is breathless at rest, take him to emergency care. Dr. Chirag Agrawal sees such patients at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur."
  - q: "Can swollen legs be the only sign of heart failure?"
    a: "Yes, sometimes. Some patients, especially elderly people, notice swelling before breathlessness. However, swelling has many causes, including kidney disease, medicines and vein problems. An echo and blood tests are needed to confirm whether the heart is responsible. Do not ignore new swelling in an older parent."
  - q: "How quickly do water tablets work?"
@@ -108,7 +108,7 @@ A 72-year-old grandmother from Raipur was brought by her daughter because she ha
 
 ## When to See a Doctor
 
-See a cardiologist within a few days if you have swollen feet with breathlessness on lying flat. Go to emergency care immediately (call 108 or 112) for:
+See a cardiologist within a few days if you have swollen feet with breathlessness on lying flat. Go to emergency care immediately (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
 
 - Breathlessness at rest or waking up gasping
 - Frothy or pink sputum
@@ -123,7 +123,7 @@ Families often bring an elderly parent after weeks of "just swelling" and extra 
 
 ### My father gets breathless while lying down and his feet are swollen. Which specialist should we see?
 
-See a cardiologist soon. These symptoms commonly point to heart failure, which is confirmed with an ECG, echo and blood tests. If he is breathless at rest, take him to emergency care. Dr. Chirag Agrawal sees such patients at Aarogya Hospital, Shankar Nagar, Raipur.
+See a cardiologist soon. These symptoms commonly point to heart failure, which is confirmed with an ECG, echo and blood tests. If he is breathless at rest, take him to emergency care. Dr. Chirag Agrawal sees such patients at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur.
 
 ### Can swollen legs be the only sign of heart failure?
 
@@ -151,7 +151,7 @@ Yes. Some BP medicines, especially calcium channel blockers such as amlodipine, 
 
 ## Consult Dr. Chirag Agrawal
 
-For breathlessness and swollen feet, Dr. Chirag Agrawal offers heart failure assessment at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Sparsh Hospital, Bhilai. [Book a consultation](/book/) or call +91 81200 12121.
+For breathlessness and swollen feet, Dr. Chirag Agrawal offers heart failure assessment at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

@@ -26,7 +26,7 @@ linksOut: ["/treatments/congenital-heart-disease/", "/treatments/valve-disease/"
 linksIn: ["leaking-heart-valve", "valve-disease-medicine-or-surgery", "structural-heart-without-open-surgery"]
 faqs:
  - q: "Which cardiologist should I consult if I was born with a heart defect?"
-   a: "Consult a cardiologist experienced in adult congenital heart disease, who can review your history, perform echo and other tests, and coordinate with specialised centres if complex procedures are needed. Dr. Chirag Agrawal evaluates congenital heart disease at Aarogya Hospital and Research Center, Shankar Nagar, Raipur."
+   a: "Consult a cardiologist experienced in adult congenital heart disease, who can review your history, perform echo and other tests, and coordinate with specialised centres if complex procedures are needed. Dr. Chirag Agrawal evaluates congenital heart disease at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur."
  - q: "My child has a congenital heart defect. Where should we go in Raipur?"
    a: "Start with a cardiologist who can confirm the diagnosis with echo and plan care. Many defects need only monitoring; others need device closure or surgery at a paediatric cardiac centre. Dr. Chirag Agrawal sees children and adults with congenital heart conditions and coordinates referrals."
  - q: "Is it too late to close an ASD in adulthood?"
@@ -105,7 +105,7 @@ See a cardiologist if you were born with a heart defect, had heart surgery as a 
 - Bluish lips or fingers
 - A heart murmur mentioned by a doctor
 
-Call 108 or 112 for fainting or severe breathlessness.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for fainting or severe breathlessness.
 
 ## Doctor's Note
 
@@ -115,7 +115,7 @@ I meet adults who were told as children that they had a "hole in the heart" and 
 
 ### Which cardiologist should I consult if I was born with a heart defect?
 
-Consult a cardiologist experienced in adult congenital heart disease, who can review your history, perform echo and other tests, and coordinate with specialised centres if complex procedures are needed. Dr. Chirag Agrawal evaluates congenital heart disease at Aarogya Hospital and Research Center, Shankar Nagar, Raipur.
+Consult a cardiologist experienced in adult congenital heart disease, who can review your history, perform echo and other tests, and coordinate with specialised centres if complex procedures are needed. Dr. Chirag Agrawal evaluates congenital heart disease at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur.
 
 ### My child has a congenital heart defect. Where should we go in Raipur?
 
@@ -139,7 +139,7 @@ Yes. Many repaired defects can develop problems years later, such as valve leaks
 
 ## Consult Dr. Chirag Agrawal
 
-For evaluation of congenital heart disease in children or adults, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For evaluation of congenital heart disease in children or adults, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

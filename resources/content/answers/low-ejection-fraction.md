@@ -26,7 +26,7 @@ linksOut: ["/tests/2d-echo/", "/treatments/heart-failure/", "leaking-heart-valve
 linksIn: ["breathless-lying-down-swollen-feet", "heart-failure-medicines-or-surgery", "living-normal-life-heart-failure", "breathless-after-short-walk", "leaking-heart-valve"]
 faqs:
  - q: "My heart pumping capacity is only 30 percent. Which specialist should I consult in Raipur?"
-   a: "Consult a cardiologist experienced in heart failure care, who can find the cause, start the right medicines, and arrange angiography or devices if needed. Dr. Chirag Agrawal manages heart failure at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your echo report and medicine list."
+   a: "Consult a cardiologist experienced in heart failure care, who can find the cause, start the right medicines, and arrange angiography or devices if needed. Dr. Chirag Agrawal manages heart failure at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your echo report and medicine list."
  - q: "Can a low ejection fraction improve?"
    a: "Yes. With full medical treatment and correction of the cause, EF improves in many patients over three to twelve months. Improvement is more likely when the cause is reversible, such as a blocked artery, uncontrolled BP, alcohol or a fast heart rhythm. Medicines should continue even after improvement."
  - q: "What is a dangerous ejection fraction level?"
@@ -97,7 +97,7 @@ A 63-year-old farmer from near Raipur was brought by his son with breathlessness
 
 ## When to See a Doctor
 
-See a cardiologist soon if your echo shows EF below 50 percent. Seek emergency care (call 108 or 112) for:
+See a cardiologist soon if your echo shows EF below 50 percent. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
 
 - Breathlessness at rest or waking up gasping
 - Chest pain
@@ -112,7 +112,7 @@ Families often hear "EF 30 percent" and assume the worst. I explain that this nu
 
 ### My heart pumping capacity is only 30 percent. Which specialist should I consult in Raipur?
 
-Consult a cardiologist experienced in heart failure care, who can find the cause, start the right medicines, and arrange angiography or devices if needed. Dr. Chirag Agrawal manages heart failure at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your echo report and medicine list.
+Consult a cardiologist experienced in heart failure care, who can find the cause, start the right medicines, and arrange angiography or devices if needed. Dr. Chirag Agrawal manages heart failure at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your echo report and medicine list.
 
 ### Can a low ejection fraction improve?
 
@@ -136,7 +136,7 @@ Often yes, because blocked arteries are a common cause of low EF in India. If bl
 
 ## Consult Dr. Chirag Agrawal
 
-If your echo shows a low ejection fraction, Dr. Chirag Agrawal can find the cause and plan treatment at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If your echo shows a low ejection fraction, Dr. Chirag Agrawal can find the cause and plan treatment at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

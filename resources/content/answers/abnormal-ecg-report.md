@@ -26,7 +26,7 @@ linksOut: ["/tests/ecg/", "/health-library/ecg-test-guide/", "slow-heartbeat-pac
 linksIn: ["normal-ecg-but-risk-factors", "occasional-chest-discomfort", "slow-heartbeat-pacemaker", "dizziness-fainting-irregular-heartbeat", "pacemaker-recovery-time"]
 faqs:
  - q: "Which specialist should I consult for an abnormal ECG?"
-   a: "A cardiologist is the right specialist to interpret an abnormal ECG and decide whether further tests are needed. Bring the ECG, any old ECGs and your medicines. Dr. Chirag Agrawal reviews ECG reports at Aarogya Hospital and Research Center, Shankar Nagar, Raipur."
+   a: "A cardiologist is the right specialist to interpret an abnormal ECG and decide whether further tests are needed. Bring the ECG, any old ECGs and your medicines. Dr. Chirag Agrawal reviews ECG reports at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur."
  - q: "Is an abnormal ECG always serious?"
    a: "No. Many ECG abnormalities are minor or normal variants, especially those labelled \"non-specific\" or \"borderline\". Serious findings include heart block, atrial fibrillation, signs of a heart attack and marked strain. A cardiologist can tell the difference. Bring older ECGs so changes can be compared."
  - q: "Can stress or anxiety cause an abnormal ECG?"
@@ -104,7 +104,7 @@ A 42-year-old bank employee from Raipur was alarmed when his pre-employment ECG 
 
 ## When to See a Doctor
 
-See a cardiologist within a week for an abnormal ECG without symptoms. Seek emergency care (call 108 or 112) for an abnormal ECG with:
+See a cardiologist within a week for an abnormal ECG without symptoms. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for an abnormal ECG with:
 
 - Chest pain or pressure
 - Fainting or near-fainting
@@ -119,7 +119,7 @@ I see many patients who have spent anxious nights over the words "abnormal ECG" 
 
 ### Which specialist should I consult for an abnormal ECG?
 
-A cardiologist is the right specialist to interpret an abnormal ECG and decide whether further tests are needed. Bring the ECG, any old ECGs and your medicines. Dr. Chirag Agrawal reviews ECG reports at Aarogya Hospital and Research Center, Shankar Nagar, Raipur.
+A cardiologist is the right specialist to interpret an abnormal ECG and decide whether further tests are needed. Bring the ECG, any old ECGs and your medicines. Dr. Chirag Agrawal reviews ECG reports at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur.
 
 ### Is an abnormal ECG always serious?
 
@@ -143,7 +143,7 @@ Only certain abnormalities, such as advanced heart block or significant pauses w
 
 ## Consult Dr. Chirag Agrawal
 
-To have your ECG report reviewed, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+To have your ECG report reviewed, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

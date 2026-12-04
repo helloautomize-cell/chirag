@@ -32,7 +32,7 @@ faqs:
  - q: "Is a treadmill test better than an ECG?"
    a: "They answer different questions. A resting ECG checks rhythm and past damage. A treadmill test records the ECG during exercise to check whether arteries supply enough blood under stress. For people with risk factors and exertional symptoms, a treadmill test gives more information."
  - q: "Which hospital in Raipur is suitable for long-term heart monitoring?"
-   a: "Choose a centre where ECG, echo, treadmill test, Holter and 24-hour BP monitoring are available, with a cardiologist who follows you over time. Dr. Chirag Agrawal provides long-term heart monitoring at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, with records kept together."
+   a: "Choose a centre where ECG, echo, treadmill test, Holter and 24-hour BP monitoring are available, with a cardiologist who follows you over time. Dr. Chirag Agrawal provides long-term heart monitoring at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, with records kept together."
  - q: "I feel healthy. Do I really need more tests?"
    a: "Not always. If your risk is low, controlling BP, cholesterol and sugar may be enough. If your risk is moderate or high, further tests can find hidden disease early. Feeling healthy is good news, but risk factors are a better guide than feeling well."
  - q: "How long is an ECG valid?"
@@ -110,7 +110,7 @@ See a cardiologist even with a normal ECG if you have:
 - Diabetes with other risk factors
 - A strong family history of early heart disease
 
-Call 108 or 112 for chest pain lasting more than 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain lasting more than 10 minutes.
 
 ## Doctor's Note
 
@@ -132,7 +132,7 @@ They answer different questions. A resting ECG checks rhythm and past damage. A 
 
 ### Which hospital in Raipur is suitable for long-term heart monitoring?
 
-Choose a centre where ECG, echo, treadmill test, Holter and 24-hour BP monitoring are available, with a cardiologist who follows you over time. Dr. Chirag Agrawal provides long-term heart monitoring at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, with records kept together.
+Choose a centre where ECG, echo, treadmill test, Holter and 24-hour BP monitoring are available, with a cardiologist who follows you over time. Dr. Chirag Agrawal provides long-term heart monitoring at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, with records kept together.
 
 ### I feel healthy. Do I really need more tests?
 
@@ -144,7 +144,7 @@ An ECG reflects your heart at the time it was recorded. For routine monitoring, 
 
 ## Consult Dr. Chirag Agrawal
 
-If your ECG is normal but you have heart risk factors, Dr. Chirag Agrawal can assess your risk and decide the right tests at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If your ECG is normal but you have heart risk factors, Dr. Chirag Agrawal can assess your risk and decide the right tests at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

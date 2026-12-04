@@ -30,7 +30,7 @@ faqs:
  - q: "Is a pacemaker safe for my elderly father?"
    a: "Yes, pacemaker implantation is generally safe in elderly patients, including those over 80. The procedure is short and avoids general anaesthesia. Complications are uncommon. The cardiologist will review his blood thinners, kidney function and overall health before the procedure. Most older patients recover quickly."
  - q: "Which specialist should I consult if my existing pacemaker needs checking?"
-   a: "A cardiologist with access to a programmer for your device brand can check it. Bring your pacemaker card. Dr. Chirag Agrawal provides pacemaker follow-up at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Checks are quick and painless, taking about 15 to 20 minutes."
+   a: "A cardiologist with access to a programmer for your device brand can check it. Bring your pacemaker card. Dr. Chirag Agrawal provides pacemaker follow-up at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Checks are quick and painless, taking about 15 to 20 minutes."
  - q: "Can I use a mobile phone with a pacemaker?"
    a: "Yes. Keep the phone at least 15 cm away from the pacemaker and avoid carrying it in a shirt pocket over the device. Use the ear on the opposite side for calls. Normal household appliances are safe. Induction cooktops need similar caution."
  - q: "Can I have an MRI with a pacemaker?"
@@ -110,7 +110,7 @@ Contact your cardiologist promptly after a pacemaker if you notice:
 - Persistent hiccups or muscle twitching in the chest
 - Breathlessness or swelling of the arm
 
-Call 108 or 112 for chest pain or collapse.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain or collapse.
 
 ## Doctor's Note
 
@@ -128,7 +128,7 @@ Yes, pacemaker implantation is generally safe in elderly patients, including tho
 
 ### Which specialist should I consult if my existing pacemaker needs checking?
 
-A cardiologist with access to a programmer for your device brand can check it. Bring your pacemaker card. Dr. Chirag Agrawal provides pacemaker follow-up at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Checks are quick and painless, taking about 15 to 20 minutes.
+A cardiologist with access to a programmer for your device brand can check it. Bring your pacemaker card. Dr. Chirag Agrawal provides pacemaker follow-up at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Checks are quick and painless, taking about 15 to 20 minutes.
 
 ### Can I use a mobile phone with a pacemaker?
 
@@ -148,7 +148,7 @@ Most patients can fly once the wound has healed and the first device check is sa
 
 ## Consult Dr. Chirag Agrawal
 
-For pacemaker implantation or follow-up, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For pacemaker implantation or follow-up, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

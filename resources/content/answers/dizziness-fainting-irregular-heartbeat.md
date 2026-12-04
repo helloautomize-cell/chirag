@@ -26,7 +26,7 @@ linksOut: ["/treatments/pacemaker/", "leaking-heart-valve", "/tests/holter-monit
 linksIn: ["slow-heartbeat-pacemaker", "pacemaker-recovery-time", "abnormal-ecg-report", "valve-disease-medicine-or-surgery"]
 faqs:
  - q: "Which heart specialist should we visit if my mother faints because of an irregular heartbeat?"
-   a: "See a cardiologist who can arrange an ECG, Holter monitoring and echo, and implant a pacemaker if needed. Dr. Chirag Agrawal evaluates fainting and rhythm problems at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring a written record of each fainting episode."
+   a: "See a cardiologist who can arrange an ECG, Holter monitoring and echo, and implant a pacemaker if needed. Dr. Chirag Agrawal evaluates fainting and rhythm problems at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring a written record of each fainting episode."
  - q: "Is dizziness always a heart problem?"
    a: "No. Dizziness can come from inner ear problems, low BP, dehydration, anaemia, low sugar or medicines. Spinning dizziness (vertigo) is usually from the ear. Light-headedness or near-fainting, especially with palpitations or exertion, is more likely heart-related. Describe your dizziness carefully to your doctor."
  - q: "Can low BP cause fainting in elderly people?"
@@ -113,7 +113,7 @@ A 69-year-old homemaker from Raipur fainted three times in two months, once inju
 
 ## When to See a Doctor
 
-See a cardiologist soon for repeated dizziness or any unexplained faint. Seek emergency care (call 108 or 112) for:
+See a cardiologist soon for repeated dizziness or any unexplained faint. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
 
 - Fainting with chest pain or breathlessness
 - Fainting during exertion
@@ -128,7 +128,7 @@ When families bring an elderly mother who "just fainted", I ask exactly what hap
 
 ### Which heart specialist should we visit if my mother faints because of an irregular heartbeat?
 
-See a cardiologist who can arrange an ECG, Holter monitoring and echo, and implant a pacemaker if needed. Dr. Chirag Agrawal evaluates fainting and rhythm problems at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring a written record of each fainting episode.
+See a cardiologist who can arrange an ECG, Holter monitoring and echo, and implant a pacemaker if needed. Dr. Chirag Agrawal evaluates fainting and rhythm problems at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring a written record of each fainting episode.
 
 ### Is dizziness always a heart problem?
 
@@ -152,7 +152,7 @@ No, not until the cause is found and treated. Fainting while driving can cause s
 
 ## Consult Dr. Chirag Agrawal
 
-For dizziness and fainting, Dr. Chirag Agrawal evaluates heart rhythm problems at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For dizziness and fainting, Dr. Chirag Agrawal evaluates heart rhythm problems at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

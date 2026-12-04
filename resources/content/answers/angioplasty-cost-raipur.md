@@ -36,7 +36,7 @@ faqs:
  - q: "Can I pay in instalments for angioplasty?"
    a: "Some hospitals offer payment plans or medical loans through partner finance companies. Policies vary. Ask the hospital billing desk about options before a planned procedure. In emergencies, treatment comes first. Ask about the interest rate and terms before signing any loan agreement."
  - q: "Which hospital in Raipur is suitable for angioplasty?"
-   a: "Choose a hospital with a cath lab, an interventional cardiologist, ICU support and cardiac emergency care. Dr. Chirag Agrawal performs angioplasty at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the insurance desk assists with cashless claims. Ask for an estimate before a planned procedure."
+   a: "Choose a hospital with a cath lab, an interventional cardiologist, ICU support and cardiac emergency care. Dr. Chirag Agrawal performs angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the insurance desk assists with cashless claims. Ask for an estimate before a planned procedure."
  - q: "Does insurance cover angiography if no stent is placed?"
    a: "Most health insurance policies cover angiography when it is medically advised and done during a hospital admission, even if no stent is placed. Day-care coverage varies between policies. Check with your insurer or the hospital insurance desk before a planned test, and keep the doctor's written advice."
 ---
@@ -107,7 +107,7 @@ A 59-year-old farmer from a village near Raipur was advised angioplasty elsewher
 
 ## When to See a Doctor
 
-Do not delay treatment because of cost during a heart attack. Call 108 or 112 immediately for:
+Do not delay treatment because of cost during a heart attack. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
 
 - Chest pain lasting more than 10 minutes
 - Chest pain with sweating, vomiting or breathlessness
@@ -143,7 +143,7 @@ Some hospitals offer payment plans or medical loans through partner finance comp
 
 ### Which hospital in Raipur is suitable for angioplasty?
 
-Choose a hospital with a cath lab, an interventional cardiologist, ICU support and cardiac emergency care. Dr. Chirag Agrawal performs angioplasty at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the insurance desk assists with cashless claims. Ask for an estimate before a planned procedure.
+Choose a hospital with a cath lab, an interventional cardiologist, ICU support and cardiac emergency care. Dr. Chirag Agrawal performs angioplasty at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the insurance desk assists with cashless claims. Ask for an estimate before a planned procedure.
 
 ### Does insurance cover angiography if no stent is placed?
 
@@ -151,7 +151,7 @@ Most health insurance policies cover angiography when it is medically advised an
 
 ## Consult Dr. Chirag Agrawal
 
-To understand whether you need angioplasty and what it may cost, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+To understand whether you need angioplasty and what it may cost, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

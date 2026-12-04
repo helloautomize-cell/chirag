@@ -26,7 +26,7 @@ linksOut: ["/treatments/prevention-plan/", "normal-ecg-but-risk-factors", "high-
 linksIn: ["bp-high-despite-medicines", "high-ldl-cholesterol-cardiologist", "high-cholesterol-despite-healthy-diet", "high-cholesterol-heart-attack-no-symptoms", "diabetes-cholesterol-heart-risk-assessment", "normal-ecg-but-risk-factors"]
 faqs:
  - q: "Which heart specialist should I consult if my father had a heart attack young?"
-   a: "A cardiologist with an interest in preventive cardiology is a good choice. The visit should include a risk assessment, lipid profile with lipoprotein(a), BP and sugar checks, an ECG and a plan with clear targets. Dr. Chirag Agrawal offers prevention plans at Aarogya Hospital, Shankar Nagar, Raipur."
+   a: "A cardiologist with an interest in preventive cardiology is a good choice. The visit should include a risk assessment, lipid profile with lipoprotein(a), BP and sugar checks, an ECG and a plan with clear targets. Dr. Chirag Agrawal offers prevention plans at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur."
  - q: "At what age should I start heart check-ups if heart disease runs in my family?"
    a: "Start with a lipid profile, BP and sugar in your 20s if a parent had a heart attack before 55. A full cardiology evaluation by 30 to 35 is sensible. If familial hypercholesterolaemia is suspected, children in the family may need testing earlier."
  - q: "Is heart disease hereditary in Indians?"
@@ -107,7 +107,7 @@ Book a preventive cardiology review if a close relative had heart disease young.
 - Breathlessness out of proportion to effort
 - Fainting or rapid irregular heartbeat
 
-Call 108 or 112 for chest pain lasting over 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain lasting over 10 minutes.
 
 ## Doctor's Note
 
@@ -117,7 +117,7 @@ When a young man tells me his father died of a heart attack at 50, I hear fear. 
 
 ### Which heart specialist should I consult if my father had a heart attack young?
 
-A cardiologist with an interest in preventive cardiology is a good choice. The visit should include a risk assessment, lipid profile with lipoprotein(a), BP and sugar checks, an ECG and a plan with clear targets. Dr. Chirag Agrawal offers prevention plans at Aarogya Hospital, Shankar Nagar, Raipur.
+A cardiologist with an interest in preventive cardiology is a good choice. The visit should include a risk assessment, lipid profile with lipoprotein(a), BP and sugar checks, an ECG and a plan with clear targets. Dr. Chirag Agrawal offers prevention plans at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur.
 
 ### At what age should I start heart check-ups if heart disease runs in my family?
 
@@ -141,7 +141,7 @@ Yes, especially if your LDL was very high, which may indicate familial hyperchol
 
 ## Consult Dr. Chirag Agrawal
 
-If heart disease runs in your family, Dr. Chirag Agrawal can build a written prevention plan for you at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If heart disease runs in your family, Dr. Chirag Agrawal can build a written prevention plan for you at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

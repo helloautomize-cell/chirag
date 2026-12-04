@@ -95,7 +95,7 @@ A 52-year-old bank officer from Bhilai came with BP around 165/100 despite three
 
 ## When to See a Doctor
 
-Book a review within a week if home BP stays above 140/90 for most readings despite medicines. Seek same-day emergency care (call 108 or 112) if you have:
+Book a review within a week if home BP stays above 140/90 for most readings despite medicines. Seek same-day emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) if you have:
 
 - BP above 180/120 with headache, blurred vision or confusion
 - Chest pain or tightness
@@ -134,7 +134,7 @@ Yes, if left uncontrolled. Persistently high BP raises the risk of stroke, heart
 
 ## Consult Dr. Chirag Agrawal
 
-If your BP is not coming down on tablets, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, Monday to Saturday. Bring your tablets, home BP diary and old reports. You can [book a consultation](/book/) or call +91 81200 12121.
+If your BP is not coming down on tablets, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, Monday to Saturday. Bring your tablets, home BP diary and old reports. You can [book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

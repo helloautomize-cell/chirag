@@ -28,7 +28,7 @@ faqs:
  - q: "Should I get an angioplasty for 70 percent blockage or seek a second opinion?"
    a: "If you are stable with mild symptoms, a second opinion and functional testing such as FFR are reasonable before deciding. If you have had a heart attack or have severe symptoms despite medicines, angioplasty is often recommended and should not be delayed."
  - q: "Which cardiologist should we consult for blocked heart arteries?"
-   a: "Consult an interventional cardiologist who performs angiography and angioplasty and can also manage medicines long term. Dr. Chirag Agrawal, an interventional cardiologist, treats blocked heart arteries at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring the angiography CD and all reports to the visit."
+   a: "Consult an interventional cardiologist who performs angiography and angioplasty and can also manage medicines long term. Dr. Chirag Agrawal, an interventional cardiologist, treats blocked heart arteries at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring the angiography CD and all reports to the visit."
  - q: "Can a 70 percent blockage be treated with medicines?"
    a: "Yes, in many stable patients. Medicines such as statins, aspirin, beta blockers and nitrates reduce symptoms and stabilise plaque. If symptoms persist or tests show a large area of reduced blood flow, angioplasty may be added later. Regular follow-up checks that symptoms stay controlled."
  - q: "Can a 70 percent blockage cause a heart attack?"
@@ -102,7 +102,7 @@ See a cardiologist promptly if you have a known blockage and notice:
 - Chest pain at rest
 - Breathlessness or sweating with chest discomfort
 
-Call 108 or 112 for chest pain lasting more than 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain lasting more than 10 minutes.
 
 ## Doctor's Note
 
@@ -116,7 +116,7 @@ If you are stable with mild symptoms, a second opinion and functional testing su
 
 ### Which cardiologist should we consult for blocked heart arteries?
 
-Consult an interventional cardiologist who performs angiography and angioplasty and can also manage medicines long term. Dr. Chirag Agrawal, an interventional cardiologist, treats blocked heart arteries at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring the angiography CD and all reports to the visit.
+Consult an interventional cardiologist who performs angiography and angioplasty and can also manage medicines long term. Dr. Chirag Agrawal, an interventional cardiologist, treats blocked heart arteries at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring the angiography CD and all reports to the visit.
 
 ### Can a 70 percent blockage be treated with medicines?
 
@@ -136,7 +136,7 @@ It can, especially if LDL, BP, sugar and smoking are not controlled. With strict
 
 ## Consult Dr. Chirag Agrawal
 
-If your angiography shows a 70 percent blockage, Dr. Chirag Agrawal can review your report and discuss options at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If your angiography shows a 70 percent blockage, Dr. Chirag Agrawal can review your report and discuss options at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

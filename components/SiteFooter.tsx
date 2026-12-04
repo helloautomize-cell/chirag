@@ -30,7 +30,14 @@ export default function SiteFooter() {
               {site.address.hospital}, {site.address.street.toLowerCase()}, {site.address.city}{" "}
               {site.address.postal}
             </p>
-            <p style={{ marginTop: 10 }}>{site.emergency}</p>
+            <p style={{ marginTop: 10 }}>
+              <a className="ftem" href={`tel:${site.phone.e164}`}>
+                Heart emergency: {site.phone.display}
+              </a>
+            </p>
+            <p>
+              Ambulance: <a href="tel:108">108</a> / <a href="tel:112">112</a>
+            </p>
           </div>
           <div>
             <p className="fth">Find out</p>
@@ -123,7 +130,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="fbar">
-          <span>© 2026 Chirag Heart Care. For education. It does not replace a consultation.</span>
+          <span>© 2026 Chirag Heart Care. Reg. CGMC 17355/2026. For education. It does not replace a consultation.</span>
           <span>
             Powered by&nbsp;
             <a href={site.agency.url} target="_blank" rel="noopener">

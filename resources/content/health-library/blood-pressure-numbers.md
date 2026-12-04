@@ -57,7 +57,7 @@ Category Systolic (mmHg) Diastolic (mmHg)
 
 **High blood pressure (Stage 2 hypertension)** 140 or higher or 90 or higher
 
-**Hypertensive crisis (call 108 or 112)** Higher than 180 and/or higher than 120
+**Hypertensive crisis (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance)** Higher than 180 and/or higher than 120
 
 **Low blood pressure (hypotension)** Lower than 90 and/or lower than 60
 
@@ -121,7 +121,7 @@ Wrong readings are one of the most common reasons people misjudge their heart he
 Book a visit if:
 
 - Your readings stay at 130/80 mmHg or higher over several days
-- You get a reading of 180/120 mmHg or higher. This is a hypertensive crisis: call 108 or 112.
+- You get a reading of 180/120 mmHg or higher. This is a hypertensive crisis: call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 - You have chest pain, breathlessness or an irregular heartbeat along with abnormal readings
 - You have risk factors such as diabetes, excess weight, a family history of heart disease, or high cholesterol
 
@@ -132,7 +132,7 @@ An early check lets a cardiologist decide whether you need lifestyle changes, me
 - Normal blood pressure is below 120/80 mmHg. 130/80 mmHg or higher counts as high blood pressure (hypertension).
 - The top number is the pressure during a heartbeat. The bottom number is the pressure between beats.
 - High blood pressure usually has no symptoms, so regular checks, not how you feel, are the reliable way to find it.
-- A reading above 180/120 mmHg is a hypertensive crisis and needs emergency care: call 108 or 112.
+- A reading above 180/120 mmHg is a hypertensive crisis and needs emergency care: call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 - See a cardiologist if your readings stay high over several checks, or if you have risk factors such as diabetes, excess weight or a family history of heart disease.
 
 Share [WhatsApp](#) *Copy link*
@@ -163,7 +163,7 @@ Related guides
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Questions after reading?
 
@@ -173,11 +173,11 @@ Book a visit and bring your reports. Dr. Chirag will explain what this means for
 
 [Book a visit](/book/) [Back to the library](/health-library/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 

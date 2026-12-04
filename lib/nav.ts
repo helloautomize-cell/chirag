@@ -38,6 +38,104 @@ export interface MegaGroup {
 
 export const MEGA_GROUPS: MegaGroup[] = [
   {
+    kicker: "Heart attack and emergencies",
+    items: [
+      {
+        href: "/treatments/heart-attack-care/",
+        title: "Heart attack care",
+        blurb: "Primary angioplasty, fast",
+        icon: "attack",
+      },
+    ],
+  },
+  {
+    kicker: "Cath lab: arteries",
+    items: [
+      {
+        href: "/treatments/coronary-angiography/",
+        title: "Coronary angiography",
+        blurb: "See inside the arteries",
+        icon: "angio",
+      },
+      {
+        href: "/treatments/angioplasty-and-stents/",
+        title: "Angioplasty and stents",
+        blurb: "Opening a blocked artery",
+        icon: "stent",
+      },
+      {
+        href: "/treatments/peripheral-angioplasty/",
+        title: "Peripheral angioplasty",
+        blurb: "Blocked leg arteries",
+        icon: "leg",
+      },
+      {
+        href: "/treatments/renal-artery-stenting/",
+        title: "Renal artery stenting",
+        blurb: "BP from a kidney artery",
+        icon: "kidney",
+      },
+    ],
+  },
+  {
+    kicker: "Rhythm and devices",
+    items: [
+      {
+        href: "/treatments/pacemaker/",
+        title: "Pacemaker",
+        blurb: "For a slow or paused beat",
+        icon: "pace",
+      },
+      {
+        href: "/treatments/icd-and-crt/",
+        title: "ICD and CRT",
+        blurb: "Shock-guard and heart-sync",
+        icon: "icd",
+      },
+      {
+        href: "/treatments/eps-and-rfa/",
+        title: "EPS and RFA",
+        blurb: "For fast or irregular beats",
+        icon: "rhythm",
+      },
+    ],
+  },
+  {
+    kicker: "Valves and structure",
+    items: [
+      {
+        href: "/treatments/valve-disease/",
+        title: "Valve disease",
+        blurb: "Tight or leaky valves",
+        icon: "valve",
+      },
+      {
+        href: "/treatments/tavi/",
+        title: "TAVI",
+        blurb: "Valve replacement by catheter",
+        icon: "tavi",
+      },
+      {
+        href: "/treatments/structural-heart/",
+        title: "Structural heart",
+        blurb: "Closing holes and gaps",
+        icon: "struct",
+      },
+      {
+        href: "/treatments/asd-device-closure/",
+        title: "ASD device closure",
+        blurb: "Hole in the heart, by catheter",
+        icon: "asd",
+      },
+      {
+        href: "/treatments/congenital-heart-disease/",
+        title: "Congenital heart",
+        blurb: "Born with it, at any age",
+        icon: "child",
+      },
+    ],
+  },
+  {
     kicker: "Everyday care",
     items: [
       {
@@ -53,62 +151,16 @@ export const MEGA_GROUPS: MegaGroup[] = [
         icon: "lipid",
       },
       {
-        href: "/treatments/prevention-plan/",
-        title: "Prevention plan",
-        blurb: "For risk without symptoms",
-        icon: "prev",
-      },
-      {
         href: "/treatments/heart-failure/",
         title: "Heart failure",
         blurb: "Medicines and daily habits",
         icon: "hf",
       },
-    ],
-  },
-  {
-    kicker: "The cath lab",
-    items: [
       {
-        href: "/treatments/coronary-angiography/",
-        title: "Angiography",
-        blurb: "See inside the arteries",
-        icon: "angio",
-      },
-      {
-        href: "/treatments/angioplasty-and-stents/",
-        title: "Angioplasty and stents",
-        blurb: "Opening a blocked artery",
-        icon: "stent",
-      },
-      {
-        href: "/treatments/pacemaker/",
-        title: "Pacemaker",
-        blurb: "For a slow or paused beat",
-        icon: "pace",
-      },
-    ],
-  },
-  {
-    kicker: "Valves and structure",
-    items: [
-      {
-        href: "/treatments/valve-disease/",
-        title: "Valve disease",
-        blurb: "Tight or leaky valves",
-        icon: "valve",
-      },
-      {
-        href: "/treatments/structural-heart/",
-        title: "Structural heart",
-        blurb: "Closing holes and gaps",
-        icon: "struct",
-      },
-      {
-        href: "/treatments/congenital-heart-disease/",
-        title: "Congenital heart",
-        blurb: "Born with it, at any age",
-        icon: "child",
+        href: "/treatments/prevention-plan/",
+        title: "Prevention plan",
+        blurb: "BP, diabetes and cholesterol",
+        icon: "prev",
       },
     ],
   },

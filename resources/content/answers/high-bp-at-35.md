@@ -98,7 +98,7 @@ A 34-year-old software engineer working from home in Raipur came with BP around 
 
 ## When to See a Doctor
 
-Book a cardiology review if you are under 40 and your BP is repeatedly above 140/90. Seek same-day emergency care (call 108 or 112) for:
+Book a cardiology review if you are under 40 and your BP is repeatedly above 140/90. Seek same-day emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
 
 - BP above 180/120 with severe headache or blurred vision
 - Chest pain or breathlessness
@@ -136,7 +136,7 @@ Once treatment is stable, checking at home two or three times a week is usually 
 
 ## Consult Dr. Chirag Agrawal
 
-If you are under 40 with high blood pressure, Dr. Chirag Agrawal can plan your evaluation at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Evening OPD (7 pm to 8 pm) suits many working patients. [Book a consultation](/book/) or call +91 81200 12121.
+If you are under 40 with high blood pressure, Dr. Chirag Agrawal can plan your evaluation at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Evening OPD (7 pm to 8 pm) suits many working patients. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

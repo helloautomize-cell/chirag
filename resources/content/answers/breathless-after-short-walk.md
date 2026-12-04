@@ -30,7 +30,7 @@ faqs:
  - q: "Can anaemia cause breathlessness like heart disease?"
    a: "Yes. Anaemia reduces the oxygen carried by blood, causing breathlessness and tiredness on mild exertion. It is very common in India. Severe anaemia can also strain the heart. A simple haemoglobin test checks for it, and treatment often relieves symptoms within weeks."
  - q: "Is breathlessness a sign of a heart attack?"
-   a: "Breathlessness can be a symptom of a heart attack, especially in women, older people and diabetics. If breathlessness comes on suddenly, with chest discomfort, sweating or nausea, call 108 or 112 immediately. Gradual breathlessness on walking over weeks is more often due to other causes."
+   a: "Breathlessness can be a symptom of a heart attack, especially in women, older people and diabetics. If breathlessness comes on suddenly, with chest discomfort, sweating or nausea, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately. Gradual breathlessness on walking over weeks is more often due to other causes."
  - q: "Can being overweight alone cause breathlessness?"
    a: "Excess weight does increase breathlessness on exertion, because the body works harder. However, overweight people also have higher rates of heart disease, sleep apnoea and diabetes. It is wise to rule out heart causes before attributing breathlessness to weight alone."
  - q: "What is a normal walking distance before breathlessness?"
@@ -100,7 +100,7 @@ A 56-year-old housewife from Raipur came because she could no longer walk to the
 
 ## When to See a Doctor
 
-See a cardiologist within one to two weeks if breathlessness on walking is new or worsening. Seek emergency care (call 108 or 112) if you have:
+See a cardiologist within one to two weeks if breathlessness on walking is new or worsening. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) if you have:
 
 - Breathlessness at rest
 - Chest pain or pressure
@@ -123,7 +123,7 @@ Yes. Anaemia reduces the oxygen carried by blood, causing breathlessness and tir
 
 ### Is breathlessness a sign of a heart attack?
 
-Breathlessness can be a symptom of a heart attack, especially in women, older people and diabetics. If breathlessness comes on suddenly, with chest discomfort, sweating or nausea, call 108 or 112 immediately. Gradual breathlessness on walking over weeks is more often due to other causes.
+Breathlessness can be a symptom of a heart attack, especially in women, older people and diabetics. If breathlessness comes on suddenly, with chest discomfort, sweating or nausea, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately. Gradual breathlessness on walking over weeks is more often due to other causes.
 
 ### Can being overweight alone cause breathlessness?
 
@@ -143,7 +143,7 @@ Slow down or rest when breathless, but do not give up walking altogether until a
 
 ## Consult Dr. Chirag Agrawal
 
-If walking short distances leaves you breathless, Dr. Chirag Agrawal can evaluate your heart at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If walking short distances leaves you breathless, Dr. Chirag Agrawal can evaluate your heart at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

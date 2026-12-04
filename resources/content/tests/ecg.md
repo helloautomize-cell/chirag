@@ -40,7 +40,7 @@ About 10 minutes No fasting Shirt that opens at the front
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call 108 or 112](tel:108)
+![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -86,7 +86,7 @@ Urgent
 
 ### Chest pain or pressure
 
-An ECG can show a heart attack in progress. If the pain is happening now, call 108 or 112 first.
+An ECG can show a heart attack in progress. If the pain is happening now, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance first.
 
 Symptoms
 
@@ -232,7 +232,7 @@ Wear a top that opens easily, avoid body lotion on the chest that morning, and t
 
 In the emergency room, the ECG is often the very first test, done within minutes of arrival. Certain patterns, such as a raised segment after the main spike (ST elevation), tell the team that an artery is likely blocked right now. This triggers an urgent angiogram or clot-dissolving treatment, because every minute saved protects heart muscle.
 
-If you have chest pain lasting more than a few minutes, do not drive yourself to a clinic for an ECG. Call 108 or 112 so that the ECG can be done on the way and the right hospital is alerted.
+If you have chest pain lasting more than a few minutes, do not drive yourself to a clinic for an ECG. Call 108 or 112 for an ambulance so that the ECG can be done on the way, and call Chirag Heart Care on +91 81200 12121 so the cath lab team is ready.
 
 ### Smartwatch ECGs
 
@@ -298,7 +298,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Have a symptom?
 
@@ -308,11 +308,11 @@ Book a visit and tell Dr. Chirag what you feel. An ECG is often done the same da
 
 [Book a visit](/book/) [All heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-explain.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 

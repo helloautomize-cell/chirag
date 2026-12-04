@@ -28,7 +28,7 @@ faqs:
  - q: "Can heart failure be cured with medicines?"
    a: "Heart failure is usually controlled rather than cured. However, medicines can significantly improve heart function and symptoms, sometimes returning EF to near normal. When a reversible cause is treated, such as alcohol, a fast rhythm or blocked arteries, recovery can be substantial."
  - q: "Which hospital in Raipur offers heart failure treatment?"
-   a: "Choose a centre with a cardiologist, echo, cath lab for angiography and angioplasty, and facilities for devices. Dr. Chirag Agrawal treats heart failure at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers."
+   a: "Choose a centre with a cardiologist, echo, cath lab for angiography and angioplasty, and facilities for devices. Dr. Chirag Agrawal treats heart failure at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers."
  - q: "Is bypass surgery needed for heart failure?"
    a: "Only in some patients, mainly those with blocked arteries in several vessels, especially with diabetes, where bypass gives better long-term results than stents. Many patients with heart failure have no significant blockages and do not need bypass. Angiography helps decide."
  - q: "What is a CRT device?"
@@ -108,7 +108,7 @@ See your cardiologist promptly if you have heart failure and notice:
 - Dizziness or fainting
 - Palpitations
 
-Call 108 or 112 for breathlessness at rest or chest pain.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for breathlessness at rest or chest pain.
 
 ## Doctor's Note
 
@@ -122,7 +122,7 @@ Heart failure is usually controlled rather than cured. However, medicines can si
 
 ### Which hospital in Raipur offers heart failure treatment?
 
-Choose a centre with a cardiologist, echo, cath lab for angiography and angioplasty, and facilities for devices. Dr. Chirag Agrawal treats heart failure at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers.
+Choose a centre with a cardiologist, echo, cath lab for angiography and angioplasty, and facilities for devices. Dr. Chirag Agrawal treats heart failure at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, where the cath lab supports angiography, angioplasty and pacemakers.
 
 ### Is bypass surgery needed for heart failure?
 
@@ -146,7 +146,7 @@ No. Feeling better usually means the medicines are working. Stopping them can le
 
 ## Consult Dr. Chirag Agrawal
 
-To discuss heart failure treatment options, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+To discuss heart failure treatment options, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

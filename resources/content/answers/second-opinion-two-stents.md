@@ -26,7 +26,7 @@ linksOut: ["/treatments/angioplasty-and-stents/", "70-percent-blockage-angioplas
 linksIn: ["70-percent-blockage-angioplasty", "angiography-vs-angioplasty", "blocked-artery-without-bypass", "angioplasty-cost-raipur", "angioplasty-elderly-safety"]
 faqs:
  - q: "Who should I consult in Raipur for a second opinion before angioplasty?"
-   a: "Consult an interventional cardiologist who performs angioplasty and can review your angiography images independently. Dr. Chirag Agrawal offers second opinions at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your CD, reports and medicine list. Allow 20 to 30 minutes for the review."
+   a: "Consult an interventional cardiologist who performs angioplasty and can review your angiography images independently. Dr. Chirag Agrawal offers second opinions at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your CD, reports and medicine list. Allow 20 to 30 minutes for the review."
  - q: "Will getting a second opinion delay my treatment dangerously?"
    a: "For stable patients with symptoms only on exertion, a few days to a week for a second opinion is usually safe while you continue medicines. If symptoms worsen or occur at rest, seek treatment immediately. In heart attacks, do not delay."
  - q: "Is it rude to ask for a second opinion?"
@@ -115,7 +115,7 @@ A 52-year-old shop owner from Bhilai was advised two stents after a positive tre
 
 ## When to See a Doctor
 
-Seek emergency care immediately (call 108 or 112) if, while deciding, you have:
+Seek emergency care immediately (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) if, while deciding, you have:
 
 - Chest pain at rest or lasting more than 10 minutes
 - Chest pain with sweating, breathlessness or vomiting
@@ -129,7 +129,7 @@ I never feel offended when a patient seeks a second opinion; I encourage it for 
 
 ### Who should I consult in Raipur for a second opinion before angioplasty?
 
-Consult an interventional cardiologist who performs angioplasty and can review your angiography images independently. Dr. Chirag Agrawal offers second opinions at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your CD, reports and medicine list. Allow 20 to 30 minutes for the review.
+Consult an interventional cardiologist who performs angioplasty and can review your angiography images independently. Dr. Chirag Agrawal offers second opinions at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring your CD, reports and medicine list. Allow 20 to 30 minutes for the review.
 
 ### Will getting a second opinion delay my treatment dangerously?
 
@@ -157,7 +157,7 @@ Usually not. If the original angiography CD or digital images are clear and comp
 
 ## Consult Dr. Chirag Agrawal
 
-For a second opinion before angioplasty, Dr. Chirag Agrawal reviews angiography images at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For a second opinion before angioplasty, Dr. Chirag Agrawal reviews angiography images at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

@@ -68,7 +68,7 @@ Scroll to see it happen
 Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist
 Updated **25 November 2026**
 About 8 minutes to read
-[Chest pain now? Call 108 or 112](tel:108)
+[Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -364,7 +364,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Advised a stent?
 
@@ -374,13 +374,18 @@ Bring your angiography report or CD. Dr. Chirag will look at it with you, explai
 
 [Book a visit](/book/) [Send my report on WhatsApp](#)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 
 - [NICE NG185 - Stable angina: assessment and investigations](https://www.nice.org.uk/guidance/cg95)
 - [Cardiological Society of India](https://www.csi.org.in/)
+
+
+## Available at both centres.
+
+Angioplasty, also called PTCA, is done at both Chirag Heart Care centres. Emergency primary angioplasty for a heart attack is explained in [heart attack care](/treatments/heart-attack-care/). At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are accepted; whether they apply at Sparsh Hospital, Bhilai, is being confirmed.

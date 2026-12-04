@@ -26,7 +26,7 @@ linksOut: ["/treatments/angioplasty-and-stents/", "/tests/ecg/", "/tests/treadmi
 linksIn: ["breathless-after-short-walk", "70-percent-blockage-angioplasty", "abnormal-ecg-report"]
 faqs:
  - q: "Which heart specialist should I consult for chest discomfort in Raipur?"
-   a: "Consult a cardiologist who can perform ECG, echo and treadmill tests and, if needed, angiography. Dr. Chirag Agrawal, an interventional cardiologist, evaluates chest discomfort at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Sparsh Hospital, Bhilai. Bring any previous ECGs to your visit."
+   a: "Consult a cardiologist who can perform ECG, echo and treadmill tests and, if needed, angiography. Dr. Chirag Agrawal, an interventional cardiologist, evaluates chest discomfort at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai. Bring any previous ECGs to your visit."
  - q: "Can gas cause chest pain like a heart attack?"
    a: "Acidity and gas can cause burning or pressure in the chest that feels similar to heart pain. However, heart pain is often mistaken for gas. If pain comes on exertion, does not settle with antacids, or comes with sweating or breathlessness, see a doctor promptly."
  - q: "Is left-sided chest pain always heart related?"
@@ -88,7 +88,7 @@ Common non-heart causes include acidity and reflux, muscle strain, costochondrit
 
 ## When is chest discomfort an emergency?
 
-Chest discomfort is an emergency when it lasts more than 10 minutes, comes at rest, is severe, or comes with sweating, breathlessness, vomiting, fainting or a feeling of doom. Call 108 or 112 immediately. Do not drive yourself.
+Chest discomfort is an emergency when it lasts more than 10 minutes, comes at rest, is severe, or comes with sweating, breathlessness, vomiting, fainting or a feeling of doom. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately. Do not drive yourself.
 
 ## Who is at higher risk of heart-related chest pain?
 
@@ -100,7 +100,7 @@ A 44-year-old IT manager from Raipur had chest heaviness on climbing stairs for 
 
 ## When to See a Doctor
 
-See a cardiologist within a few days for chest discomfort on exertion. Call 108 or 112 immediately for:
+See a cardiologist within a few days for chest discomfort on exertion. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
 
 - Chest pain lasting more than 10 minutes
 - Chest pain at rest or waking you from sleep
@@ -115,7 +115,7 @@ Chest discomfort is one of the commonest reasons people come to my OPD. Many tur
 
 ### Which heart specialist should I consult for chest discomfort in Raipur?
 
-Consult a cardiologist who can perform ECG, echo and treadmill tests and, if needed, angiography. Dr. Chirag Agrawal, an interventional cardiologist, evaluates chest discomfort at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Sparsh Hospital, Bhilai. Bring any previous ECGs to your visit.
+Consult a cardiologist who can perform ECG, echo and treadmill tests and, if needed, angiography. Dr. Chirag Agrawal, an interventional cardiologist, evaluates chest discomfort at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai. Bring any previous ECGs to your visit.
 
 ### Can gas cause chest pain like a heart attack?
 
@@ -143,7 +143,7 @@ Chest pain at night can come from acid reflux, which worsens on lying down, or f
 
 ## Consult Dr. Chirag Agrawal
 
-For occasional chest discomfort, Dr. Chirag Agrawal offers evaluation at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For occasional chest discomfort, Dr. Chirag Agrawal offers evaluation at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

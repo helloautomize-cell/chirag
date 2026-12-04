@@ -146,14 +146,14 @@ export default function SiteHeader() {
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src="/images/s-angio.jpg" alt="" loading="lazy" />
                             <span className="mfo">
-                              <small>10 treatments</small>
+                              <small>17 treatments</small>
                               <b>From the first tablet to the cath lab</b>
                               <span className="mgo">See all treatments {arrow}</span>
                             </span>
                           </Link>
                         </Nav.Link>
                         {MEGA_GROUPS.map((g) => (
-                          <div className="mcol" key={g.kicker}>
+                          <div className={`mcol${g.kicker === "Heart attack and emergencies" ? " memergency" : ""}`} key={g.kicker}>
                             <p className="mk">{g.kicker}</p>
                             <ul>
                               {g.items.map((l) => (
@@ -252,8 +252,8 @@ export default function SiteHeader() {
               Book a visit {arrow}
             </Link>
             <p className="msem">
-              Chest pain or breathlessness right now? Call <a href="tel:108">108</a> or{" "}
-              <a href="tel:112">112</a>.
+              Chest pain or breathlessness right now? Call <a href="tel:+918120012121">+91 81200 12121</a>.
+              For an ambulance, call <a href="tel:108">108</a> or <a href="tel:112">112</a>.
             </p>
           </div>
         </div>
