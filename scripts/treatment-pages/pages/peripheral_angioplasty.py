@@ -1,0 +1,166 @@
+PAGE = {
+    "url": "/treatments/peripheral-angioplasty/",
+    "title": "Peripheral Angioplasty for Leg Artery Blockage in Raipur | Chirag Heart Care",
+    "seoTitleBase": "Peripheral Angioplasty in Raipur",
+    "description": "Leg pain on walking can mean blocked leg arteries (peripheral artery disease). Doppler, peripheral angiography and angioplasty at Chirag Heart Care, Raipur and Bhilai.",
+    "ogImage": "s-doppler.jpg",
+    "crumb": "Peripheral angioplasty",
+    "kicker": "Cath lab: arteries",
+    "h1": ("When walking", "hurts your legs."),
+    "lead": "The same fatty build-up that blocks heart arteries can narrow the arteries to the legs. Calf pain on walking that eases with rest is the classic sign. Peripheral angioplasty opens the narrowing through a small puncture, and can save a foot that will not heal.",
+    "sfacts": [("leg", "Leg and foot arteries"), ("stent", "Balloon, sometimes a stent"), ("foot", "Helps wounds heal")],
+    "waTopic": "leg artery blockage and peripheral angioplasty",
+    "heroTags": (("Calf pain", "On walking, eases with rest"), ("Opened", "Blood back to the foot")),
+    "heroArt": '<svg viewBox="0 0 480 360"><path d="M190 20 C186 90 200 140 196 200 C192 250 180 290 186 330 L250 340 C246 300 256 250 258 200 C262 140 250 80 256 20Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2.5" opacity=".95"/><path d="M226 24 C224 90 232 140 228 200 C226 240 220 280 222 320" stroke="#D9141B" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/><path d="M228 150 C228 160 226 170 228 182" stroke="#FF4D4F" stroke-width="2" fill="none"/><rect x="218" y="146" width="20" height="40" rx="9" fill="none" stroke="#0E4A52" stroke-width="2.5"/><path d="M218 156 H238 M218 166 H238 M218 176 H238" stroke="#0E4A52" stroke-width="1.5"/><circle class="aring" cx="228" cy="166" r="30" fill="none" stroke="#FF8A80" stroke-width="2"/><text x="270" y="170" font-family="JetBrains Mono,monospace" font-size="10" fill="#FF8A80">NARROWING</text><path class="aflut" pathLength="600" d="M40 40 C80 60 120 40 160 60 S210 90 226 110" stroke="#9CC7C2" stroke-width="3" fill="none"/><text x="40" y="30" font-family="JetBrains Mono,monospace" font-size="10" fill="#9CC7C2">FROM THE GROIN</text><g fill="#B9D6D2" opacity=".7"><ellipse cx="360" cy="300" rx="14" ry="22"/><ellipse cx="400" cy="250" rx="14" ry="22"/><ellipse cx="360" cy="200" rx="14" ry="22"/></g><text x="330" y="340" font-family="JetBrains Mono,monospace" font-size="10" fill="#9CC7C2">WALK, PAUSE, WALK</text></svg>',
+    "bentoArt": '<svg style=\'border-radius:22px;background:rgba(255,255,255,.92);height:170px\' viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><path d="M100 10 C98 50 106 80 102 120 L134 124 C132 90 138 50 140 10Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><path d="M120 12 C119 50 124 80 121 120" stroke="#D9141B" stroke-width="3" fill="none"/><rect x="113" y="60" width="14" height="26" rx="6" fill="none" stroke="#0E4A52" stroke-width="2"/><circle class="aring" cx="120" cy="73" r="20" fill="none" stroke="#FF8A80" stroke-width="2"/></svg>',
+    "relArt": '<svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><path d="M98 8 C96 50 104 80 100 124 L136 128 C134 90 140 50 142 8Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><path d="M120 10 C119 50 124 80 121 124" stroke="#D9141B" stroke-width="3" fill="none"/><rect x="113" y="56" width="14" height="28" rx="6" fill="#fff" stroke="#0E4A52" stroke-width="2"/><path d="M113 64 H127 M113 72 H127" stroke="#0E4A52" stroke-width="1.4"/></svg>',
+    "relSmall": "Cath lab: arteries",
+    "relTitle": "Peripheral angioplasty",
+    "centres": {
+        "h2": ("Available at", "both centres."),
+        "text": 'Peripheral angiography and angioplasty are done by Dr. Chirag himself at <b>Chirag Heart Care at Aarogya Hospital, Raipur</b>, and at <b>Chirag Heart Care at Sparsh Hospital, Bhilai</b>. A leg <a href="/tests/color-doppler/">Color Doppler</a> is often the first test.',
+    },
+    "readMin": 11,
+    "minute": {
+        "big": ("Narrow leg arteries, tired legs.", "Peripheral artery disease (PAD) is the leg version of heart artery disease. Fatty plaque narrows the arteries that carry blood to the thighs, calves and feet. Muscles run short of blood when you walk, and wounds on the feet heal slowly. People with PAD often have narrowed heart arteries too."),
+        "tiles": [
+            ("walk", "The classic sign", "Calf, thigh or hip pain on walking that eases after a few minutes of rest (claudication)."),
+            ("scan", "The tests", "Pulse check, ankle-brachial index (ABI) and a Color Doppler of the legs. CT or angiography if treatment is planned."),
+            ("stent", "The treatment", "Walking, tobacco-free life and medicines first. Angioplasty with a balloon, sometimes a stent, when needed."),
+            ("warn", "An emergency", "A suddenly cold, pale, painful or numb leg: call +91 81200 12121, or 108 or 112, at once."),
+        ],
+    },
+    "when": {
+        "toc": "Warning signs",
+        "h2": ("Signs your legs", "need a check."),
+        "lead": "Leg pain is often blamed on arthritis or age. These patterns point to the arteries instead.",
+        "items": [
+            ("Walking", "Pain that stops you walking", "Cramping in the calf, thigh or buttock after a set distance, relieved by standing still for a few minutes."),
+            ("Foot", "Wounds that will not heal", "Cuts, cracks or ulcers on the toes, heel or foot that do not heal in weeks, especially with diabetes. Pair ka ghav jo bharta nahi."),
+            ("Rest", "Pain at night", "Burning pain in the foot at night, eased by hanging the leg out of bed. A sign of severe narrowing."),
+            ("Skin", "Cold, pale or shiny skin", "A cold foot, weak pulses, hair loss on the leg, shiny skin or colour change in the toes."),
+        ],
+    },
+    "steps": [
+        ("clip", "Before", "Doppler or CT to map the narrowing, kidney and sugar tests, and a plan for blood thinners and diabetes tablets on the day."),
+        ("numb", "Numbing", "The groin (or sometimes the wrist or foot) is numbed. You stay awake with light sedation."),
+        ("wire", "The pictures", "A thin tube is passed into the artery and dye shows exactly where it is narrowed or blocked."),
+        ("stent", "Opening it", "A wire crosses the narrowing. A balloon, often drug-coated, opens it; a stent is placed if the artery needs support."),
+        ("check", "Checked", "Fresh pictures confirm blood flows to the foot. The puncture is closed and you rest for a few hours."),
+    ],
+    "stepsNote": "Most procedures take one to two hours. Many people go home the next day. Long or complex blockages may need surgery (bypass) instead, and Dr. Chirag will explain why.",
+    "shows": {
+        "toc": "After it is opened",
+        "h2": ("What changes", "for you."),
+        "items": [
+            ("walk", "Walk further", "Many people can walk much further without pain within days of a successful angioplasty."),
+            ("foot", "Wounds heal", "With blood flow restored, foot ulcers have a far better chance to heal, which can save toes and the foot."),
+            ("pill", "Medicines for life", "A blood thinner, a statin and good control of sugar and BP keep the artery open and protect the heart too."),
+            ("heart", "The heart gets a check", "Because PAD often travels with heart artery disease, your heart is checked as part of the plan."),
+        ],
+    },
+    "recovery": {
+        "h2": ("Recovery,", "week by week."),
+        "lead": "Recovery is usually quick. The real work is the walking plan that follows.",
+        "stages": [
+            ("First day", "Rest the leg for a few hours, then walk. The puncture site is checked.", "Bending sharply at the hip or straining in the first hours."),
+            ("First week", "Short, frequent walks. Foot wounds are dressed as advised.", "Heavy lifting, and smoking or chewing tobacco in any form."),
+            ("Weeks 2 to 12", "A walking plan: 30 to 45 minutes, three to five times a week, walking to the point of pain, resting, then walking again.", "Tight footwear, walking barefoot, and skipping foot checks."),
+            ("For life", "Medicines every day, a daily foot check, and Doppler reviews.", "Stopping the blood thinner or statin on your own."),
+        ],
+    },
+    "deep": {
+        "h2": ("Leg artery disease,", "in more depth."),
+        "lead": "Why leg arteries narrow, why diabetes and tobacco matter so much, and how treatment protects both the legs and the heart.",
+        "img": "s-doppler.jpg",
+        "alt": "A Doppler ultrasound probe on the neck showing blood flow on screen in red and blue",
+        "caption": "Doppler ultrasound shows blood flow in the arteries, without needles or dye.",
+        "sections": [
+            ("Who gets PAD", [
+                "Smoking and chewing tobacco are the strongest causes. Diabetes, high BP, high cholesterol, age over 50, kidney disease and a history of heart disease or stroke all raise the risk.",
+                "In India, diabetes makes PAD both common and harder to spot, because nerve damage can mask the pain. Many people learn they have it only when a foot wound will not heal.",
+            ]),
+            ("The ankle-brachial index", [
+                "The ABI compares the blood pressure at the ankle with the pressure in the arm. In healthy legs the ankle pressure is about the same or higher. A clearly lower ankle pressure suggests narrowed leg arteries.",
+                "It takes about 15 minutes, uses BP cuffs and a small Doppler probe, and is painless. It is a simple screening test for anyone with diabetes and leg symptoms.",
+            ]),
+            ("Walking is treatment", [
+                "For people with walking pain but no wounds, a structured walking programme often improves walking distance as much as a procedure. Walk until the pain is moderate, rest until it settles, then walk again, for 30 to 45 minutes, three to five times a week.",
+                "It works because new small blood vessels grow around the narrowing over months. It needs patience, and it works best when tobacco is stopped completely.",
+            ]),
+            ("When angioplasty is needed", [
+                "Angioplasty is offered when walking pain still limits daily life despite walking and medicines, and when there is rest pain, a wound that will not heal, or gangrene. In those cases, restoring blood flow can save the limb.",
+                "The choice between angioplasty and bypass surgery depends on where the narrowing is, how long it is, and your general health.",
+            ]),
+            ("Diabetes and the foot", [
+                "In diabetes, nerves in the feet lose feeling, so small injuries go unnoticed. With poor blood flow, these injuries can turn into ulcers and infection quickly.",
+                "Check both feet every day, including between the toes, keep them clean and dry, wear soft closed footwear, and never walk barefoot. Show any wound to a doctor within a day or two.",
+            ]),
+            ("PAD and the heart", [
+                "PAD is a warning sign for the whole body. People with leg artery disease have a higher risk of heart attack and stroke.",
+                "That is why the plan includes a heart check, often an ECG, an echo and sometimes a stress test, and treatment of cholesterol, BP and sugar to targets.",
+            ]),
+            ("Stents and drug-coated balloons", [
+                "Leg arteries bend and twist with movement, so stents are used more selectively than in the heart. Drug-coated balloons release a medicine into the artery wall to reduce re-narrowing.",
+                "Dr. Chirag chooses the technique based on the length and location of the narrowing and the amount of calcium in the artery.",
+            ]),
+            ("Can it come back?", [
+                "Yes, in some people the artery narrows again over months to years, especially in long blockages or with continued smoking or poorly controlled diabetes.",
+                "Regular Doppler checks catch re-narrowing early, and it can usually be treated again through a catheter.",
+            ]),
+            ("Shoes, socks and daily foot care", ["Choose soft, well-fitting closed shoes and cotton socks. Check inside shoes before wearing them. Cut nails straight across, and see a doctor for corns rather than cutting them at home.", "Moisturise dry skin, but not between the toes. Never use hot water bottles or heaters on numb feet, because burns can go unnoticed."]),
+            ("Medicines that protect legs and heart", ["An antiplatelet (such as aspirin) and a statin are the base of treatment for almost everyone with PAD. They lower the chance of heart attack, stroke and amputation, whether or not a procedure is done.", "Good control of sugar and BP and complete freedom from tobacco protect the arteries further. Some people also benefit from a low dose of an additional blood thinner, decided case by case."]),
+        ],
+        "followup": [
+            ("Your follow-up schedule", [
+                "A check at about one to two weeks for the puncture site and any wounds, then a Doppler at about one month, three to six months and yearly. Cholesterol, sugar and kidney tests are done at regular visits.",
+                "Call +91 81200 12121 if the leg becomes cold, pale, numb or painful, if a wound worsens, or if you have chest pain. For a suddenly cold, painful leg, call 108 or 112 too.",
+            ]),
+        ],
+        "cost": [
+            ("Cost and cover", [
+                "The cost depends on how many arteries are treated, the length of the blockage, the use of stents or drug-coated balloons, and the hospital stay. A written estimate is shared once the Doppler or CT shows what is needed.",
+                "At Chirag Heart Care at Aarogya Hospital, Raipur, peripheral angioplasty can be done under the Ayushman Bharat card, cashless insurance through TPAs, the BSKY card and the SECL scheme, subject to eligibility.",
+            ]),
+        ],
+        "quote": "Leg pain on walking is not just old age. It is often your arteries asking for help, and your heart may be asking too.",
+    },
+    "risks": {
+        "lead": "Peripheral angioplasty is generally safe. Most problems are minor and settle quickly.",
+        "tiers": [
+            ["Bruising or soreness at the puncture site", "A mild reaction to the dye"],
+            ["Bleeding or a swelling at the puncture site", "The artery narrowing again over time", "Strain on the kidneys from the dye"],
+            ["A clot or tear in the artery needing urgent treatment", "Loss of blood flow to the limb", "Infection"],
+        ],
+    },
+    "answers": [
+        ("/answers/diabetes-cholesterol-heart-risk-assessment/", "I have diabetes and high cholesterol. Should I get a heart risk assessment?"),
+        ("/answers/blocked-artery-without-bypass/", "Can a blocked heart artery be treated without bypass surgery?"),
+        ("/answers/breathless-after-short-walk/", "I get tired and breathless even after walking a short distance. Should I see a cardiologist?"),
+    ],
+    "refs": [
+        ("esc-pad-2024", "ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases", "https://doi.org/10.1093/eurheartj/ehae179"),
+        ("nice-cg147", "NICE CG147 - Peripheral arterial disease: diagnosis and management", "https://www.nice.org.uk/guidance/cg147"),
+        ("who", "WHO - Cardiovascular diseases fact sheet", "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"),
+        ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
+    ],
+    "faqs": [
+        ("Is leg pain always arthritis?", "No. Joint pain is often there at rest and with the first steps. Artery pain comes on after walking a set distance and eases with rest."),
+        ("Can PAD be treated without a stent?", "Often, yes. Walking, stopping tobacco and medicines help many people. A balloon alone is enough in some arteries."),
+        ("Can angioplasty save my foot?", "In people with wounds or gangrene, restoring blood flow gives the foot the best chance to heal and can prevent amputation."),
+        ("Will the pain come back?", "It can if the artery narrows again. Regular checks, walking and medicines lower the chance."),
+        ("How long will I stay in hospital?", "Usually one night, sometimes longer if a foot wound needs care."),
+        ("Is it the same as heart angioplasty?", "The technique is similar, done in the same cath lab, but in the arteries of the legs."),
+        ("Should I stop smoking even after angioplasty?", "Yes. Continuing tobacco in any form is the main reason arteries block again."),
+        ("I have diabetes and no leg pain. Should I be checked?", "Yes, an ABI or Doppler is worth doing, because diabetes can hide the pain of PAD."),
+        ("Is it covered under the Ayushman card?", "At Chirag Heart Care at Aarogya Hospital, Raipur, peripheral angioplasty is available under the Ayushman Bharat card, TPA cashless insurance, BSKY and SECL, subject to eligibility."),
+    ],
+    "related": ["/tests/color-doppler/", "/tests/coronary-risk-check/", "/treatments/cholesterol/", "/treatments/renal-artery-stenting/"],
+    "band": {
+        "kicker": "Legs hurting on your walk?",
+        "h2": ("Check the", "arteries first."),
+        "lead": "Book a visit. Dr. Chirag will check the pulses in your legs, arrange a Doppler if needed and tell you whether walking, medicines or a procedure will help.",
+        "img": "d-opd.jpg",
+        "alt": "Dr. Chirag Agrawal greeting a patient and her son at his OPD door",
+    },
+}

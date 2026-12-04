@@ -1,0 +1,166 @@
+PAGE = {
+    "url": "/treatments/eps-and-rfa/",
+    "title": "EPS and RFA for Palpitations in Raipur | Chirag Heart Care",
+    "seoTitleBase": "EPS and RFA in Raipur",
+    "description": "Palpitations and racing heartbeats explained: rhythm evaluation, electrophysiology study (EPS) and radiofrequency ablation (RFA) at Chirag Heart Care, Raipur and Bhilai.",
+    "ogImage": "s-holter.jpg",
+    "crumb": "EPS and RFA",
+    "kicker": "Rhythm and devices",
+    "h1": ("Find the short circuit.", "Fix it for good."),
+    "lead": "Some racing heartbeats come from an extra electrical pathway or a small irritable spot in the heart. EPS maps the heart's wiring from inside. RFA switches off the faulty spot with gentle heat, often ending years of palpitations and tablets.",
+    "sfacts": [("ecg", "Maps the heart's wiring"), ("flame", "Targeted gentle heat"), ("home", "Home the next day")],
+    "waTopic": "palpitations, EPS and RFA",
+    "heroTags": (("Extra pathway", "Found on the map"), ("After RFA", "A steady rhythm")),
+    "heroArt": '<svg viewBox="0 0 480 360"><path d="M150 100 C150 60 200 46 230 80 C260 46 310 60 310 100 C310 160 230 220 230 220 C230 220 150 160 150 100Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2.5" opacity=".95"/><path d="M200 84 C206 110 222 126 230 150 C238 172 236 192 230 210" stroke="#3D8C93" stroke-width="2.5" fill="none"/><path d="M230 150 C254 140 268 120 276 100" stroke="#3D8C93" stroke-width="2" fill="none" opacity=".7"/><path d="M180 112 C196 124 212 128 222 142" stroke="#FF8A80" stroke-width="2" fill="none" stroke-dasharray="3 4"/><circle cx="182" cy="112" r="6" fill="#FF4D4F"/><circle class="aring" cx="182" cy="112" r="16" fill="none" stroke="#FF8A80" stroke-width="2"/><g fill="#B9D6D2"><circle cx="210" cy="96" r="3"/><circle cx="250" cy="100" r="3"/><circle cx="270" cy="130" r="3"/><circle cx="214" cy="170" r="3"/><circle cx="246" cy="176" r="3"/></g><path d="M60 330 C100 300 120 230 150 190 S172 130 182 116" stroke="#9CC7C2" stroke-width="2.5" fill="none" stroke-dasharray="4 6"/><path d="M30 290 H80 L84 274 L88 300 L92 274 L96 300 L100 274 L104 300 L108 274 L112 300 L116 290 H130" stroke="#FF4D4F" stroke-width="2.4" fill="none" opacity=".8"/><text x="40" y="266" font-family="JetBrains Mono,monospace" font-size="10" fill="#FF8A80">SVT 190</text><path class="aflut" pathLength="600" d="M300 290 H340 L346 280 L352 298 L358 258 L364 310 L370 290 H420 L426 280 L432 298 L438 258 L444 310 L450 290 H470" stroke="#9CC7C2" stroke-width="3" fill="none"/><text x="340" y="250" font-family="JetBrains Mono,monospace" font-size="10" fill="#9CC7C2">SINUS 72</text></svg>',
+    "bentoArt": '<svg style=\'border-radius:22px;background:rgba(255,255,255,.92);height:170px\' viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><path d="M90 60 C90 40 115 34 130 52 C145 34 170 40 170 60 C170 92 130 118 130 118 C130 118 90 92 90 60Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><circle cx="112" cy="66" r="5" fill="#D9141B"/><circle class="aring" cx="112" cy="66" r="12" fill="none" stroke="#FF8A80" stroke-width="2"/><path d="M30 140 C60 120 80 96 106 72" stroke="#0E4A52" stroke-width="2.5" fill="none" stroke-dasharray="3 5"/></svg>',
+    "relArt": '<svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><path d="M20 88 H60 L64 76 L68 100 L72 76 L76 100 L80 76 L84 100 L88 88 H110" stroke="#D9141B" stroke-width="2.4" fill="none"/><path d="M114 80 l8 -10 l-4 14 l10 -2" stroke="#FF8A80" stroke-width="2.4" fill="none"/><path class="aflut" pathLength="600" d="M134 88 H160 L165 80 L170 96 L175 64 L180 104 L185 88 H222" stroke="#0E4A52" stroke-width="2.4" fill="none"/></svg>',
+    "relSmall": "Rhythm and devices",
+    "relTitle": "EPS and RFA",
+    "centres": {
+        "h2": ("Available at", "both centres."),
+        "text": 'Rhythm evaluation, EPS and RFA are done by Dr. Chirag himself at <b>Chirag Heart Care at Aarogya Hospital, Raipur</b>, and at <b>Chirag Heart Care at Sparsh Hospital, Bhilai</b>. If a slow heart is the problem, see <a href="/treatments/pacemaker/">Pacemaker</a>; for life-threatening fast rhythms, see <a href="/treatments/icd-and-crt/">ICD and CRT</a>.',
+    },
+    "readMin": 11,
+    "minute": {
+        "big": ("A wiring problem, often fixable for good.", "Each heartbeat starts with an electrical signal that travels along a set path. In many people with sudden racing beats, there is an extra path or a small spot that fires on its own. EPS finds it. RFA uses a thin catheter to heat a tiny area, a few millimetres wide, so it can no longer cause trouble."),
+        "tiles": [
+            ("ecg", "Rhythm evaluation", "First, the rhythm is caught on an ECG or Holter, and the heart is checked with an echo and blood tests."),
+            ("wire", "EPS", "Thin wires from a vein in the groin record the heart's electricity from inside and map the problem."),
+            ("flame", "RFA", "The faulty spot is treated with radiofrequency energy, which feels like warmth for a few seconds."),
+            ("warn", "When it is urgent", "Racing with fainting, chest pain or breathlessness: call +91 81200 12121, or 108 or 112."),
+        ],
+    },
+    "when": {
+        "toc": "When it helps",
+        "h2": ("Rhythms RFA", "can treat."),
+        "lead": "Not every palpitation needs a procedure. Many are harmless extra beats. RFA is offered when a specific rhythm is found and is troubling or risky.",
+        "items": [
+            ("SVT", "Sudden racing that stops like a switch", "Supraventricular tachycardia (AVNRT or AVRT): the heart suddenly races at 150 to 250 beats a minute, then stops just as suddenly. RFA often cures it."),
+            ("WPW", "An extra pathway from birth", "Wolff-Parkinson-White syndrome shows on the ECG as a typical pattern. Ablating the pathway removes the risk of a dangerous fast rhythm."),
+            ("Flutter", "Atrial flutter", "A fast, regular circuit in the upper chamber, common in older people and after heart surgery. RFA is a highly effective treatment."),
+            ("Ectopics", "Frequent extra beats", "Very frequent extra beats from the lower chambers can weaken the heart over time. In selected cases, ablation helps."),
+        ],
+    },
+    "steps": [
+        ("clip", "Before", "Some rhythm tablets are stopped a few days before, only as advised. Fast for about six hours. Blood tests and an echo are done."),
+        ("numb", "Numbing", "The groin is numbed. You stay awake or lightly sedated, so you can say when the palpitations feel familiar."),
+        ("wire", "The study", "Thin wires go up a vein to the heart. Small electrical signals trigger the rhythm on purpose, in a controlled way, to map it."),
+        ("flame", "The ablation", "The catheter tip is placed on the faulty spot and warmed for a few seconds at a time until the pathway is blocked."),
+        ("check", "Tested again", "The team tries to trigger the rhythm again. If it can no longer be started, the procedure is complete."),
+    ],
+    "stepsNote": "An EPS on its own takes about an hour. With ablation, most procedures take one to three hours. Most people go home the next day.",
+    "shows": {
+        "toc": "After RFA",
+        "h2": ("What changes", "for you."),
+        "items": [
+            ("heart", "No more episodes", "For SVT and WPW, most people never have the rhythm again after a successful ablation."),
+            ("pill", "Fewer tablets", "Many people can stop their daily rhythm tablets once the doctor confirms the result."),
+            ("walk", "Back to normal life", "Walking the same evening or next morning, and most normal activity within a week."),
+            ("people", "Peace of mind", "No more worrying about the next attack at work, on a bus or during exercise."),
+        ],
+    },
+    "recovery": {
+        "h2": ("Recovery,", "week by week."),
+        "lead": "Recovery after RFA is quick for most people. Dr. Chirag will tell you what applies to you.",
+        "stages": [
+            ("First day", "Lie flat for a few hours, then walk. The groin is checked for bleeding before you go home.", "Bending sharply at the hip or straining in the first hours."),
+            ("First week", "Short walks and light work. A few skipped beats or mild chest discomfort can be normal.", "Lifting heavy weights, intense exercise and long drives."),
+            ("Weeks 2 to 4", "Most normal activity, including exercise, once the groin has healed.", "Ignoring a racing rhythm that returns. Record an ECG if it does."),
+            ("After a month", "Follow-up visit to decide which tablets can stop.", "Stopping any tablet before the doctor reviews you."),
+        ],
+    },
+    "deep": {
+        "h2": ("Rhythm problems,", "in more depth."),
+        "lead": "How the heart keeps time, why it sometimes races, and how a racing rhythm is found and treated.",
+        "img": "s-holter.jpg",
+        "alt": "A small Holter recorder clipped to clothing with leads to chest electrodes",
+        "caption": "A Holter or event recorder often catches the rhythm that a single ECG misses.",
+        "sections": [
+            ("How the heart keeps time", [
+                "A small natural pacemaker in the upper right chamber fires about 60 to 100 times a minute. The signal spreads across the upper chambers, passes through a single gateway (the AV node), and then down to the lower chambers, which pump.",
+                "In some people, there is an extra route for the signal, present from birth. The signal can go round in a loop between the two routes, and the heart suddenly races. This is the commonest cause of SVT in young and middle-aged adults.",
+            ]),
+            ("Rhythm disorder evaluation", [
+                "The first and most useful step is to catch the rhythm on an ECG while it is happening. If palpitations come often, a 24 or 48-hour Holter is used. If they are rare, a longer event recorder or a smartwatch ECG can help.",
+                "An echo checks the heart's structure, and blood tests look for thyroid problems, anaemia and salt imbalances. Caffeine, alcohol, sleep loss and some medicines can trigger extra beats and are reviewed too.",
+            ]),
+            ("Catching an episode at home", [
+                "If your heart races, go to the nearest clinic or hospital and ask for an ECG while it is still racing. That single strip is often the key to the diagnosis. Keep a copy.",
+                "If that is not possible, check your pulse for 30 seconds, note the rate and whether it is regular, and ask someone to record a short video of your neck pulse or smartwatch reading. Bring all of it to your visit.",
+            ]),
+            ("Stopping an SVT episode", [
+                "Some people can stop an episode by bearing down as if straining, blowing hard into a syringe, or splashing cold water on the face. These are called vagal manoeuvres. Ask the doctor to show you the safe way.",
+                "If it does not stop, or if you feel faint, breathless or have chest pain, go to hospital. An injection can stop the rhythm in seconds.",
+            ]),
+            ("What success looks like", [
+                "For common SVT and WPW, ablation in experienced hands has a high success rate, and most people need only one procedure. Atrial flutter also responds very well.",
+                "Some rhythms are harder to reach or to map, and a second procedure is sometimes needed. Dr. Chirag will tell you the expected chance of success for your rhythm before you decide.",
+            ]),
+            ("What about atrial fibrillation?", [
+                "Atrial fibrillation (AF) is an irregular, often fast rhythm common in older people and with high BP. It raises the risk of stroke, so blood thinners are often needed whatever the rhythm treatment.",
+                "Ablation is an option for some people with AF whose symptoms persist despite tablets. Whether it suits you, and where it is best done, is discussed case by case.",
+            ]),
+            ("Is it safe for young people?", [
+                "Yes. Many patients with SVT and WPW are young, and ablation can free them from lifelong tablets. Women planning a pregnancy often choose ablation beforehand, because some rhythm tablets are best avoided in pregnancy.",
+                "Children with frequent symptoms can also be treated, usually with a specialised paediatric team.",
+            ]),
+            ("Smartwatch alerts and palpitations", [
+                "Smartwatches can record a single-lead ECG and alert you to an irregular rhythm. They are helpful for catching episodes, but they can also give false alarms.",
+                "Bring the saved recordings to your visit rather than relying on the watch's verdict. A proper ECG or Holter confirms the diagnosis.",
+            ]),
+            ("Medicines for rhythm problems", ["Tablets such as beta blockers or calcium channel blockers slow the heart and can reduce how often SVT happens. Other rhythm drugs are used for some rhythms. They help many people, but they must be taken every day, and side effects such as tiredness or a slow pulse are common.", "For people who prefer not to take lifelong tablets, or who still have episodes on them, ablation is a reasonable first choice for SVT and flutter. Dr. Chirag will explain both paths so you can decide."]),
+            ("Palpitations that are not dangerous", ["Most people feel occasional extra beats, a thud or a skip, especially with tea, coffee, stress or poor sleep. With a normal heart on echo, these are usually harmless and need reassurance rather than treatment.", "Palpitations with fainting, chest pain, breathlessness, a family history of sudden death, or a known heart problem need prompt tests. Those are the ones that should never be ignored."]),
+        ],
+        "followup": [
+            ("Your follow-up schedule", [
+                "A review at about four weeks decides which tablets can stop, often with an ECG or Holter. After that, a yearly check is usually enough unless symptoms return.",
+                "If a racing rhythm returns, get an ECG during the episode and send it to the clinic on WhatsApp. If you faint, have chest pain or feel breathless, call +91 81200 12121, or 108 or 112.",
+            ]),
+        ],
+        "cost": [
+            ("Cost and cover", [
+                "The cost depends on whether only an EPS is needed or an ablation too, the type of rhythm, the catheters and mapping system used, and the hospital stay. The hospital desk shares a written estimate after Dr. Chirag reviews your ECGs.",
+                "At Chirag Heart Care at Aarogya Hospital, Raipur, EPS and RFA can be done under the Ayushman Bharat card, cashless insurance through TPAs, the BSKY card and the SECL scheme, subject to eligibility.",
+            ]),
+        ],
+        "quote": "Bring me the ECG taken during your palpitations. Often, that one piece of paper tells us exactly what to fix.",
+    },
+    "risks": {
+        "lead": "EPS and RFA are generally safe. Serious problems are uncommon and depend on the rhythm being treated.",
+        "tiers": [
+            ["Bruising or soreness in the groin", "A few skipped beats in the first weeks"],
+            ["Bleeding or a small swelling in the groin vein", "The rhythm coming back, needing a second procedure"],
+            ["Damage to the heart's normal wiring, needing a pacemaker", "Fluid or bleeding around the heart", "A blood clot or stroke"],
+        ],
+    },
+    "answers": [
+        ("/answers/dizziness-fainting-irregular-heartbeat/", "My mother has dizziness and fainting spells. Could it be an irregular heartbeat?"),
+        ("/answers/abnormal-ecg-report/", "My ECG report shows some abnormalities. Which specialist should I consult?"),
+        ("/answers/slow-heartbeat-pacemaker/", "My heartbeat is very slow. Do I need a pacemaker, and which doctor should I see?"),
+    ],
+    "refs": [
+        ("esc-svt-2019", "ESC 2019 Guidelines for the management of patients with supraventricular tachycardia", "https://doi.org/10.1093/eurheartj/ehz467"),
+        ("esc-va-2022", "ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death", "https://doi.org/10.1093/eurheartj/ehac262"),
+        ("esc", "European Society of Cardiology - Guidelines", "https://www.escardio.org/Guidelines"),
+        ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
+    ],
+    "faqs": [
+        ("Is RFA an operation?", "No. There is no cut. Thin wires go through a vein in the groin, and you usually go home the next day."),
+        ("Will I be awake?", "Usually yes, with light sedation. You may feel warmth in the chest during ablation and your familiar palpitations during the study."),
+        ("Can the rhythm come back?", "Sometimes. For SVT and WPW this is uncommon. If it does, a second procedure usually fixes it."),
+        ("Will I still need tablets?", "Many people stop rhythm tablets after a successful ablation. Dr. Chirag decides at the follow-up visit."),
+        ("My ECG is normal. Can I still have SVT?", "Yes. Between episodes the ECG is often normal. A Holter or an ECG taken during an episode shows it."),
+        ("Is it safe if I plan a pregnancy?", "Ablation before pregnancy is often recommended, so that rhythm tablets can be avoided during pregnancy."),
+        ("Are palpitations always a heart problem?", "No. Anxiety, thyroid problems, anaemia, caffeine and some medicines can all cause them. Tests sort this out."),
+        ("Can a smartwatch diagnose my rhythm?", "It can help catch an episode, but a proper ECG or Holter confirms the diagnosis."),
+        ("Is EPS and RFA covered under the Ayushman card?", "At Chirag Heart Care at Aarogya Hospital, Raipur, it is available under the Ayushman Bharat card, TPA cashless insurance, BSKY and SECL, subject to eligibility."),
+    ],
+    "related": ["/tests/holter-monitoring/", "/tests/ecg/", "/treatments/pacemaker/", "/treatments/icd-and-crt/"],
+    "band": {
+        "kicker": "Heart racing out of nowhere?",
+        "h2": ("Find the", "rhythm first."),
+        "lead": "Book a visit and bring any ECG taken during an episode. Dr. Chirag will find the rhythm and tell you whether it can be cured.",
+        "img": "d-explain.jpg",
+        "alt": "Dr. Chirag Agrawal going through a report with a patient and his wife",
+    },
+}

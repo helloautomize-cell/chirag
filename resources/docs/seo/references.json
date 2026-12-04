@@ -1,20 +1,114 @@
 {
   "comment": "geo-aeo-plan.md §2 items 4 and 5. refs become a 'Sources and further reading' block on the page AND `citation` in JSON-LD; tables become HTML <table> sections. Drafted for Dr. Chirag to approve - listed in the Phase 8 report. URLs verified stable as of Nov 2026.",
   "shared": {
-    "who": { "name": "WHO - Cardiovascular diseases fact sheet", "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)" },
-    "esc": { "name": "European Society of Cardiology - Guidelines", "url": "https://www.escardio.org/Guidelines" },
-    "acc": { "name": "American College of Cardiology - Guidelines and clinical documents", "url": "https://www.acc.org/guidelines" },
-    "aha": { "name": "American Heart Association - Guidelines and statements", "url": "https://professional.heart.org/en/guidelines-and-statements" },
-    "icmr": { "name": "ICMR - Indian Council of Medical Research", "url": "https://www.icmr.gov.in/" },
-    "csi": { "name": "Cardiological Society of India", "url": "https://www.csi.org.in/" },
-    "nice-htn": { "name": "NICE NG136 - Hypertension in adults", "url": "https://www.nice.org.uk/guidance/ng136" },
-    "esc-htn": { "name": "ESC/ESH - Guidelines for the management of arterial hypertension", "url": "https://academic.oup.com/eurheartj/article/39/33/3021/5079119" },
-    "nice-lipids": { "name": "NICE NG238 - Cardiovascular disease: risk assessment and reduction, including lipid modification", "url": "https://www.nice.org.uk/guidance/ng238" },
-    "esc-echo": { "name": "EACVI/ESC - Echocardiography guidelines and recommendations", "url": "https://www.escardio.org/Guidelines" },
-    "esc-hf": { "name": "ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure", "url": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045" },
-    "nmc": { "name": "National Medical Commission - Indian Medical Register", "url": "https://www.nmc.org.in/information-desk/indian-medical-register/" },
-    "pci": { "name": "NICE CG126 - Stable angina: management", "url": "https://www.nice.org.uk/guidance/cg126" },
-    "chestpain": { "name": "NICE CG95 - Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis", "url": "https://www.nice.org.uk/guidance/cg95" }
+    "who": {
+      "name": "WHO - Cardiovascular diseases fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    },
+    "esc": {
+      "name": "European Society of Cardiology - Guidelines",
+      "url": "https://www.escardio.org/Guidelines"
+    },
+    "acc": {
+      "name": "American College of Cardiology - Guidelines and clinical documents",
+      "url": "https://www.acc.org/guidelines"
+    },
+    "aha": {
+      "name": "American Heart Association - Guidelines and statements",
+      "url": "https://professional.heart.org/en/guidelines-and-statements"
+    },
+    "icmr": {
+      "name": "ICMR - Indian Council of Medical Research",
+      "url": "https://www.icmr.gov.in/"
+    },
+    "csi": {
+      "name": "Cardiological Society of India",
+      "url": "https://www.csi.org.in/"
+    },
+    "nice-htn": {
+      "name": "NICE NG136 - Hypertension in adults",
+      "url": "https://www.nice.org.uk/guidance/ng136"
+    },
+    "esc-htn": {
+      "name": "ESC/ESH - Guidelines for the management of arterial hypertension",
+      "url": "https://academic.oup.com/eurheartj/article/39/33/3021/5079119"
+    },
+    "nice-lipids": {
+      "name": "NICE NG238 - Cardiovascular disease: risk assessment and reduction, including lipid modification",
+      "url": "https://www.nice.org.uk/guidance/ng238"
+    },
+    "esc-echo": {
+      "name": "EACVI/ESC - Echocardiography guidelines and recommendations",
+      "url": "https://www.escardio.org/Guidelines"
+    },
+    "esc-hf": {
+      "name": "ESC - Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+      "url": "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"
+    },
+    "nmc": {
+      "name": "National Medical Commission - Indian Medical Register",
+      "url": "https://www.nmc.org.in/information-desk/indian-medical-register/"
+    },
+    "pci": {
+      "name": "NICE CG126 - Stable angina: management",
+      "url": "https://www.nice.org.uk/guidance/cg126"
+    },
+    "chestpain": {
+      "name": "NICE CG95 - Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis",
+      "url": "https://www.nice.org.uk/guidance/cg95"
+    },
+    "esc-acs-2023": {
+      "name": "ESC 2023 Guidelines for the management of acute coronary syndromes",
+      "url": "https://doi.org/10.1093/eurheartj/ehad191"
+    },
+    "nice-ng185": {
+      "name": "NICE NG185 - Acute coronary syndromes",
+      "url": "https://www.nice.org.uk/guidance/ng185"
+    },
+    "esc-va-2022": {
+      "name": "ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death",
+      "url": "https://doi.org/10.1093/eurheartj/ehac262"
+    },
+    "esc-pacing-2021": {
+      "name": "ESC 2021 Guidelines on cardiac pacing and cardiac resynchronisation therapy",
+      "url": "https://doi.org/10.1093/eurheartj/ehab364"
+    },
+    "nice-ta314": {
+      "name": "NICE TA314 - Implantable cardioverter defibrillators and cardiac resynchronisation therapy",
+      "url": "https://www.nice.org.uk/guidance/ta314"
+    },
+    "esc-svt-2019": {
+      "name": "ESC 2019 Guidelines for the management of patients with supraventricular tachycardia",
+      "url": "https://doi.org/10.1093/eurheartj/ehz467"
+    },
+    "esc-achd-2020": {
+      "name": "ESC 2020 Guidelines for the management of adult congenital heart disease",
+      "url": "https://doi.org/10.1093/eurheartj/ehaa554"
+    },
+    "esc-vhd-2021": {
+      "name": "ESC/EACTS 2021 Guidelines for the management of valvular heart disease",
+      "url": "https://doi.org/10.1093/eurheartj/ehab395"
+    },
+    "nice-ng208": {
+      "name": "NICE NG208 - Heart valve disease presenting in adults",
+      "url": "https://www.nice.org.uk/guidance/ng208"
+    },
+    "esc-pad-2024": {
+      "name": "ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases",
+      "url": "https://doi.org/10.1093/eurheartj/ehae179"
+    },
+    "nice-cg147": {
+      "name": "NICE CG147 - Peripheral arterial disease: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/cg147"
+    },
+    "coral-2014": {
+      "name": "CORAL trial - Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)",
+      "url": "https://doi.org/10.1056/NEJMoa1310753"
+    },
+    "niddk-ras": {
+      "name": "NIDDK - Renal artery stenosis",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis"
+    }
   },
   "pages": {
     "/tests/": {
@@ -24,106 +118,296 @@
           "kicker": "Choosing between tests",
           "h2": "ECG, Holter or 24-hour BP: which one catches what.",
           "caption": "The three tests record different things over different lengths of time.",
-          "head": ["", "ECG", "Holter monitor", "24-hour BP"],
+          "head": [
+            "",
+            "ECG",
+            "Holter monitor",
+            "24-hour BP"
+          ],
           "rows": [
-            ["How long it records", "Under a minute", "24 to 48 hours", "A full day and night"],
-            ["What it measures", "Heart rhythm and electrical changes", "Every heartbeat through the day", "Blood pressure through a normal day"],
-            ["Best at catching", "Rhythm problems and strain, while recording", "Palpitations and rhythms that come and go", "Masked or night-time high blood pressure"],
-            ["What you do", "Lie still on a couch", "Wear a small recorder and go about your day", "Wear an automatic cuff and go about your day"]
+            [
+              "How long it records",
+              "Under a minute",
+              "24 to 48 hours",
+              "A full day and night"
+            ],
+            [
+              "What it measures",
+              "Heart rhythm and electrical changes",
+              "Every heartbeat through the day",
+              "Blood pressure through a normal day"
+            ],
+            [
+              "Best at catching",
+              "Rhythm problems and strain, while recording",
+              "Palpitations and rhythms that come and go",
+              "Masked or night-time high blood pressure"
+            ],
+            [
+              "What you do",
+              "Lie still on a couch",
+              "Wear a small recorder and go about your day",
+              "Wear an automatic cuff and go about your day"
+            ]
           ]
         }
       ]
     },
     "/tests/ecg/": {
-      "refs": ["acc", "aha", "csi"]
+      "refs": [
+        "acc",
+        "aha",
+        "csi"
+      ]
     },
     "/tests/2d-echo/": {
-      "refs": ["esc-echo", "csi"],
+      "refs": [
+        "esc-echo",
+        "csi"
+      ],
       "tables": [
         {
           "id": "compare-echo",
           "kicker": "Echo or Doppler",
           "h2": "2D echo and Color Doppler: pictures vs flow.",
           "caption": "A Doppler study uses the same ultrasound probe but answers a different question.",
-          "head": ["", "2D echo", "Color Doppler"],
+          "head": [
+            "",
+            "2D echo",
+            "Color Doppler"
+          ],
           "rows": [
-            ["What it shows", "The heart's chambers, valves and pumping", "The direction and speed of blood flow"],
-            ["Where", "The heart", "The heart, and arteries and veins of the neck and legs"],
-            ["Answers", "How strongly the heart pumps; whether valves leak or narrow", "Whether flow is blocked, reversed or abnormal"],
-            ["Preparation", "None", "None"]
+            [
+              "What it shows",
+              "The heart's chambers, valves and pumping",
+              "The direction and speed of blood flow"
+            ],
+            [
+              "Where",
+              "The heart",
+              "The heart, and arteries and veins of the neck and legs"
+            ],
+            [
+              "Answers",
+              "How strongly the heart pumps; whether valves leak or narrow",
+              "Whether flow is blocked, reversed or abnormal"
+            ],
+            [
+              "Preparation",
+              "None",
+              "None"
+            ]
           ]
         }
       ]
     },
     "/tests/treadmill-test-tmt/": {
-      "refs": ["acc", "csi"]
+      "refs": [
+        "acc",
+        "csi"
+      ]
     },
     "/tests/24-hour-bp-monitoring/": {
-      "refs": ["nice-htn", "esc-htn"]
+      "refs": [
+        "nice-htn",
+        "esc-htn"
+      ]
     },
     "/tests/holter-monitoring/": {
-      "refs": ["aha", "csi"]
+      "refs": [
+        "aha",
+        "csi"
+      ]
     },
     "/tests/color-doppler/": {
-      "refs": ["esc-echo", "aha"]
+      "refs": [
+        "esc-echo",
+        "aha"
+      ]
     },
     "/tests/coronary-risk-check/": {
-      "refs": ["nice-lipids", "who"]
+      "refs": [
+        "nice-lipids",
+        "who"
+      ]
     },
     "/treatments/high-blood-pressure/": {
-      "refs": ["nice-htn", "esc-htn", "who"]
+      "refs": [
+        "nice-htn",
+        "esc-htn",
+        "who"
+      ]
     },
     "/treatments/cholesterol/": {
-      "refs": ["nice-lipids", "who"]
+      "refs": [
+        "nice-lipids",
+        "who"
+      ]
     },
     "/treatments/prevention-plan/": {
-      "refs": ["who", "icmr"]
+      "refs": [
+        "who",
+        "icmr"
+      ]
     },
     "/treatments/heart-failure/": {
-      "refs": ["esc-hf", "csi"]
+      "refs": [
+        "esc-hf",
+        "csi"
+      ]
     },
     "/treatments/coronary-angiography/": {
-      "refs": ["chestpain", "pci", "csi"],
+      "refs": [
+        "chestpain",
+        "pci",
+        "csi"
+      ],
       "tables": [
         {
           "id": "compare-angio",
           "kicker": "Angiography or angioplasty",
           "h2": "Seeing the arteries vs opening them.",
           "caption": "Angiography is the map; angioplasty is the repair. Often the second follows the first in the same sitting.",
-          "head": ["", "Coronary angiography", "Angioplasty and stents"],
+          "head": [
+            "",
+            "Coronary angiography",
+            "Angioplasty and stents"
+          ],
           "rows": [
-            ["What it is", "A dye study that shows where arteries are narrowed", "Opening a narrowed artery with a balloon and stent"],
-            ["Purpose", "Diagnosis: shows exactly where and how narrow", "Treatment: restores blood flow"],
-            ["Entry point", "Usually the wrist artery", "Usually the wrist artery"],
-            ["What you feel", "A warm flush as the dye goes in", "Usually painless; mild chest pressure possible"],
-            ["Going home", "Same day, once the wrist settles", "Same day or the next day, depending on the case"]
+            [
+              "What it is",
+              "A dye study that shows where arteries are narrowed",
+              "Opening a narrowed artery with a balloon and stent"
+            ],
+            [
+              "Purpose",
+              "Diagnosis: shows exactly where and how narrow",
+              "Treatment: restores blood flow"
+            ],
+            [
+              "Entry point",
+              "Usually the wrist artery",
+              "Usually the wrist artery"
+            ],
+            [
+              "What you feel",
+              "A warm flush as the dye goes in",
+              "Usually painless; mild chest pressure possible"
+            ],
+            [
+              "Going home",
+              "Same day, once the wrist settles",
+              "Same day or the next day, depending on the case"
+            ]
           ]
         }
       ]
     },
     "/treatments/angioplasty-and-stents/": {
-      "refs": ["pci", "csi"]
+      "refs": [
+        "pci",
+        "csi"
+      ]
     },
     "/treatments/pacemaker/": {
-      "refs": ["esc", "csi"]
+      "refs": [
+        "esc",
+        "csi"
+      ]
     },
     "/treatments/valve-disease/": {
-      "refs": ["esc", "csi"]
+      "refs": [
+        "esc",
+        "csi"
+      ]
     },
     "/treatments/structural-heart/": {
-      "refs": ["esc", "csi"]
+      "refs": [
+        "esc",
+        "csi"
+      ]
     },
     "/treatments/congenital-heart-disease/": {
-      "refs": ["esc", "csi"]
+      "refs": [
+        "esc",
+        "csi"
+      ]
     },
     "/health-library/ecg-test-guide/": {
-      "refs": ["acc", "aha", "csi"]
+      "refs": [
+        "acc",
+        "aha",
+        "csi"
+      ]
     },
     "/health-library/blood-pressure-numbers/": {
-      "refs": ["nice-htn", "esc-htn", "who"]
+      "refs": [
+        "nice-htn",
+        "esc-htn",
+        "who"
+      ]
     },
     "/health-library/how-to-choose-a-cardiologist/": {
-      "refs": ["nmc", "csi"]
+      "refs": [
+        "nmc",
+        "csi"
+      ]
+    },
+    "/treatments/heart-attack-care/": {
+      "refs": [
+        "esc-acs-2023",
+        "nice-ng185",
+        "who",
+        "csi"
+      ]
+    },
+    "/treatments/icd-and-crt/": {
+      "refs": [
+        "esc-va-2022",
+        "esc-pacing-2021",
+        "nice-ta314",
+        "esc-hf"
+      ]
+    },
+    "/treatments/eps-and-rfa/": {
+      "refs": [
+        "esc-svt-2019",
+        "esc-va-2022",
+        "esc",
+        "csi"
+      ]
+    },
+    "/treatments/asd-device-closure/": {
+      "refs": [
+        "esc-achd-2020",
+        "aha",
+        "esc",
+        "csi"
+      ]
+    },
+    "/treatments/tavi/": {
+      "refs": [
+        "esc-vhd-2021",
+        "nice-ng208",
+        "acc",
+        "csi"
+      ]
+    },
+    "/treatments/peripheral-angioplasty/": {
+      "refs": [
+        "esc-pad-2024",
+        "nice-cg147",
+        "who",
+        "csi"
+      ]
+    },
+    "/treatments/renal-artery-stenting/": {
+      "refs": [
+        "esc-pad-2024",
+        "coral-2014",
+        "niddk-ras",
+        "nice-htn"
+      ]
     }
   }
 }

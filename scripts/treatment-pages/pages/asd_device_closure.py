@@ -1,0 +1,166 @@
+PAGE = {
+    "url": "/treatments/asd-device-closure/",
+    "title": "ASD Device Closure in Raipur, Without Open Surgery | Chirag Heart Care",
+    "seoTitleBase": "ASD Device Closure in Raipur",
+    "description": "An atrial septal defect (ASD), a hole between the heart's upper chambers, closed with a small device through a vein. Who it suits, the steps and recovery.",
+    "ogImage": "s-struct.jpg",
+    "crumb": "ASD device closure",
+    "kicker": "Valves and structure",
+    "h1": ("Closing a hole,", "without opening the chest."),
+    "lead": "An atrial septal defect (ASD) is a hole in the wall between the heart's two upper chambers. Many can be closed with a small folding device passed up a vein from the leg. No chest cut, no heart-lung machine, home in a day or two.",
+    "sfacts": [("plug", "Closed from inside"), ("wire", "Through a leg vein"), ("home", "Home in 1 to 2 days")],
+    "waTopic": "ASD device closure",
+    "heroTags": (("The hole", "Measured on echo"), ("The device", "Folds open in place")),
+    "heroArt": '<svg viewBox="0 0 480 360"><rect x="80" y="40" width="320" height="200" rx="90" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2.5" opacity=".95"/><path d="M240 44 V120 M240 160 V236" stroke="#3D8C93" stroke-width="10" stroke-linecap="round"/><text x="120" y="84" font-family="JetBrains Mono,monospace" font-size="10" fill="#3D8C93">LEFT ATRIUM</text><text x="282" y="84" font-family="JetBrains Mono,monospace" font-size="10" fill="#3D8C93">RIGHT ATRIUM</text><path d="M204 118 L204 162 M276 118 L276 162" stroke="#0E4A52" stroke-width="2"/><ellipse cx="226" cy="140" rx="6" ry="30" fill="#B9D6D2" stroke="#0E4A52" stroke-width="2.5"/><ellipse cx="254" cy="140" rx="6" ry="30" fill="#B9D6D2" stroke="#0E4A52" stroke-width="2.5"/><path d="M226 140 H254" stroke="#0E4A52" stroke-width="4"/><circle class="aring" cx="240" cy="140" r="34" fill="none" stroke="#FF8A80" stroke-width="2"/><path d="M190 120 C200 132 210 136 222 136" stroke="#FF4D4F" stroke-width="2" fill="none" stroke-dasharray="3 4"/><path class="aflut" pathLength="600" d="M420 340 C410 300 380 270 340 250 S280 200 262 152" stroke="#9CC7C2" stroke-width="3" fill="none"/><text x="342" y="300" font-family="JetBrains Mono,monospace" font-size="10" fill="#9CC7C2">FROM THE LEG VEIN</text></svg>',
+    "bentoArt": '<svg style=\'border-radius:22px;background:rgba(255,255,255,.92);height:170px\' viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><rect x="40" y="26" width="160" height="96" rx="44" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><path d="M120 28 V60 M120 88 V120" stroke="#3D8C93" stroke-width="6" stroke-linecap="round"/><ellipse cx="112" cy="74" rx="4" ry="16" fill="#B9D6D2" stroke="#0E4A52" stroke-width="2"/><ellipse cx="128" cy="74" rx="4" ry="16" fill="#B9D6D2" stroke="#0E4A52" stroke-width="2"/><circle class="aring" cx="120" cy="74" r="20" fill="none" stroke="#D9141B" stroke-width="2"/></svg>',
+    "relArt": '<svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><rect x="50" y="30" width="140" height="84" rx="40" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><path d="M120 32 V60 M120 86 V112" stroke="#3D8C93" stroke-width="6" stroke-linecap="round"/><ellipse cx="113" cy="73" rx="4" ry="14" fill="#fff" stroke="#0E4A52" stroke-width="2"/><ellipse cx="127" cy="73" rx="4" ry="14" fill="#fff" stroke="#0E4A52" stroke-width="2"/><path d="M200 150 C190 120 160 100 130 80" stroke="#D9141B" stroke-width="2.4" fill="none" stroke-dasharray="3 4"/></svg>',
+    "relSmall": "Valves and structure",
+    "relTitle": "ASD device closure",
+    "centres": {
+        "h2": ("Available at", "both centres."),
+        "text": 'ASD device closure is done by Dr. Chirag himself at <b>Chirag Heart Care at Aarogya Hospital, Raipur</b>, and at <b>Chirag Heart Care at Sparsh Hospital, Bhilai</b>. It is one of the <a href="/treatments/structural-heart/">structural heart</a> procedures and is often part of <a href="/treatments/congenital-heart-disease/">congenital heart care</a>.',
+    },
+    "readMin": 10,
+    "minute": {
+        "big": ("A hole many people live with for years.", "An ASD is present from birth. Because it often causes no symptoms in childhood, many people find out only as adults, from a murmur, an ECG change or an echo done for another reason. Over years, the extra blood flowing through the hole stretches the right side of the heart. Closing it at the right time protects the heart for life."),
+        "tiles": [
+            ("plug", "What it is", "A hole in the wall (septum) between the left and right upper chambers of the heart."),
+            ("scan", "How it is found", "A 2D echo shows it. A TEE (echo through the food pipe) measures its size and edges."),
+            ("wire", "How it is closed", "A folding double-disc device is passed up a leg vein and opened across the hole."),
+            ("heart", "Afterwards", "Heart tissue grows over the device within months. It stays for life."),
+        ],
+    },
+    "when": {
+        "toc": "Who it suits",
+        "h2": ("When device closure", "is the right choice."),
+        "lead": "Not every ASD needs closing, and not every ASD can be closed with a device. The echo decides.",
+        "items": [
+            ("Size", "An ASD that matters", "A hole large enough to make the right side of the heart enlarge, or one causing symptoms such as breathlessness or palpitations."),
+            ("Type", "Secundum ASD", "The commonest type, in the centre of the wall. This is the type that can usually be closed with a device."),
+            ("Anatomy", "Enough rim around it", "The device needs a few millimetres of firm tissue around the hole to hold on to. TEE measures this."),
+            ("Surgery", "When surgery is better", "Primum and sinus venosus defects, very large holes, or holes with too little rim usually need surgical repair instead."),
+        ],
+    },
+    "steps": [
+        ("scan", "Before", "Echo and TEE to measure the hole and its rims, ECG and blood tests. Adults may need a check for other heart conditions."),
+        ("numb", "Anaesthesia", "Adults usually have sedation with local anaesthetic; children usually have a general anaesthetic."),
+        ("wire", "The catheter", "A thin tube is passed from a vein at the top of the leg into the right upper chamber and across the hole."),
+        ("plug", "The device", "The device is pushed out of the tube. One disc opens on each side of the wall, closing the hole like a button."),
+        ("check", "Checked and released", "Echo confirms the position and that no leak remains. Only then is the device released from its cable."),
+    ],
+    "stepsNote": "The procedure usually takes one to two hours. Most people stay one night and go home the next day.",
+    "shows": {
+        "toc": "After it is closed",
+        "h2": ("What changes", "for you."),
+        "items": [
+            ("heart", "The heart recovers", "In most people, the enlarged right side of the heart starts to shrink back over the following months."),
+            ("lungs", "Easier breathing", "People who were breathless on stairs often notice they can do more within weeks."),
+            ("ecg", "Fewer rhythm problems", "Closing the hole lowers the long-term risk of rhythm problems such as atrial flutter and fibrillation."),
+            ("people", "Back to school or work", "Children usually return to school within a week, and adults to most work in a few days."),
+        ],
+    },
+    "recovery": {
+        "h2": ("Recovery,", "week by week."),
+        "lead": "Most people recover quickly. Dr. Chirag will tell you what applies to you.",
+        "stages": [
+            ("First day", "Lie flat for a few hours, then walk. An echo is done before going home.", "Bending sharply at the hip or lifting in the first hours."),
+            ("First week", "Short walks, school or desk work. Take the prescribed aspirin or blood thinner every day.", "Contact sports, heavy lifting and long cycle rides."),
+            ("Weeks 2 to 6", "Gradual return to all normal activity.", "Missing doses of the blood thinner, and dental work without telling the dentist."),
+            ("6 months and beyond", "The device is covered by heart tissue. Most restrictions end.", "Skipping the 6 and 12-month echo checks."),
+        ],
+    },
+    "deep": {
+        "h2": ("ASD closure,", "in more depth."),
+        "lead": "Why a hole between the upper chambers matters, how the device works, and what to expect at every age.",
+        "img": "s-struct.jpg",
+        "alt": "A heart model showing a closure device for a hole in the heart",
+        "caption": "The double-disc device sits on both sides of the wall, closing the hole from inside the heart.",
+        "sections": [
+            ("What an ASD does to the heart", [
+                "Blood on the left side of the heart is under higher pressure than on the right. With an ASD, some oxygen-rich blood flows back from left to right through the hole, and is pumped to the lungs again. The right side of the heart and the lungs carry extra work every day.",
+                "Over years this can stretch the right chambers, cause breathlessness and tiredness, bring on rhythm problems, and in some people raise the pressure in the lungs. Closing the hole stops the extra flow.",
+            ]),
+            ("Why adults find out late", [
+                "Many ASDs cause no symptoms in childhood. The first clue may be a soft murmur heard at a check-up, an ECG change, an enlarged heart on a chest X-ray, or breathlessness in the thirties or forties. Some women find out during pregnancy.",
+                "Age is not a barrier to closure. Even older adults often feel better and see their heart size improve after the hole is closed.",
+            ]),
+            ("Types of ASD", [
+                "A secundum ASD sits in the middle of the wall and is the commonest type. It is the type that is usually suitable for device closure.",
+                "A primum ASD sits lower, near the valves, and a sinus venosus ASD sits near where the large veins enter the heart. These are usually repaired by surgery. A small opening called a PFO (patent foramen ovale) is different and is closed only in selected people after a stroke.",
+            ]),
+            ("How the device is chosen", [
+                "The size of the hole is measured on TEE, and sometimes with a small balloon during the procedure. The device is chosen to be slightly larger than the hole, so that its two discs grip the wall firmly.",
+                "The device is made of a fine metal mesh with fabric inside. Over the next few months, the heart's own lining grows over it, so it becomes part of the wall.",
+            ]),
+            ("Children and ASD", [
+                "Small ASDs found in babies often close on their own in the first years. Larger ones are usually closed when the child is a few years old, before starting school, to protect the heart for life.",
+                "The procedure is the same, done under general anaesthetic with a team used to children. Most children run around within a day or two.",
+            ]),
+            ("ASD and pregnancy", [
+                "Many women with a small ASD go through pregnancy without problems. A larger hole, or one with high lung pressure, needs review before pregnancy.",
+                "If closure is needed, it is usually best done before a planned pregnancy. Speak to the doctor if you are planning a family.",
+            ]),
+            ("When closure is not advised", [
+                "If the pressure in the lungs has become very high and fixed, closing the hole can make things worse. Tests, sometimes including a pressure study in the cath lab, check for this before closure.",
+                "Very small ASDs with a normal-sized heart may simply be watched with an echo every few years.",
+            ]),
+            ("Device closure or surgery?", [
+                "For a suitable secundum ASD, device closure avoids a chest cut, the heart-lung machine and a longer stay. Recovery takes days rather than weeks.",
+                "Surgery is the better choice for other ASD types, for very large holes, or when another heart problem also needs repair. Dr. Chirag will explain which suits you.",
+            ]),
+            ("Symptoms after closure", ["Some people notice a few extra beats, a mild headache or migraine-like symptoms in the first weeks while the device settles. These usually fade. Tell the clinic if they are troublesome.", "Chest pain, fainting or a racing heart after closure needs a call to +91 81200 12121 the same day, because rarely the device can affect the heart wall or rhythm."]),
+            ("Exercise and daily life", ["After the first few weeks, there are usually no limits on exercise, sport, travel or work. Most children are back to full play within a month.", "The device does not need replacing and has no battery. Carry the device card, and tell any doctor or dentist that you have an ASD device."]),
+        ],
+        "followup": [
+            ("Your follow-up schedule", [
+                "An echo is done the day after closure, then at about one month, six months and one year. Aspirin, or another blood thinner, is usually taken for about six months while tissue grows over the device. After that, an echo every few years is usually enough.",
+                "Tell your dentist about the device; antibiotic cover before dental work is usually advised for the first six months. Call +91 81200 12121 if you have chest pain, fainting, a racing heartbeat or fever.",
+            ]),
+        ],
+        "cost": [
+            ("Cost and cover", [
+                "The cost depends mostly on the device and its size, the TEE and other tests, anaesthesia (especially for children) and the hospital stay. A written estimate is shared once the echo and TEE confirm the hole is suitable.",
+                "At Chirag Heart Care at Aarogya Hospital, Raipur, ASD closure can be done under the Ayushman Bharat card, cashless insurance through TPAs, the BSKY card and the SECL scheme, subject to eligibility.",
+            ]),
+        ],
+        "quote": "A hole you have had since birth does not have to mean an open-heart operation. For many people, a vein in the leg is enough.",
+    },
+    "risks": {
+        "lead": "ASD device closure is a well-established procedure with a low rate of serious problems.",
+        "tiers": [
+            ["Bruising in the groin", "A headache or mild palpitations in the first weeks"],
+            ["Rhythm changes such as extra beats or atrial fibrillation", "A small leak around the device that usually closes with time"],
+            ["The device moving, needing retrieval by catheter or surgery", "Wear of the heart wall by the device (erosion), very rare", "Stroke"],
+        ],
+    },
+    "answers": [
+        ("/answers/congenital-heart-disease-adults/", "Can congenital heart disease be treated in adulthood?"),
+        ("/answers/structural-heart-without-open-surgery/", "Can structural heart problems be treated without open-heart surgery?"),
+        ("/answers/breathless-after-short-walk/", "I get tired and breathless even after walking a short distance. Should I see a cardiologist?"),
+    ],
+    "refs": [
+        ("esc-achd-2020", "ESC 2020 Guidelines for the management of adult congenital heart disease", "https://doi.org/10.1093/eurheartj/ehaa554"),
+        ("aha", "American Heart Association - Guidelines and statements", "https://professional.heart.org/en/guidelines-and-statements"),
+        ("esc", "European Society of Cardiology - Guidelines", "https://www.escardio.org/Guidelines"),
+        ("csi", "Cardiological Society of India", "https://www.csi.org.in/"),
+    ],
+    "faqs": [
+        ("Is it an operation?", "No. There is no chest cut. The device goes up a vein from the leg, and most people go home the next day."),
+        ("Will the device set off airport scanners?", "Usually not. Carry the device card you are given, just in case."),
+        ("Can I have an MRI?", "Yes. ASD devices are generally MRI-safe or MRI-conditional. Tell the scan team about it."),
+        ("Can it be done at any age?", "Yes, if the hole is suitable. Both children and older adults benefit."),
+        ("Will it cure my breathlessness?", "If the ASD is the cause, breathing usually improves over weeks to months as the heart recovers."),
+        ("How soon can my child go to school?", "Usually within a week. Sports and rough play wait a few weeks."),
+        ("Why do I need aspirin afterwards?", "To prevent clots forming on the device while the heart's lining grows over it, usually for about six months."),
+        ("Is surgery ever better?", "Yes, for some ASD types, very large holes, or when other heart repairs are needed at the same time."),
+        ("Is it covered under the Ayushman card?", "At Chirag Heart Care at Aarogya Hospital, Raipur, ASD closure is available under the Ayushman Bharat card, TPA cashless insurance, BSKY and SECL, subject to eligibility."),
+    ],
+    "related": ["/treatments/congenital-heart-disease/", "/treatments/structural-heart/", "/tests/2d-echo/", "/treatments/tavi/"],
+    "band": {
+        "kicker": "Told there is a hole in the heart?",
+        "h2": ("Find out if it", "needs closing."),
+        "lead": "Book a visit with your echo report. Dr. Chirag will explain the type and size of the hole, and whether a device, surgery or simple follow-up is best.",
+        "img": "d-explain.jpg",
+        "alt": "Dr. Chirag Agrawal going through a report with a patient and his wife",
+    },
+}

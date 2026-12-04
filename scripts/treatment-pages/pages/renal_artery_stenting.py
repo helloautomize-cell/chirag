@@ -1,0 +1,163 @@
+PAGE = {
+    "url": "/treatments/renal-artery-stenting/",
+    "title": "Renal Artery Stenting for Hard-to-Control BP in Raipur | Chirag Heart Care",
+    "seoTitleBase": "Renal Artery Stenting in Raipur",
+    "description": "A narrowed kidney artery (renal artery stenosis) can push BP up despite tablets. Tests, renal angiography and stenting, and who truly benefits, at Chirag Heart Care.",
+    "ogImage": "s-bp.jpg",
+    "crumb": "Renal artery stenting",
+    "kicker": "Cath lab: arteries",
+    "h1": ("When BP will not settle,", "check the kidney arteries."),
+    "lead": "Each kidney is fed by one main artery. If it narrows, the kidney senses low flow and releases hormones that drive BP up. It is one of the treatable causes of high BP. For the right patient, a stent opens the artery through a small puncture.",
+    "sfacts": [("gauge", "A cause of resistant BP"), ("kidney", "Protects kidney function"), ("check", "Only when it truly helps")],
+    "waTopic": "renal artery stenosis and stenting",
+    "heroTags": (("Narrowed artery", "Kidney raises BP"), ("Stented", "Flow restored")),
+    "heroArt": '<svg viewBox="0 0 480 360"><path d="M240 10 V350" stroke="#B9D6D2" stroke-width="22" stroke-linecap="round" opacity=".9"/><text x="252" y="30" font-family="JetBrains Mono,monospace" font-size="10" fill="#9CC7C2">AORTA</text><path d="M110 120 C80 120 66 150 70 180 C74 214 100 236 126 230 C140 226 142 210 136 196 C130 184 134 174 146 170 C160 164 162 140 150 128 C140 120 126 120 110 120Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2.5"/><path d="M370 120 C400 120 414 150 410 180 C406 214 380 236 354 230 C340 226 338 210 344 196 C350 184 346 174 334 170 C320 164 318 140 330 128 C340 120 354 120 370 120Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2.5"/><path d="M230 170 C200 168 176 170 146 172" stroke="#D9141B" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M250 170 C280 168 304 170 334 172" stroke="#D9141B" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="176" y="162" width="30" height="18" rx="7" fill="none" stroke="#0E4A52" stroke-width="2.5"/><path d="M184 162 V180 M192 162 V180 M200 162 V180" stroke="#0E4A52" stroke-width="1.4"/><circle class="aring" cx="191" cy="171" r="24" fill="none" stroke="#FF8A80" stroke-width="2"/><path d="M300 168 C306 172 310 172 316 168" stroke="#FF4D4F" stroke-width="3" fill="none"/><text x="290" y="150" font-family="JetBrains Mono,monospace" font-size="10" fill="#FF8A80">NARROWED</text><path class="aflut" pathLength="600" d="M240 350 C240 300 240 240 232 200 C226 186 210 176 198 172" stroke="#9CC7C2" stroke-width="2.5" fill="none" stroke-dasharray="4 6"/><g transform="translate(400 300)"><path d="M-36 0 a36 36 0 0 1 72 0" fill="none" stroke="#B9D6D2" stroke-width="3"/><path d="M0 0 L22 -22" stroke="#FF4D4F" stroke-width="3" stroke-linecap="round"/><circle r="4" fill="#FF4D4F"/><text x="-26" y="20" font-family="JetBrains Mono,monospace" font-size="10" fill="#FF8A80">178/104</text></g></svg>',
+    "bentoArt": '<svg style=\'border-radius:22px;background:rgba(255,255,255,.92);height:170px\' viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><path d="M120 0 V160" stroke="#B9D6D2" stroke-width="12"/><path d="M60 50 C40 50 32 70 34 88 C36 108 52 120 68 116 C76 114 78 104 74 96 C70 88 74 82 80 80 C88 76 90 62 82 56 C76 50 68 50 60 50Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><path d="M114 80 C100 80 90 80 80 80" stroke="#D9141B" stroke-width="5" stroke-linecap="round"/><rect x="88" y="74" width="16" height="12" rx="5" fill="none" stroke="#0E4A52" stroke-width="2"/><circle class="aring" cx="96" cy="80" r="16" fill="none" stroke="#FF8A80" stroke-width="2"/></svg>',
+    "relArt": '<svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="190" cy="34" r="60" fill="url(#gHalo)"/><path d="M-40 138 Q120 126 280 138 V200 H-40Z" fill="url(#gGround)"/><path d="M150 0 V160" stroke="#B9D6D2" stroke-width="12"/><path d="M84 42 C60 42 50 66 52 86 C54 110 74 124 92 120 C102 118 104 106 98 96 C94 88 98 80 106 78 C116 74 118 58 108 50 C102 44 94 42 84 42Z" fill="url(#gSoft)" stroke="#9CC7C2" stroke-width="2"/><path d="M144 80 C130 80 118 80 106 80" stroke="#D9141B" stroke-width="5" stroke-linecap="round"/><rect x="116" y="74" width="18" height="12" rx="5" fill="#fff" stroke="#0E4A52" stroke-width="2"/></svg>',
+    "relSmall": "Cath lab: arteries",
+    "relTitle": "Renal artery stenting",
+    "centres": {
+        "h2": ("Available at", "both centres."),
+        "text": 'Renal angiography and stenting are done by Dr. Chirag himself at <b>Chirag Heart Care at Aarogya Hospital, Raipur</b>, and at <b>Chirag Heart Care at Sparsh Hospital, Bhilai</b>. Most high BP is treated with tablets; see <a href="/treatments/high-blood-pressure/">High blood pressure</a>.',
+    },
+    "readMin": 10,
+    "minute": {
+        "big": ("A narrow pipe that fools the kidney.", "When a kidney artery narrows, the kidney receives less blood and thinks the whole body's BP is low. It releases hormones (renin and angiotensin) that raise BP and hold on to salt and water. The result is BP that stays high despite several tablets, and sometimes kidneys that slowly weaken."),
+        "tiles": [
+            ("gauge", "When to suspect it", "BP high on three or more tablets, BP that starts very young or suddenly worsens, or kidney function that drops."),
+            ("scan", "How it is found", "Kidney tests, a renal artery Doppler, CT or MR angiography, and then renal angiography."),
+            ("stent", "The treatment", "Good BP tablets for most people. A balloon or stent for selected patients who will truly benefit."),
+            ("warn", "An emergency", "Very high BP with chest pain, breathlessness, confusion or weakness: call +91 81200 12121, or 108 or 112."),
+        ],
+    },
+    "when": {
+        "toc": "When to suspect it",
+        "h2": ("Clues that point", "to the kidney arteries."),
+        "lead": "Renal artery stenosis causes only a small share of high BP. These patterns make it worth looking for.",
+        "items": [
+            ("Resistant BP", "High BP on three or more tablets", "BP that stays above target despite three well-chosen tablets at good doses, one of them a water tablet."),
+            ("Timing", "Very young, or suddenly worse", "High BP starting before 30, or BP that was well controlled and suddenly becomes hard to manage after 55."),
+            ("Kidneys", "Kidney function that drops", "A clear fall in kidney function after starting an ACE inhibitor or ARB tablet, or kidneys of unequal size on a scan."),
+            ("Lungs", "Sudden fluid on the lungs", "Repeated sudden breathlessness from fluid in the lungs with very high BP, even when the heart pumps well (flash pulmonary oedema)."),
+        ],
+    },
+    "steps": [
+        ("clip", "Before", "Kidney function tests, a review of BP tablets, and plans to protect the kidneys: fluids and the smallest possible amount of dye."),
+        ("numb", "Numbing", "The groin or wrist is numbed. You stay awake with light sedation."),
+        ("wire", "The pictures", "A thin tube is guided to the kidney arteries, and dye shows how tight the narrowing is. Pressure across it may be measured."),
+        ("stent", "Opening it", "If treatment is planned, a balloon opens the narrowing and a stent is placed at the opening of the artery."),
+        ("check", "Checked", "Final pictures confirm good flow. You rest for a few hours, with BP and kidney function checked."),
+    ],
+    "stepsNote": "The procedure usually takes about an hour. Most people go home the next day. In fibromuscular dysplasia, a balloon alone is usually enough.",
+    "shows": {
+        "toc": "After stenting",
+        "h2": ("What changes", "for you."),
+        "items": [
+            ("gauge", "BP becomes easier to control", "In the right patients, BP falls and fewer tablets may be needed, though most still need some."),
+            ("kidney", "Kidneys are protected", "In selected people with falling kidney function from a tight narrowing, stenting can help stabilise it."),
+            ("lungs", "No more sudden breathlessness", "Episodes of sudden fluid on the lungs often stop after the narrowing is treated."),
+            ("calendar", "Regular checks", "Home BP readings, kidney tests and Doppler checks keep track of the result."),
+        ],
+    },
+    "recovery": {
+        "h2": ("Recovery,", "week by week."),
+        "lead": "Recovery is quick. Careful BP checks in the first weeks matter most.",
+        "stages": [
+            ("First day", "Rest for a few hours, then walk. BP and kidney tests are checked.", "Bending sharply at the hip or straining while the puncture heals."),
+            ("First week", "Normal light activity. Check BP at home twice a day and write it down.", "Changing BP tablets on your own if readings fall or rise."),
+            ("Weeks 2 to 6", "A follow-up visit to adjust BP tablets based on your home readings.", "Very salty food and painkillers that harm the kidneys, without advice."),
+            ("For life", "Blood thinner and statin as advised, home BP checks and yearly kidney tests.", "Stopping medicines once BP looks normal."),
+        ],
+    },
+    "deep": {
+        "h2": ("Renal artery stenosis,", "in more depth."),
+        "lead": "Why kidney arteries narrow, why a stent is not right for everyone, and how this fits into BP care.",
+        "img": "s-bp.jpg",
+        "alt": "A doctor checking a patient's blood pressure with an arm cuff",
+        "caption": "Hard-to-control BP is the most common reason to look at the kidney arteries.",
+        "sections": [
+            ("Two main causes", [
+                "In older people, the usual cause is atherosclerosis, the same fatty build-up that narrows heart and leg arteries, typically at the opening of the kidney artery. It is common with smoking, diabetes and high cholesterol.",
+                "In younger people, especially women, a condition called fibromuscular dysplasia (FMD) causes a beaded narrowing further along the artery. FMD responds very well to a balloon, often without a stent.",
+            ]),
+            ("Why stenting is not for everyone", [
+                "Large studies have shown that for most people with atherosclerotic narrowing, good BP tablets, a statin and a blood thinner protect the heart and kidneys about as well as a stent. This is why Dr. Chirag does not stent every narrowing found on a scan.",
+                "Stenting is chosen when it is likely to make a real difference: FMD, repeated sudden fluid on the lungs, BP that cannot be controlled despite full medicines, or kidney function falling because of a tight narrowing.",
+            ]),
+            ("How the narrowing is measured", [
+                "A Doppler ultrasound of the kidney arteries is a good first test, without needles or dye. CT or MR angiography gives a detailed picture. Each has strengths, and the choice depends on kidney function.",
+                "In the cath lab, the pressure on each side of the narrowing can be measured. A significant pressure drop helps decide whether stenting is worthwhile.",
+            ]),
+            ("Protecting the kidneys during the test", [
+                "The dye used for angiography can strain kidneys that are already weak. The team gives fluids, uses the smallest possible amount of dye, and checks kidney function before and after.",
+                "Some diabetes tablets and painkillers are paused around the procedure, only as advised.",
+            ]),
+            ("Other causes of resistant BP", [
+                "Before looking at the kidney arteries, common causes are checked: tablets not being taken as prescribed, too much salt, painkillers, alcohol, sleep apnoea, and hormone problems such as high aldosterone.",
+                "A 24-hour BP recording also rules out white coat high BP, where readings are high only in the clinic.",
+            ]),
+            ("Diet and lifestyle still matter", [
+                "Less salt, regular walking, a healthy weight, good sleep and no tobacco lower BP whatever the cause. They also slow the build-up of plaque in all arteries.",
+                "Keep a home BP diary. It is the single most useful thing to bring to your follow-up visits.",
+            ]),
+            ("Renal artery stenosis and the heart", [
+                "People with atherosclerotic narrowing in a kidney artery often have narrowed heart and leg arteries too. A heart check is part of the plan.",
+                "Treating cholesterol, sugar and BP to target protects all three: heart, kidneys and legs.",
+            ]),
+            ("BP tablets after stenting", ["Most people still need BP tablets after a stent, often fewer or at lower doses. Some tablets, such as ACE inhibitors or ARBs, may be restarted once the kidneys are checked.", "Do not change or stop tablets on your own if readings fall. Share your home readings with the clinic and doses will be adjusted safely."]),
+            ("Checking your BP at home", ["Use a validated automatic arm-cuff machine. Sit quietly for five minutes, feet flat, arm supported at heart level, and take two readings a minute apart, morning and evening.", "Write down the date, time and both readings. A week of readings before each visit tells far more than a single clinic reading."]),
+            ("A narrowed artery in a single kidney", ["When a person has only one working kidney, a tight narrowing in its artery puts all kidney function at risk. In that situation, treatment is considered more readily.", "The same applies when both kidney arteries are severely narrowed. Kidney tests and imaging guide the decision."]),
+        ],
+        "followup": [
+            ("Your follow-up schedule", [
+                "A review at about one to two weeks with your home BP diary and kidney tests, a Doppler at around one to six months, then yearly checks of BP, kidney function and the artery.",
+                "Call +91 81200 12121 for very high readings with headache, chest pain, breathlessness or confusion. For collapse or weakness on one side, call 108 or 112 for an ambulance too.",
+            ]),
+        ],
+        "cost": [
+            ("Cost and cover", [
+                "The cost depends on whether only angiography is done or a stent is placed too, the number of arteries treated, and the hospital stay. A written estimate is shared after the scans show what is needed.",
+                "At Chirag Heart Care at Aarogya Hospital, Raipur, renal angiography and stenting can be done under the Ayushman Bharat card, cashless insurance through TPAs, the BSKY card and the SECL scheme, subject to eligibility.",
+            ]),
+        ],
+        "quote": "A stent is not the answer to every high BP reading. My job is to find the few people for whom it truly changes things.",
+    },
+    "risks": {
+        "lead": "Renal angiography and stenting are generally safe. The main concern is protecting the kidneys.",
+        "tiers": [
+            ["Bruising at the puncture site", "A mild reaction to the dye"],
+            ["Temporary strain on kidney function from the dye", "The artery narrowing again over time", "Bleeding at the puncture site"],
+            ["Damage to the kidney artery", "Small clots or cholesterol fragments affecting the kidney", "Loss of kidney function"],
+        ],
+    },
+    "answers": [
+        ("/answers/bp-high-despite-medicines/", "My BP stays high even after taking medicines. What should I do?"),
+        ("/answers/high-bp-at-35/", "I am 35 with high blood pressure. Should I see a cardiologist?"),
+        ("/answers/bp-150-90-cardiologist/", "My blood pressure is often above 150/90. Should I see a cardiologist?"),
+    ],
+    "refs": [
+        ("esc-pad-2024", "ESC 2024 Guidelines for the management of peripheral arterial and aortic diseases", "https://doi.org/10.1093/eurheartj/ehae179"),
+        ("coral-2014", "CORAL trial - Stenting and medical therapy for atherosclerotic renal-artery stenosis (NEJM 2014)", "https://doi.org/10.1056/NEJMoa1310753"),
+        ("niddk-ras", "NIDDK - Renal artery stenosis", "https://www.niddk.nih.gov/health-information/kidney-disease/renal-artery-stenosis"),
+        ("nice-htn", "NICE NG136 - Hypertension in adults", "https://www.nice.org.uk/guidance/ng136"),
+    ],
+    "faqs": [
+        ("Will I stop BP tablets after a stent?", "Usually not completely. Many people need fewer tablets, but most still need some."),
+        ("Is it safe for my kidneys?", "The team takes steps to protect them, including fluids and minimal dye. Kidney function is checked before and after."),
+        ("Can young people have renal artery stenosis?", "Yes, especially young women with fibromuscular dysplasia, which responds very well to a balloon."),
+        ("How is it different from a heart stent?", "The technique is similar, done in the same cath lab, but in the arteries that feed the kidneys."),
+        ("Why not stent every narrowing?", "Studies show tablets work as well as stents for most people. Stenting is kept for those likely to benefit."),
+        ("Can diet fix it?", "Diet cannot open the artery, but less salt and a healthy lifestyle help control BP and slow further narrowing."),
+        ("How do I know if my high BP is from the kidneys?", "Tests such as kidney function, a Doppler and sometimes CT angiography help. Dr. Chirag decides who needs them."),
+        ("How long is the hospital stay?", "Usually one night."),
+        ("Is it covered under the Ayushman card?", "At Chirag Heart Care at Aarogya Hospital, Raipur, it is available under the Ayushman Bharat card, TPA cashless insurance, BSKY and SECL, subject to eligibility."),
+    ],
+    "related": ["/treatments/high-blood-pressure/", "/tests/24-hour-bp-monitoring/", "/tests/color-doppler/", "/treatments/peripheral-angioplasty/"],
+    "band": {
+        "kicker": "BP high on three tablets?",
+        "h2": ("Find the", "real cause."),
+        "lead": "Book a visit with your BP diary and tablet list. Dr. Chirag will look for the reason, including the kidney arteries, and make a plan that works.",
+        "img": "d-explain.jpg",
+        "alt": "Dr. Chirag Agrawal going through a report with a patient and his wife",
+    },
+}
