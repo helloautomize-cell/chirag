@@ -40,7 +40,7 @@ Worn for 24 hours Small cuff and recorder Day and night
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call 108 or 112](tel:108)
+![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -296,7 +296,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Unsure about your BP?
 
@@ -306,11 +306,11 @@ Book a visit. Dr. Chirag will tell you whether a 24-hour recording will help, an
 
 [Book a visit](/book/) [All heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-explain.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 

@@ -43,7 +43,7 @@ Weak or stiff pump Several medicines together Daily weight check
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 7 minutes to read [Chest pain now? Call 108 or 112](tel:108)
+![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 7 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -87,7 +87,7 @@ Urgent
 
 ### Severe breathlessness at rest
 
-Breathless while sitting, or waking up gasping, needs emergency care. Call 108 or 112.
+Breathless while sitting, or waking up gasping, needs emergency care. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 Symptoms
 
@@ -225,7 +225,7 @@ If heart failure is caused by blocked arteries or a faulty valve, treating that 
 
 ### Warning signs to act on
 
-Breathlessness when lying flat or waking up gasping, rapid weight gain, worsening ankle swelling, fainting or a racing heartbeat all need prompt medical advice. Severe breathlessness at rest or chest pain is an emergency: call 108 or 112.
+Breathlessness when lying flat or waking up gasping, rapid weight gain, worsening ankle swelling, fainting or a racing heartbeat all need prompt medical advice. Severe breathlessness at rest or chest pain is an emergency: call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance.
 
 With good treatment and follow-up, many people with heart failure feel much better and return to most of their normal activities.
 
@@ -319,7 +319,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Breathless or swollen feet?
 
@@ -329,11 +329,11 @@ Book a visit. Dr. Chirag will find the cause and build your treatment step by st
 
 [Book a visit](/book/) [All treatment](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 

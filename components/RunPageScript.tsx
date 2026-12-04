@@ -13,7 +13,7 @@ declare global {
  * Runs a baked page script once per page mount.
  *
  * Inline <script> elements rendered through dangerouslySetInnerHTML execute
- * only inside the initial HTML document — after client-side navigation React
+ * only inside the initial HTML document - after client-side navigation React
  * inserts them inert, so baked widgets (live OPD status, the week planner,
  * carousels) never initialise. Instead this component creates a fresh
  * <script> element on mount, which always executes.

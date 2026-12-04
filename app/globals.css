@@ -2145,6 +2145,9 @@ html.ub-off .ubar {
   font-weight: 700;
   text-decoration: none;
 }
+.ub-short {
+  display: none;
+}
 .ub-right {
   margin-left: auto;
   display: flex;
@@ -2202,6 +2205,12 @@ html.ub-off .ubar {
   }
   .ub-em {
     letter-spacing: 0.04em;
+  }
+  .ub-full {
+    display: none;
+  }
+  .ub-short {
+    display: inline;
   }
 }
 
@@ -2422,7 +2431,7 @@ body.menu-open .top .brand .c {
 }
 .mgrid {
   display: grid;
-  grid-template-columns: 1.05fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   padding: 12px;
   border-radius: 30px;
@@ -2439,7 +2448,8 @@ body.menu-open .top .brand .c {
   border-radius: 22px;
   padding: 0;
   overflow: hidden;
-  min-height: 330px;
+  min-height: 220px;
+  order: 6;
   text-decoration: none;
   color: #fff;
   background: #0e4a52;
@@ -2499,6 +2509,15 @@ body.menu-open .top .brand .c {
 }
 .mcol {
   padding: 14px 8px 8px;
+}
+.mcol.memergency {
+  border-radius: 20px;
+  background: linear-gradient(180deg, #fff2f0, #fffafa);
+  box-shadow: inset 0 0 0 1px rgba(184, 18, 26, 0.12);
+}
+.mcol.memergency .mk,
+.mcol.memergency .mi {
+  color: var(--accent);
 }
 .mk {
   font-family: var(--mono);
@@ -2746,7 +2765,7 @@ body.menu-open {
 body.menu-open .top {
   background: rgba(251, 247, 242, 0.96);
 }
-/* .mbar (z-85) would float over the sheet and cover its footer — slide away */
+/* .mbar (z-85) would float over the sheet and cover its footer - slide away */
 body.menu-open .mbar.show {
   transform: translateY(110%);
 }
@@ -3155,4 +3174,13 @@ html.ub-off .msheet {
   .cpage > .wrap {
     padding: 32px 18px 72px;
   }
+}
+
+.ftem {
+  color: #ff8a80;
+  font-weight: 800;
+  text-decoration: none;
+}
+.ftem:hover {
+  text-decoration: underline;
 }

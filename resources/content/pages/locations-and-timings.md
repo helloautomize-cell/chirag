@@ -1,10 +1,10 @@
 ---
 title: "OPD Timings and Locations | Chirag Heart Care"
 seoTitleBase: "OPD Timings and Locations"
-h1: "Four OPDs. One doctor."
+h1: "Two centres. One doctor."
 url: "/locations-and-timings/"
 type: "contact"
-description: "Dr. Chirag Agrawal's OPD timings at Aarogya Hospital Raipur, Sparsh Hospital Bhilai, and monthly OPDs in Kharsia. Live open-now status and directions."
+description: "OPD timings, directions, emergency care, cath-lab access and payment guidance for Chirag Heart Care in Raipur and Bhilai."
 ogImage: "/images/hospital.jpg"
 reviewer: "Dr. Chirag Agrawal"
 lastReviewed: "2026-11-25"
@@ -14,9 +14,9 @@ wordCount: 1708
 
 OPD locations and timings
 
-# Four OPDs. One doctor.
+# Two centres. One doctor.
 
-Dr. Chirag sees patients every day except Sunday in Raipur, in the afternoons in Bhilai, and once a month in two more towns. Pick the one closest to you. The same doctor, the same care, the same follow-up.
+Dr. Chirag sees patients every day except Sunday in Raipur, in the afternoons in Bhilai. Pick the one closest to you. The same doctor, the same care, the same follow-up.
 
 Right now **Checking…**
 
@@ -66,28 +66,6 @@ Bhilai
 
 [Directions](https://www.google.com/maps/search/?api=1&query=Sparsh+Hospital+Bhilai) [Book](/book/)
 
-Monthly OPD
-
-### Padmavati Hospital
-
-Kharsia
-
-- Second Sunday of every month
-- 11 am to 2 pm
-
-[Directions](https://www.google.com/maps/search/?api=1&query=Padmavati+Hospital+Kharsia) [Book](/book/)
-
-Monthly OPD
-
-### Dr. R Patel's Urology and Multispeciality Hospital
-
-Raigarh
-
-- Second Sunday of every month
-- 3 pm to 6 pm
-
-[Book](/book/) [Call to ask the address](tel:+918120012121)
-
 Coming to Raipur
 
 ## Your first walk in.
@@ -134,7 +112,7 @@ Monthly OPDs
 
 ### Next second Sunday
 
-Kharsia and Dr. R Patel's Hospital run on this day only. The date is worked out for you.
+Ayushman Bharat, TPA cashless, BSKY and SECL are accepted at Chirag Heart Care, Raipur. Whether these apply at Sparsh Hospital, Bhilai, is being confirmed.
 
 From another town?
 
@@ -152,7 +130,7 @@ Parking and access
 
 ### Lift and parking details
 
-Ground floor access, lift and parking at Aarogya Hospital.
+Ground floor access, lift and parking at Chirag Heart Care at Aarogya Hospital.
 
 Coming with family?
 
@@ -174,21 +152,19 @@ Practical details for each OPD, so the visit is as easy as possible.
 
 ### Raipur: Aarogya Hospital, Shankar Nagar
 
-The main OPD is at Aarogya Hospital and Research Center, near Saicus Gym in Shankar Nagar. Morning OPD runs from 11 am to 2 pm and evening OPD from 7 pm to 8 pm, Monday to Saturday.
+The main OPD is at Chirag Heart Care at Aarogya Hospital and Research Center, near Saicus Gym in Shankar Nagar. Morning OPD runs from 11 am to 2 pm and evening OPD from 7 pm to 8 pm, Monday to Saturday.
 
 Look for the lit signboard with Dr. Chirag's name at the entrance. Tell the reception that you have an appointment with Dr. Chirag Agrawal. Parking is available near the hospital.
 
 ### Bhilai: Sparsh Hospital
 
-The Bhilai OPD at Sparsh Hospital runs Monday to Saturday from 3 pm to 5 pm. It is convenient for patients from Bhilai, Durg and nearby areas.
+The Bhilai OPD at Chirag Heart Care at Sparsh Hospital runs Monday to Saturday from 3 pm to 5 pm. It is convenient for patients from Bhilai, Durg and nearby areas.
 
 Bring your reports as usual. Tests that need equipment not available at that OPD can be arranged in Raipur.
 
-### Monthly Sunday OPDs
+### Procedures at both centres
 
-On the second Sunday of every month, Dr. Chirag holds OPDs at Padmavati Hospital, Kharsia (11 am to 2 pm) and at Dr. R Patel's Urology and Multispeciality Hospital (3 pm to 6 pm).
-
-These OPDs are popular, so book ahead on WhatsApp and confirm the date, since holidays can shift the schedule.
+Angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, peripheral angioplasty and renal artery stenting are done at both centres. The team explains the planned centre, expected stay and payment route before you decide.
 
 ### Choosing the right OPD
 
@@ -204,7 +180,7 @@ If you are running late or need to change your time, send a message on WhatsApp 
 
 ### In an emergency
 
-Do not travel to an OPD with severe chest pain, breathlessness at rest or fainting. Call 108 or 112 for an ambulance and go to the nearest hospital emergency.
+Do not travel to an OPD with severe chest pain, breathlessness at rest or fainting. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance for an ambulance and go to the nearest hospital emergency.
 
 Tell the emergency team the name of your cardiologist and show your latest prescription.
 
@@ -214,11 +190,9 @@ If you are bringing an elderly parent, tell the reception when you arrive. Wheel
 
 Bring all their medicines in a bag, since older patients often take tablets from several doctors and the full list matters for heart care.
 
-### Booking for the Sunday OPDs
+### Payment and schemes
 
-The second-Sunday OPDs fill quickly. Book on WhatsApp in the week before and note the confirmed time. If you are travelling from a village or another town, mention it, so the team can try to give you an earlier slot.
-
-If tests are likely to be needed, ask whether they can be done that day or whether a Raipur visit would be better.
+At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are accepted. Whether these schemes apply at Sparsh Hospital, Bhilai, is being confirmed. Please ask before admission so the paperwork is clear.
 
 ### Changing OPD for follow-up
 
@@ -294,8 +268,8 @@ Patients usually come from:.
 
 [Book a visit](/book/) [Call 81200 12121](tel:+918120012121)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal greeting a patient and her son at his OPD door](/images/d-opd.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai

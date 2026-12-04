@@ -109,7 +109,7 @@ A 47-year-old contractor from Raipur came for a routine check before a family we
 
 ## When to See a Doctor
 
-See a doctor for a heart check if you have high cholesterol plus diabetes, high BP, smoking or a family history. Call 108 or 112 immediately for:
+See a doctor for a heart check if you have high cholesterol plus diabetes, high BP, smoking or a family history. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately for:
 
 - Chest pain lasting more than 10 minutes
 - Chest pain with sweating, vomiting or breathlessness
@@ -147,7 +147,7 @@ Not routinely. CT coronary angiography or a calcium score is useful in selected 
 
 ## Consult Dr. Chirag Agrawal
 
-If you have high cholesterol and want to know your real heart risk, Dr. Chirag Agrawal offers risk assessment at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If you have high cholesterol and want to know your real heart risk, Dr. Chirag Agrawal offers risk assessment at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

@@ -26,7 +26,7 @@ linksOut: ["/treatments/valve-disease/", "/tests/2d-echo/", "low-ejection-fracti
 linksIn: ["low-ejection-fraction", "dizziness-fainting-irregular-heartbeat", "valve-disease-medicine-or-surgery", "congenital-heart-disease-adults", "structural-heart-without-open-surgery"]
 faqs:
  - q: "Which heart specialist should I consult if my echo shows a valve problem?"
-   a: "Consult a cardiologist who can interpret the echo, grade the valve problem and plan follow-up or treatment. If surgery is needed, the cardiologist coordinates with a cardiac surgeon. Dr. Chirag Agrawal manages valve disease at Aarogya Hospital and Research Center, Shankar Nagar, Raipur."
+   a: "Consult a cardiologist who can interpret the echo, grade the valve problem and plan follow-up or treatment. If surgery is needed, the cardiologist coordinates with a cardiac surgeon. Dr. Chirag Agrawal manages valve disease at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur."
  - q: "Can a leaking valve heal on its own?"
    a: "A leaking valve does not usually heal on its own. Some leaks caused by an enlarged heart or high BP may improve when the heart's function and BP are treated. Leaks from structural valve damage, such as rheumatic disease, generally stay the same or progress slowly."
  - q: "Is a mild valve leak dangerous?"
@@ -91,7 +91,7 @@ A 34-year-old school teacher from Raipur was told she had a "leaking valve" duri
 
 ## When to See a Doctor
 
-See a cardiologist soon if your echo shows a moderate or severe leak. Seek emergency care (call 108 or 112) for:
+See a cardiologist soon if your echo shows a moderate or severe leak. Seek emergency care (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) for:
 
 - Sudden severe breathlessness
 - Fainting
@@ -106,7 +106,7 @@ See a cardiologist soon if your echo shows a moderate or severe leak. Seek emerg
 
 ### Which heart specialist should I consult if my echo shows a valve problem?
 
-Consult a cardiologist who can interpret the echo, grade the valve problem and plan follow-up or treatment. If surgery is needed, the cardiologist coordinates with a cardiac surgeon. Dr. Chirag Agrawal manages valve disease at Aarogya Hospital and Research Center, Shankar Nagar, Raipur.
+Consult a cardiologist who can interpret the echo, grade the valve problem and plan follow-up or treatment. If surgery is needed, the cardiologist coordinates with a cardiac surgeon. Dr. Chirag Agrawal manages valve disease at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur.
 
 ### Can a leaking valve heal on its own?
 
@@ -134,7 +134,7 @@ Most people with mild or moderate valve leaks do not need antibiotics before den
 
 ## Consult Dr. Chirag Agrawal
 
-If your echo report shows a leaking valve, Dr. Chirag Agrawal can review it and plan follow-up at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If your echo report shows a leaking valve, Dr. Chirag Agrawal can review it and plan follow-up at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

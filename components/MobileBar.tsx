@@ -47,7 +47,7 @@ export default function MobileBar({ pageTitle }: { pageTitle?: string }) {
       <Link className="b" href="/book/">
         Book
       </Link>
-      <a href={`tel:${site.phone.e164}`}>Call</a>
+      <a href={`tel:${site.phone.e164}`} aria-label="Call Chirag Heart Care, also for heart emergencies">Call</a>
       <a href={waUrl(pageMessage(title))} target="_blank" rel="noopener">
         WhatsApp
       </a>

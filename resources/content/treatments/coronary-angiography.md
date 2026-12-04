@@ -40,7 +40,7 @@ Usually through the wrist You stay awake Often home the same day
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call 108 or 112](tel:108)
+![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -308,7 +308,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Advised an angiogram?
 
@@ -318,11 +318,11 @@ Book a visit. Dr. Chirag will explain why it is needed, what it will show and wh
 
 [Book a visit](/book/) [All treatment](/treatments/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal talking with a patient and his wife on a ward round](/images/d-ward.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 
@@ -340,3 +340,8 @@ Angiography is the map; angioplasty is the repair. Often the second follows the 
 | Entry point | Usually the wrist artery | Usually the wrist artery |
 | What you feel | A warm flush as the dye goes in | Usually painless; mild chest pressure possible |
 | Going home | Same day, once the wrist settles | Same day or the next day, depending on the case |
+
+
+## Available at both centres.
+
+Coronary angiography, also called CAG, is available at both Chirag Heart Care centres. If it shows a blockage needing treatment, the next step may be medicines, angioplasty or surgery. In a heart attack, see [heart attack care](/treatments/heart-attack-care/) and call +91 81200 12121 immediately.

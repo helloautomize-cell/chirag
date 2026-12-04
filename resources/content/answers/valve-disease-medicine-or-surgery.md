@@ -28,7 +28,7 @@ faqs:
  - q: "My father has aortic stenosis. Does he need surgery?"
    a: "If his aortic stenosis is severe and causing symptoms such as breathlessness, chest pain or fainting, valve replacement, either surgical or TAVI, is usually advised. Mild or moderate stenosis is monitored with echo. A cardiologist will assess severity and his overall fitness."
  - q: "My mother has mitral valve disease and gets breathless often. Which doctor should we see?"
-   a: "See a cardiologist for an echo-based assessment. Breathlessness suggests the disease may be significant. Depending on whether it is narrowing or leaking, treatment may include medicines, balloon valvotomy or surgery. Dr. Chirag Agrawal manages valve disease at Aarogya Hospital, Shankar Nagar, Raipur."
+   a: "See a cardiologist for an echo-based assessment. Breathlessness suggests the disease may be significant. Depending on whether it is narrowing or leaking, treatment may include medicines, balloon valvotomy or surgery. Dr. Chirag Agrawal manages valve disease at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur."
  - q: "What is TAVI?"
    a: "TAVI (transcatheter aortic valve implantation) replaces a narrowed aortic valve using a catheter through the groin, without open-heart surgery. It is used mainly for older or higher-risk patients with severe aortic stenosis. Recovery is quicker than surgery. A heart team decides whether TAVI or surgery suits you."
  - q: "What is balloon mitral valvotomy?"
@@ -109,7 +109,7 @@ See a cardiologist soon if you have known valve disease and notice:
 - Dizziness or fainting
 - Palpitations or swelling of the feet
 
-Call 108 or 112 for sudden severe breathlessness or collapse.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for sudden severe breathlessness or collapse.
 
 ## Doctor's Note
 
@@ -123,7 +123,7 @@ If his aortic stenosis is severe and causing symptoms such as breathlessness, ch
 
 ### My mother has mitral valve disease and gets breathless often. Which doctor should we see?
 
-See a cardiologist for an echo-based assessment. Breathlessness suggests the disease may be significant. Depending on whether it is narrowing or leaking, treatment may include medicines, balloon valvotomy or surgery. Dr. Chirag Agrawal manages valve disease at Aarogya Hospital, Shankar Nagar, Raipur.
+See a cardiologist for an echo-based assessment. Breathlessness suggests the disease may be significant. Depending on whether it is narrowing or leaking, treatment may include medicines, balloon valvotomy or surgery. Dr. Chirag Agrawal manages valve disease at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur.
 
 ### What is TAVI?
 
@@ -147,7 +147,7 @@ Start with a cardiologist, who can diagnose and grade the valve problem, manage 
 
 ## Consult Dr. Chirag Agrawal
 
-To discuss treatment options for heart valve disease, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+To discuss treatment options for heart valve disease, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

@@ -12,13 +12,17 @@ export interface Education {
 }
 
 export interface Opd {
-  id: "raipur" | "bhilai" | "kharsia" | "patel";
+  id: "raipur" | "bhilai";
   label: string;
+  /** Patient-facing practice name, marketed before the host hospital. */
+  brandName: string;
+  /** Host hospital or venue line shown under brandName. */
+  venue: string;
   name: string;
   town: string;
   days: string;
   hours: string;
-  /** Mon..Sun pattern: 1 = consulting, 0 = off, 2 = second Sunday only. */
+  /** Mon..Sun pattern: 1 = consulting, 0 = off. */
   weekly: number[];
   /** Session windows in minutes from midnight IST. */
   sessions: [number, number][];
@@ -31,13 +35,13 @@ export const site = {
   person: {
     name: "Dr. Chirag Agrawal",
     slug: "dr-chirag-agrawal",
-    title: "Interventional Cardiologist",
+    title: "Consultant Interventional Cardiologist",
     qualifications: "MBBS, MD (Medicine), DM (Cardiology)",
     education: [
       {
         degree: "MBBS",
         note: "Gold medal, nine distinctions",
-        institution: "Datta Meghe Institute of Medical Sciences, Nagpur (2019)",
+        institution: "Jawaharlal Nehru Medical College, Datta Meghe Institute of Medical Sciences (DMIMS), Sawangi (Meghe), Wardha (2017)",
       },
       {
         degree: "MD (Medicine)",
@@ -47,15 +51,17 @@ export const site = {
       {
         degree: "DM (Cardiology)",
         note: "",
-        institution: "Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi",
+        institution: "Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi (2025)",
       },
     ] satisfies Education[],
     experienceYears: "6+",
-    /** Interim value from the best public information found (Nov 2026).
-     *  TO CONFIRM with the doctor: issuing council (Maharashtra or
-     *  Chhattisgarh) and the number. Used in schema `identifier`, llms files
-     *  and the home/about pages. */
-    registration: "Maharashtra Medical Council registration no. 2019041239",
+    registration: "Chhattisgarh Medical Council, Reg. No. CGMC 17355/2026",
+    highlights: [
+      { value: "6+", label: "years of clinical experience" },
+      { value: "1,000+", label: "coronary angioplasties, including complex cases" },
+      { value: "100+", label: "pacemaker and ICD implants" },
+    ],
+    highlightsNote: "Procedure numbers as reported by Dr. Chirag Agrawal, December 2026.",
     languages: "Hindi, English",
     /** Languages confirmed for schema use (Chhattisgarhi stays out until confirmed). */
     knownLanguages: ["en", "hi"],
@@ -64,6 +70,14 @@ export const site = {
       "Coronary angiography",
       "Angioplasty",
       "Pacemaker implantation",
+      "Primary angioplasty for heart attack",
+      "ICD implantation",
+      "Cardiac resynchronisation therapy (CRT)",
+      "Electrophysiology study and radiofrequency ablation",
+      "ASD device closure",
+      "TAVI",
+      "Peripheral angioplasty",
+      "Renal artery stenting",
       "Echocardiography",
       "Hypertension",
       "Dyslipidaemia",
@@ -75,15 +89,15 @@ export const site = {
   },
   address: {
     hospital: "Aarogya Hospital and Research Center",
-    street: "Near Saicus Gym, Shankar Nagar",
+    street: "Opposite HDFC Bank, near Saicus Gym, Shankar Nagar",
     city: "Raipur",
     region: "Chhattisgarh",
     postal: "492004",
     country: "IN",
-    note: 'Official spelling is "Aarogya" (aarogyahospitalraipur.com); "Aarogy" on the old site was a typo.',
+    note: 'Official spelling is "Aarogya" (aarogyahospitalraipur.com); "Aarogy" on the old site was a typo. PIN follows the Google Business Profile: 492004.',
   },
   geo: { lat: 21.25482, lng: 81.65972 },
-  phone: { e164: "+918120012121", display: "+91 81200 12121", short: "81200 12121" },
+  phone: { e164: "+918120012121", display: "+91 81200 12121", short: "81200 12121", emergencyLabel: "Heart emergency" },
   whatsapp: "918120012121",
   email: "drchiragcardiologist@gmail.com",
   emailObfuscated: "drchiragcardiologist@gmail.com",
@@ -100,7 +114,9 @@ export const site = {
   opd: [
     {
       id: "raipur",
-      label: "Main OPD",
+      label: "Main centre",
+      brandName: "Chirag Heart Care, Raipur",
+      venue: "Aarogya Hospital and Research Center",
       name: "Aarogya Hospital",
       town: "Raipur",
       days: "Monday to Saturday",
@@ -115,6 +131,8 @@ export const site = {
     {
       id: "bhilai",
       label: "Afternoon OPD",
+      brandName: "Chirag Heart Care, Bhilai",
+      venue: "Sparsh Hospital",
       name: "Sparsh Hospital",
       town: "Bhilai",
       days: "Monday to Saturday",
@@ -123,30 +141,8 @@ export const site = {
       weekly: [1, 1, 1, 1, 1, 1, 0],
       sessions: [[900, 1020]],
     },
-    {
-      id: "kharsia",
-      label: "Monthly OPD",
-      name: "Padmavati Hospital",
-      town: "Kharsia",
-      days: "Second Sunday of the month",
-      daysConfirm: false,
-      hours: "11 am to 2 pm",
-      weekly: [0, 0, 0, 0, 0, 0, 2],
-      sessions: [[660, 840]],
-    },
-    {
-      id: "patel",
-      label: "Monthly OPD",
-      name: "Dr. R Patel's Urology and Multispeciality Hospital",
-      town: "Raigarh",
-      days: "Second Sunday of the month",
-      daysConfirm: false,
-      hours: "3 pm to 6 pm",
-      weekly: [0, 0, 0, 0, 0, 0, 2],
-      sessions: [[900, 1080]],
-    },
   ] satisfies (Opd & { daysConfirm: boolean })[],
-  areasServed: ["Raipur", "Bhilai", "Kharsia", "Raigarh", "Chhattisgarh"],
+  areasServed: ["Raipur", "Bhilai", "Durg", "Chhattisgarh"],
   localWords: {
     "heart attack": "dil ka daura (Hindi)",
     "high blood pressure": "high BP, uchch raktchaap (Hindi)",
@@ -167,11 +163,14 @@ export const site = {
     url: "https://www.automizemedialabs.com/",
     credit: "Powered by Automize Media Labs",
   },
-  emergency: "Medical emergency? Call 108 or 112.",
+  emergency: "Heart emergency? Call Chirag Heart Care on +91 81200 12121. For an ambulance, call 108 or 112.",
+  payments: {
+    raipur: "Ayushman Bharat card, cashless insurance through TPAs, Biju Swasthya Kalyan Yojana (BSKY) card and the SECL scheme",
+  },
   /** IndexNow key, generated once. Served from public/<key>.txt. */
   indexNowKey: "7f3d9a2b4e6c81f05a9b3d7e2c4f6a8b",
   reviewerLine:
-    "Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Chirag Heart Care, Raipur.",
+    "Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Consultant Interventional Cardiologist, Chirag Heart Care. Reg. CGMC 17355/2026.",
 } as const;
 
 export type Site = typeof site;

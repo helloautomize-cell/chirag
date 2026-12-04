@@ -28,7 +28,7 @@ faqs:
  - q: "Should every person with diabetes see a cardiologist?"
    a: "Not every person, but a heart risk assessment is advisable for most adults with diabetes, especially those over 40, with diabetes for more than 10 years, high cholesterol, high BP, kidney disease, smoking or symptoms. A cardiologist can then advise how often follow-up is needed."
  - q: "What kind of doctor gives a personalised heart disease prevention plan?"
-   a: "A cardiologist with an interest in preventive cardiology can assess your risk and write a plan with targets for BP, LDL, sugar, weight and activity. This works alongside your diabetologist or physician. Dr. Chirag Agrawal offers prevention plans at Aarogya Hospital, Shankar Nagar, Raipur."
+   a: "A cardiologist with an interest in preventive cardiology can assess your risk and write a plan with targets for BP, LDL, sugar, weight and activity. This works alongside your diabetologist or physician. Dr. Chirag Agrawal offers prevention plans at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur."
  - q: "Is a treadmill test safe for diabetics?"
    a: "Yes, for most people with diabetes who can walk comfortably. The test is supervised, and the ECG and BP are monitored throughout. If you cannot walk on a treadmill, other tests such as a stress echo or CT coronary angiography may be used instead."
  - q: "Can good sugar control alone prevent heart disease?"
@@ -105,7 +105,7 @@ See a cardiologist for a risk assessment if you have diabetes with high choleste
 - High BP, kidney disease or smoking
 - A family history of early heart disease
 
-Call 108 or 112 for chest pain lasting over 10 minutes.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for chest pain lasting over 10 minutes.
 
 ## Doctor's Note
 
@@ -119,7 +119,7 @@ Not every person, but a heart risk assessment is advisable for most adults with 
 
 ### What kind of doctor gives a personalised heart disease prevention plan?
 
-A cardiologist with an interest in preventive cardiology can assess your risk and write a plan with targets for BP, LDL, sugar, weight and activity. This works alongside your diabetologist or physician. Dr. Chirag Agrawal offers prevention plans at Aarogya Hospital, Shankar Nagar, Raipur.
+A cardiologist with an interest in preventive cardiology can assess your risk and write a plan with targets for BP, LDL, sugar, weight and activity. This works alongside your diabetologist or physician. Dr. Chirag Agrawal offers prevention plans at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur.
 
 ### Is a treadmill test safe for diabetics?
 
@@ -139,7 +139,7 @@ Yes. Statins can raise blood sugar slightly in some people, but the heart protec
 
 ## Consult Dr. Chirag Agrawal
 
-For a heart risk assessment with diabetes and high cholesterol, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For a heart risk assessment with diabetes and high cholesterol, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

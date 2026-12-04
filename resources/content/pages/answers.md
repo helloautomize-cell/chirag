@@ -66,4 +66,4 @@ Thirty of the most-asked questions from the OPD, answered in plain language by D
 - [Can congenital heart disease be treated in adulthood?](/answers/congenital-heart-disease-adults/)
 - [Can structural heart problems be treated without open-heart surgery?](/answers/structural-heart-without-open-surgery/)
 
-Every answer is medically reviewed by Dr. Chirag Agrawal and written for patients, not for textbooks. If a question here is yours, the best next step is a consultation — bring your reports and your questions.
+Every answer is medically reviewed by Dr. Chirag Agrawal and written for patients, not for textbooks. If a question here is yours, the best next step is a consultation - bring your reports and your questions.

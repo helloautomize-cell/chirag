@@ -110,7 +110,7 @@ See a cardiologist soon if, along with high BP or cholesterol, you notice:
 - Palpitations or fainting
 - Swelling of the feet
 
-For chest pain lasting more than 10 minutes, call 108 or 112 immediately.
+For chest pain lasting more than 10 minutes, call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance immediately.
 
 ## Doctor's Note
 
@@ -144,7 +144,7 @@ A cardiologist in India should hold an MD or DNB in Medicine followed by a DM or
 
 ## Consult Dr. Chirag Agrawal
 
-Dr. Chirag Agrawal (MBBS, MD Medicine, DM Cardiology) offers BP and cholesterol risk assessments at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+Dr. Chirag Agrawal (MBBS, MD Medicine, DM Cardiology) offers BP and cholesterol risk assessments at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

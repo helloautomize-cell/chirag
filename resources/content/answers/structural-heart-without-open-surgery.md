@@ -26,13 +26,13 @@ linksOut: ["/treatments/structural-heart/", "/treatments/valve-disease/", "valve
 linksIn: ["leaking-heart-valve", "valve-disease-medicine-or-surgery", "congenital-heart-disease-adults"]
 faqs:
  - q: "Which specialist should I consult if my echo shows a structural abnormality?"
-   a: "Consult a cardiologist who can interpret the echo, arrange detailed imaging and advise whether monitoring, a catheter procedure or surgery is appropriate. Dr. Chirag Agrawal evaluates structural heart conditions at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring all previous echo reports."
+   a: "Consult a cardiologist who can interpret the echo, arrange detailed imaging and advise whether monitoring, a catheter procedure or surgery is appropriate. Dr. Chirag Agrawal evaluates structural heart conditions at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring all previous echo reports."
  - q: "Does a structural abnormality always require surgery?"
    a: "No. Many structural findings need only monitoring. Others can be treated through a catheter without open surgery. Open surgery is reserved for problems unsuitable for catheter treatment. Your cardiologist will advise based on detailed imaging and your symptoms. Ask why each option is suggested."
  - q: "Is device closure of a hole in the heart safe?"
    a: "Device closure is a well-established, safe procedure for suitable defects. Serious complications are uncommon. It is done under local or general anaesthesia through a leg vein, avoiding a chest incision. Most patients go home within one to two days. Detailed imaging first confirms suitability."
  - q: "Can I get a second opinion for a structural heart condition?"
-   a: "Yes. For stable patients, a second opinion is reasonable before any procedure. Bring echo reports, images and other tests. Dr. Chirag Agrawal offers second opinions on structural heart conditions at Aarogya Hospital, Shankar Nagar, Raipur. Bring all earlier echo images too."
+   a: "Yes. For stable patients, a second opinion is reasonable before any procedure. Bring echo reports, images and other tests. Dr. Chirag Agrawal offers second opinions on structural heart conditions at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur. Bring all earlier echo images too."
  - q: "How long does a heart closure device last?"
    a: "Closure devices are designed to stay permanently. Heart tissue grows over the device within a few months, sealing it in place. Follow-up echos check its position. Blood thinners are usually taken for a few months after implantation. Avoid strenuous exercise for a few weeks."
  - q: "What is the recovery time after a catheter heart procedure?"
@@ -109,7 +109,7 @@ See a cardiologist soon if your echo shows a structural abnormality, or you have
 - Fainting on exertion
 - Swelling of the feet
 
-Call 108 or 112 for sudden severe breathlessness or collapse.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for sudden severe breathlessness or collapse.
 
 ## Doctor's Note
 
@@ -119,7 +119,7 @@ When patients hear "structural problem", they often imagine a large operation. I
 
 ### Which specialist should I consult if my echo shows a structural abnormality?
 
-Consult a cardiologist who can interpret the echo, arrange detailed imaging and advise whether monitoring, a catheter procedure or surgery is appropriate. Dr. Chirag Agrawal evaluates structural heart conditions at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring all previous echo reports.
+Consult a cardiologist who can interpret the echo, arrange detailed imaging and advise whether monitoring, a catheter procedure or surgery is appropriate. Dr. Chirag Agrawal evaluates structural heart conditions at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. Bring all previous echo reports.
 
 ### Does a structural abnormality always require surgery?
 
@@ -131,7 +131,7 @@ Device closure is a well-established, safe procedure for suitable defects. Serio
 
 ### Can I get a second opinion for a structural heart condition?
 
-Yes. For stable patients, a second opinion is reasonable before any procedure. Bring echo reports, images and other tests. Dr. Chirag Agrawal offers second opinions on structural heart conditions at Aarogya Hospital, Shankar Nagar, Raipur. Bring all earlier echo images too.
+Yes. For stable patients, a second opinion is reasonable before any procedure. Bring echo reports, images and other tests. Dr. Chirag Agrawal offers second opinions on structural heart conditions at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur. Bring all earlier echo images too.
 
 ### How long does a heart closure device last?
 
@@ -143,7 +143,7 @@ Most patients walk the same evening or the next day and go home within one to th
 
 ## Consult Dr. Chirag Agrawal
 
-For structural heart conditions, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+For structural heart conditions, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

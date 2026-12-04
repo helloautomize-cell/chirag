@@ -42,7 +42,7 @@ A Doppler study adds colour to an ultrasound scan, so the direction and speed of
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call 108 or 112](tel:108)
+![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -252,7 +252,7 @@ Severe narrowing of the neck arteries may need a procedure to reduce stroke risk
 
 Strokes caused by narrowed neck arteries can sometimes be prevented. People with a mini-stroke (sudden weakness, numbness, loss of speech or vision that recovers within minutes or hours) should have a carotid Doppler quickly, as the risk of a full stroke is highest in the following days.
 
-Sudden weakness, facial drooping or slurred speech is an emergency. Call 108 or 112 straight away.
+Sudden weakness, facial drooping or slurred speech is an emergency. Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance straight away.
 
 ![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
 
@@ -320,7 +320,7 @@ Medically reviewed by Dr. Chirag Agrawal · 25 November 2026. This guide explain
 
 Pain or pressure in the chest that lasts more than a few minutes, with sweating or breathlessness, can be a heart attack.
 
-[Call 108 or 112](tel:108)
+[Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance](tel:108)
 
 Told you have a leaky valve?
 
@@ -330,11 +330,11 @@ Book a visit. Dr. Chirag will look at your scans with you and explain how seriou
 
 [Book a visit](/book/) [All heart tests](/tests/)
 
-Chest pain right now? Do not wait for an appointment. Call [108](tel:108) or [112](tel:112).
+Chest pain right now? Do not wait for an appointment. Call [+91 81200 12121](tel:+918120012121), or [108](tel:108) for an ambulance.
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-explain.jpg)
 
-Raipur · Bhilai · Kharsia
+Raipur · Bhilai
 
 ## Sources and further reading
 

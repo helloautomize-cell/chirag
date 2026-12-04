@@ -138,7 +138,7 @@ Some, such as soluble fibre from oats and psyllium, lower LDL modestly by about 
 
 ## Consult Dr. Chirag Agrawal
 
-If your cholesterol stays high despite a healthy diet, Dr. Chirag Agrawal can find the reason and plan treatment at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If your cholesterol stays high despite a healthy diet, Dr. Chirag Agrawal can find the reason and plan treatment at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

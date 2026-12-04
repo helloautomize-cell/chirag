@@ -1,5 +1,5 @@
 /**
- * Shared reader for resources/docs/seo/references.json — the same file the
+ * Shared reader for resources/docs/seo/references.json - the same file the
  * extractor uses to inject Sources blocks, so the visible list and the
  * JSON-LD `citation` can never drift apart.
  */

@@ -35,7 +35,8 @@ export default function NotFound() {
             </Btn>
           </div>
           <p className="nsem">
-            Medical emergency? Call <a href="tel:108">108</a> or <a href="tel:112">112</a>.
+            Heart emergency? Call Chirag Heart Care: <a href="tel:+918120012121">+91 81200 12121</a>.
+            Ambulance: <a href="tel:108">108</a> / <a href="tel:112">112</a>.
           </p>
         </div>
       </section>

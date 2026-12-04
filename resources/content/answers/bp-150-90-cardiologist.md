@@ -26,7 +26,7 @@ linksOut: ["/treatments/high-blood-pressure/", "cardiologist-or-physician-for-bp
 linksIn: ["bp-high-despite-medicines", "high-bp-at-35", "cardiologist-or-physician-for-bp-cholesterol", "breathless-lying-down-swollen-feet"]
 faqs:
  - q: "Which cardiologist should I consult in Raipur for BP above 150/90?"
-   a: "Choose a qualified cardiologist (DM or DNB Cardiology) registered with a state medical council, who can do ECG, echo and 24-hour BP monitoring and will follow you over time. Dr. Chirag Agrawal sees patients with high blood pressure at Aarogya Hospital, Shankar Nagar, Raipur, and at Sparsh Hospital, Bhilai."
+   a: "Choose a qualified cardiologist (DM or DNB Cardiology) registered with a state medical council, who can do ECG, echo and 24-hour BP monitoring and will follow you over time. Dr. Chirag Agrawal sees patients with high blood pressure at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai."
  - q: "Is 150/90 BP normal for older people?"
    a: "No. BP does tend to rise with age, but 150/90 is not normal at any age. For most older adults, the target is below 130/80 if tolerated, or below 140/90 in frail patients. The doctor sets the target based on your overall health and how you feel on treatment."
  - q: "Can I control 150/90 BP without medicine?"
@@ -90,7 +90,7 @@ A 61-year-old retired teacher from Raipur came with her son, who had noticed her
 
 ## When to See a Doctor
 
-See a doctor within one to two weeks if your BP is repeatedly above 140/90. Go to emergency care the same day (call 108 or 112) if BP is above 180/120 with:
+See a doctor within one to two weeks if your BP is repeatedly above 140/90. Go to emergency care the same day (call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance) if BP is above 180/120 with:
 
 - Severe headache, vomiting or blurred vision
 - Chest pain or breathlessness
@@ -105,7 +105,7 @@ Patients often tell me they feel fine, so the BP cannot be serious. Feeling fine
 
 ### Which cardiologist should I consult in Raipur for BP above 150/90?
 
-Choose a qualified cardiologist (DM or DNB Cardiology) registered with a state medical council, who can do ECG, echo and 24-hour BP monitoring and will follow you over time. Dr. Chirag Agrawal sees patients with high blood pressure at Aarogya Hospital, Shankar Nagar, Raipur, and at Sparsh Hospital, Bhilai.
+Choose a qualified cardiologist (DM or DNB Cardiology) registered with a state medical council, who can do ECG, echo and 24-hour BP monitoring and will follow you over time. Dr. Chirag Agrawal sees patients with high blood pressure at Chirag Heart Care at Aarogya Hospital, Shankar Nagar, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai.
 
 ### Is 150/90 BP normal for older people?
 
@@ -129,7 +129,7 @@ BP usually starts to fall within one to two weeks of starting medicine, and the 
 
 ## Consult Dr. Chirag Agrawal
 
-If your BP is often above 150/90, Dr. Chirag Agrawal can review your readings and check your heart at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
+If your BP is often above 150/90, Dr. Chirag Agrawal can review your readings and check your heart at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 

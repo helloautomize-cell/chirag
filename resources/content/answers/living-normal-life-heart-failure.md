@@ -106,7 +106,7 @@ Call your cardiologist within a day if you notice:
 - Needing more pillows to sleep
 - Dizziness after a medicine change
 
-Call 108 or 112 for breathlessness at rest, chest pain or fainting.
+Call Chirag Heart Care on +91 81200 12121, or 108 or 112 for an ambulance. This is urgent for breathlessness at rest, chest pain or fainting.
 
 ## Doctor's Note
 
@@ -140,7 +140,7 @@ Yes. Hot weather can cause dehydration and low BP on diuretics, while monsoon in
 
 ## Consult Dr. Chirag Agrawal
 
-For long-term heart failure care, Dr. Chirag Agrawal sees patients at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Sparsh Hospital, Bhilai. [Book a consultation](/book/) or call +91 81200 12121.
+For long-term heart failure care, Dr. Chirag Agrawal sees patients at Chirag Heart Care at Aarogya Hospital and Research Center, Shankar Nagar, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai. [Book a consultation](/book/) or call +91 81200 12121.
 
 ## Related reading
 
