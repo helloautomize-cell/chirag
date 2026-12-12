@@ -4,13 +4,13 @@ seoTitleBase: "Heart Health Library"
 h1: "Read, then decide."
 url: "/health-library/"
 type: "hub"
-description: "Doctor-reviewed guides on ECGs, blood pressure numbers and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
+description: "Doctor-reviewed guides on heart attacks, life after angioplasty, ECGs, blood pressure and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
 redirectFrom: ["/blog/", "/category/uncategorized/"]
 ogImage: "/images/d-library.jpg"
 reviewer: "Dr. Chirag Agrawal"
-lastReviewed: "2026-11-25"
+lastReviewed: "2026-12-12"
 previewFile: "preview/library.html"
-wordCount: 1531
+wordCount: 2191
 ---
 
 Heart library
@@ -25,9 +25,81 @@ Articles
 
 Short reads on questions patients ask most.
 
-All 3 Heart tests 1 Blood pressure 1 Choosing a doctor 1
+All 15 Heart attack 6 After angioplasty 6 Heart tests 1 Blood pressure 1 Choosing a doctor 1
 
-[LatestBlood pressure
+[LatestAfter angioplasty
+
+### Surgery, Dental Work or Endoscopy While on Blood Thinners
+
+If you have a stent and need surgery, dental work or an endoscopy, do not stop antiplatelet medicines on your own. Stopping them can raise the risk of a clot in the...
+
+12 December 2026 4 min read](/health-library/surgery-dental-work-on-blood-thinners-stent/) [After angioplasty
+
+### Wrist vs Groin Angioplasty: Access Site and Recovery
+
+Radial access uses the artery at the wrist; femoral access uses the artery in the groin. Many cardiologists prefer the wrist when suitable, as it often allows earlier...
+
+11 December 2026 5 min read](/health-library/wrist-vs-groin-angioplasty-radial-femoral/) [After angioplasty
+
+### Work, Driving and Travel After Angioplasty: What to Ask
+
+Return to work, driving, travel and exercise after angioplasty depends on whether it was planned or done during a heart attack, the puncture site, how well your heart...
+
+10 December 2026 4 min read](/health-library/work-driving-travel-after-angioplasty/) [After angioplasty
+
+### Can a Stent Block Again? Restenosis and Stent Thrombosis
+
+A stent can block again in two ways. In-stent restenosis is gradual narrowing caused by scar tissue growing inside the stent, often bringing back effort-related chest...
+
+9 December 2026 5 min read](/health-library/can-stent-block-again-restenosis/) [After angioplasty
+
+### Blood Thinners After a Stent: Why DAPT Matters
+
+Dual antiplatelet therapy (DAPT) means taking two antiplatelet medicines after a stent. They lower the chance of a clot forming inside the stent, which can cause a heart...
+
+8 December 2026 5 min read](/health-library/blood-thinners-after-stent-dapt/) [After angioplasty
+
+### Life After Angioplasty: Recovery, Medicines and Follow-Up
+
+Life after angioplasty usually means a short hospital stay, a gradual return to activity, long-term heart medicines including antiplatelet medicines, and regular...
+
+7 December 2026 15 min read](/health-library/life-after-angioplasty-recovery-follow-up/) [Heart attack
+
+### Heart Attacks in Your 30s and 40s: Causes and Risk Factors
+
+Heart attacks in young adults are usually caused by coronary artery disease developing early because of risk factors such as tobacco use, diabetes, high cholesterol,...
+
+6 December 2026 5 min read](/health-library/heart-attack-young-adults-30s-40s/) [Heart attack
+
+### Primary Angioplasty vs Thrombolysis in a Heart Attack
+
+Primary angioplasty reopens a blocked heart artery using a thin tube, a balloon and usually a stent, in a hospital cath lab. Thrombolysis uses a clot-dissolving medicine...
+
+5 December 2026 5 min read](/health-library/primary-angioplasty-vs-thrombolysis/) [Heart attack
+
+### Suspected Heart Attack: What to Do While Waiting for Help
+
+If you suspect a heart attack, call Chirag Heart Care on +91 81200 12121 and call 108 or 112 for an ambulance immediately, or get to the nearest hospital emergency...
+
+4 December 2026 5 min read](/health-library/suspected-heart-attack-what-to-do/) [Heart attack
+
+### Heart Attack Symptoms in Women, Diabetics and Older Adults
+
+Heart attack symptoms in women, people with diabetes and older adults may be less typical. Instead of strong chest pain, they may notice unusual tiredness,...
+
+3 December 2026 5 min read](/health-library/heart-attack-symptoms-women-diabetics-elderly/) [Heart attack
+
+### Heart Attack or Acidity? Why Chest Pain Needs Checking
+
+Heart pain and acidity can both cause burning or heaviness in the chest or upper abdomen, so you cannot reliably tell them apart by how the pain feels. An ECG, blood...
+
+2 December 2026 6 min read](/health-library/heart-attack-or-acidity-chest-pain/) [Heart attack
+
+### Heart Attack: Warning Signs, Causes, Tests and Treatment
+
+A heart attack, also called a myocardial infarction, happens when a coronary artery feeding the heart muscle is suddenly blocked, usually by a blood clot forming on a...
+
+1 December 2026 17 min read](/health-library/heart-attack-warning-signs-causes-treatment/) [Blood pressure
 
 ### How to read your blood pressure numbers: what is normal, what is not
 
