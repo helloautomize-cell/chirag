@@ -18,6 +18,7 @@ import UtilityBar from "@/components/UtilityBar";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import MobileBar from "@/components/MobileBar";
+import { DesktopQuickActions } from "@/components/DesktopQuickActions";
 import CookieBanner from "@/components/CookieBanner";
 import Analytics from "@/components/Analytics";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -121,6 +122,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         <SiteFooter />
         <MobileBar />
+        <DesktopQuickActions />
         <CookieBanner />
         <Analytics />
         <SpeedInsights />
