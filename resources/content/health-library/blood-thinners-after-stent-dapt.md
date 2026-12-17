@@ -117,8 +117,6 @@ These medicines are one of the most important parts of stent care. If you have q
 - Duration is personalised and decided by your cardiologist.
 - Report bleeding to your doctor rather than stopping medicines yourself.
 
-First published 8 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

@@ -301,8 +301,6 @@ An unusual heartbeat can be unsettling, but most rhythm problems can be identifi
 - Treatments include managing triggers, medicines, cardioversion, ablation, pacemakers and ICDs.
 - Fainting, chest pain or a fast rhythm that will not settle need urgent help.
 
-First published 10 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2022 Guidelines for ventricular arrhythmias and the prevention of sudden cardiac death](https://doi.org/10.1093/eurheartj/ehac262)

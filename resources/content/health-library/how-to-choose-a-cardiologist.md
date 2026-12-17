@@ -129,8 +129,6 @@ Share [WhatsApp](#) *Copy link*
 
 Interventional cardiologist. MBBS, MD (Medicine), DM (Cardiology), VMMC and Safdarjung Hospital, Delhi. [About Dr. Chirag](/about/)
 
-First published 10 September 2026, updated 25 November 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart. Read our [editorial policy](/editorial-policy/) and [medical disclaimer](/medical-disclaimer/).
-
 [Previous **How to read your blood pressure numbers: what is normal, what is not**](/health-library/blood-pressure-numbers/) [Next **What is an ECG test? Everything you need to know**](/health-library/ecg-test-guide/)
 
 Related guides

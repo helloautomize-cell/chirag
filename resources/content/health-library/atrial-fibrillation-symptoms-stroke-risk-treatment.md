@@ -128,8 +128,6 @@ With the right assessment and treatment, most people with AFib live active lives
 - Stroke prevention with anticoagulants is a central part of care for many people.
 - Rate or rhythm control and treating underlying causes improve symptoms.
 
-First published 12 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2024 Guidelines for the management of atrial fibrillation](https://doi.org/10.1093/eurheartj/ehae176)

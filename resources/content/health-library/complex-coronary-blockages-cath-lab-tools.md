@@ -276,8 +276,6 @@ If you have been told you have a complex coronary blockage and want it explained
 - Medicines remain central, and some people are better served by bypass surgery; complex cases benefit from heart team discussion.
 - Asking questions, getting a written estimate and seeking a second opinion are all reasonable.
 
-First published 1 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

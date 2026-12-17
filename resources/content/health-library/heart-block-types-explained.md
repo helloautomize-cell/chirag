@@ -130,8 +130,6 @@ Understanding your ECG report helps you know what to do next. Dr. Chirag Agrawal
 - Mobitz type II and complete heart block often need a pacemaker.
 - Fainting with a slow pulse needs urgent assessment.
 
-First published 16 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2021 Guidelines on cardiac pacing and cardiac resynchronisation therapy](https://doi.org/10.1093/eurheartj/ehab364)

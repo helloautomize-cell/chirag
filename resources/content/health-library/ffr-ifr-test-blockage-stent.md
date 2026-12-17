@@ -119,8 +119,6 @@ Not every narrowing needs a stent, and measuring blood flow helps make that deci
 - Narrowings that do not limit flow can often be treated with medicines.
 - These tests help avoid unnecessary stents and under-treatment.
 
-First published 3 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

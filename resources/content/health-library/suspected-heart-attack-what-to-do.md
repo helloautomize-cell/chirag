@@ -110,8 +110,6 @@ A calm, quick response gives the best chance of saving heart muscle. Preparing i
 - Do not give medicines on your own; follow emergency advice.
 - Prepare in advance with a medicine list and CPR training.
 
-First published 4 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [NICE NG185: Acute coronary syndromes](https://www.nice.org.uk/guidance/ng185)

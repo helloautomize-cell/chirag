@@ -108,8 +108,6 @@ Being aware of less typical symptoms helps families act in time. For planned ass
 - Diabetes can dull the pain signal from the heart.
 - When in doubt, get checked urgently rather than waiting.
 
-First published 3 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2023 Guidelines for the management of acute coronary syndromes](https://doi.org/10.1093/eurheartj/ehad191)

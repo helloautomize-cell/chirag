@@ -298,8 +298,6 @@ If you have had angioplasty and would like follow-up, a medicine review or a sec
 - Tobacco cessation, healthy eating and risk factor control remain lifelong priorities.
 - Regular follow-up helps catch problems early and keeps treatment on track.
 
-First published 7 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [NICE CG126: Stable angina: management](https://www.nice.org.uk/guidance/cg126)

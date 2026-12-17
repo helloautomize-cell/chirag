@@ -115,8 +115,6 @@ Drug-coated balloons are a useful option in selected cases, not a replacement fo
 - Stents remain the standard for many new blockages.
 - Antiplatelet medicines, statins and follow-up are still essential.
 
-First published 6 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

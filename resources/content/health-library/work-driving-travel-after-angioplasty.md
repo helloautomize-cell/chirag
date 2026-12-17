@@ -113,8 +113,6 @@ A planned, gradual return usually works best. If you would like personalised adv
 - Carry medicines and reports when travelling.
 - Ask before heavy exercise; a treadmill test may help.
 
-First published 10 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [NICE CG126: Stable angina: management](https://www.nice.org.uk/guidance/cg126)

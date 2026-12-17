@@ -113,8 +113,6 @@ Knowing the difference helps you act appropriately. For follow-up after a stent 
 - Antiplatelet medicines and risk factor control lower both risks.
 - Returning chest symptoms always need assessment.
 
-First published 9 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [NICE CG126: Stable angina: management](https://www.nice.org.uk/guidance/cg126)

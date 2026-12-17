@@ -123,8 +123,6 @@ Getting palpitations properly checked often brings reassurance, and when treatme
 - Fainting, chest pain or palpitations during exercise need checking soon.
 - ECG and Holter monitoring help find the cause.
 
-First published 13 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [American Heart Association: Guidelines and statements](https://professional.heart.org/en/guidelines-and-statements)

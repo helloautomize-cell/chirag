@@ -123,8 +123,6 @@ SVT is usually very manageable once properly diagnosed. Dr. Chirag Agrawal can a
 - An ECG recorded during an episode confirms the diagnosis.
 - Ablation can often cure SVT; medicines are another option.
 
-First published 15 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2019 Guidelines for the management of patients with supraventricular tachycardia](https://doi.org/10.1093/eurheartj/ehz467)

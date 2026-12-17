@@ -125,8 +125,6 @@ Knowing what your device does helps you live with it confidently. Dr. Chirag Agr
 - Both need regular device checks.
 - Repeated ICD shocks, or feeling unwell after a shock, need emergency help.
 
-First published 17 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2021 Guidelines on cardiac pacing and cardiac resynchronisation therapy](https://doi.org/10.1093/eurheartj/ehab364)

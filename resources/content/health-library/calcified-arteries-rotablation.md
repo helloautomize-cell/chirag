@@ -113,8 +113,6 @@ Calcified arteries are a common challenge, and modern tools have widened the tre
 - Other tools include cutting balloons, orbital atherectomy and lithotripsy.
 - These procedures carry higher risk than simple angioplasty; alternatives should be discussed.
 
-First published 4 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

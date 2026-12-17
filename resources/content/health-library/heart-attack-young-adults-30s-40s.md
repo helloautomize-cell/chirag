@@ -114,8 +114,6 @@ Knowing your numbers early gives you time to act. If you are in Raipur or Bhilai
 - Most risk factors cause no symptoms and are found by checking.
 - Chest pain should never be dismissed because of age.
 
-First published 6 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [WHO: Cardiovascular diseases fact sheet](https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))

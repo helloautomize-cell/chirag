@@ -124,8 +124,6 @@ Understanding the access site helps you prepare and recover with less worry. For
 - Mild bruising is common; growing swelling or bleeding needs attention.
 - Long-term medicines and follow-up are the same either way.
 
-First published 11 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

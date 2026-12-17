@@ -104,8 +104,6 @@ Good communication between your doctors keeps both your stent and your procedure
 - Your cardiologist and procedure doctor should plan together.
 - Restart medicines exactly as instructed.
 
-First published 12 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

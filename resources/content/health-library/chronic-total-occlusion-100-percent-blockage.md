@@ -112,8 +112,6 @@ A "100% blockage" sounds alarming, but it does not always need an urgent procedu
 - Opening a CTO is mainly for persistent symptoms when the muscle beyond it is viable.
 - Medicines, CTO angioplasty and bypass surgery are all options.
 
-First published 5 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)

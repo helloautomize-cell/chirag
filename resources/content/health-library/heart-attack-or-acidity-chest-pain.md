@@ -121,8 +121,6 @@ Most chest pain turns out not to be a heart attack, but the only safe way to kno
 - ECG and troponin tests help doctors find the cause.
 - Lasting chest pain needs 108 or 112, not an antacid and waiting.
 
-First published 2 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [NICE CG95: Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis](https://www.nice.org.uk/guidance/cg95)

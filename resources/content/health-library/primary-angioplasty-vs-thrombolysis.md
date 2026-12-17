@@ -113,8 +113,6 @@ Understanding these two treatments helps families make sense of decisions taken 
 - Thrombolysis is often followed by angiography at a cath lab hospital.
 - Both need long-term medicines and follow-up afterwards.
 
-First published 5 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [ESC 2023 Guidelines for the management of acute coronary syndromes](https://doi.org/10.1093/eurheartj/ehad191)

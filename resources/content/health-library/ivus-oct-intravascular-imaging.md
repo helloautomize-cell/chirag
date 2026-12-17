@@ -121,8 +121,6 @@ Understanding the tools used in your procedure can make the experience less worr
 - They help with stent sizing and checking stent expansion.
 - They are most useful in complex blockages and problems inside old stents.
 
-First published 2 December 2026. Medically reviewed by Dr. Chirag Agrawal, interventional cardiologist. It does not replace advice about your own heart.
-
 ## Sources and further reading
 
 - [European Society of Cardiology: Guidelines](https://www.escardio.org/Guidelines)
