@@ -4,13 +4,13 @@ seoTitleBase: "Heart Health Library"
 h1: "Read, then decide."
 url: "/health-library/"
 type: "hub"
-description: "Doctor-reviewed guides on heart attacks, life after angioplasty, ECGs, blood pressure and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
+description: "Doctor-reviewed guides on heart attacks, angioplasty, cath lab tools, heart rhythm problems, ECGs, blood pressure and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
 redirectFrom: ["/blog/", "/category/uncategorized/"]
 ogImage: "/images/d-library.jpg"
 reviewer: "Dr. Chirag Agrawal"
-lastReviewed: "2026-12-12"
+lastReviewed: "2026-12-17"
 previewFile: "preview/library.html"
-wordCount: 2191
+wordCount: 2599
 ---
 
 Heart library
@@ -25,93 +25,217 @@ Articles
 
 Short reads on questions patients ask most.
 
-All 15 Heart attack 6 After angioplasty 6 Heart tests 1 Blood pressure 1 Choosing a doctor 1
+All 27 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 1 Choosing a doctor 1
 
-[LatestAfter angioplasty
+[Latest Heart rhythm
+
+### Pacemaker vs ICD: How These Heart Devices Differ
+
+A pacemaker treats a slow heart rhythm; an ICD treats dangerous fast rhythms. Learn how they differ, who may need each, and what living with a device in...
+
+17 December 2026 6 min read](/health-library/pacemaker-vs-icd-difference/)
+
+[Heart rhythm
+
+### Heart Block Types Explained: First, Second and Third Degree
+
+Heart block slows or stops electrical signals between the heart's chambers. Learn the types of heart block, their symptoms, and when a pacemaker is needed.
+
+16 December 2026 6 min read](/health-library/heart-block-types-explained/)
+
+[Heart rhythm
+
+### SVT: Causes, Symptoms and Treatment of a Sudden Fast Heartbeat
+
+SVT (supraventricular tachycardia) causes sudden episodes of a fast, regular heartbeat. Learn its causes, how it is diagnosed, and treatment including a...
+
+15 December 2026 6 min read](/health-library/svt-sudden-fast-heartbeat/)
+
+[Heart rhythm
+
+### Palpitations: When Are They Harmless and When Not?
+
+Heart palpitations are common and often harmless, but some need checking. Learn the everyday causes, the warning signs that need a doctor, and which tes...
+
+13 December 2026 5 min read](/health-library/palpitations-harmless-or-serious/)
+
+[Heart rhythm
+
+### Atrial Fibrillation: Symptoms, Stroke Risk and Treatment
+
+Atrial fibrillation (AFib) is an irregular heart rhythm that raises stroke risk. Learn its symptoms, causes, how it is diagnosed and the main treatment...
+
+12 December 2026 6 min read](/health-library/atrial-fibrillation-symptoms-stroke-risk-treatment/)
+
+[After angioplasty
 
 ### Surgery, Dental Work or Endoscopy While on Blood Thinners
 
 If you have a stent and need surgery, dental work or an endoscopy, do not stop antiplatelet medicines on your own. Stopping them can raise the risk of a clot in the...
 
-12 December 2026 4 min read](/health-library/surgery-dental-work-on-blood-thinners-stent/) [After angioplasty
+12 December 2026 4 min read](/health-library/surgery-dental-work-on-blood-thinners-stent/)
+
+[After angioplasty
 
 ### Wrist vs Groin Angioplasty: Access Site and Recovery
 
 Radial access uses the artery at the wrist; femoral access uses the artery in the groin. Many cardiologists prefer the wrist when suitable, as it often allows earlier...
 
-11 December 2026 5 min read](/health-library/wrist-vs-groin-angioplasty-radial-femoral/) [After angioplasty
+11 December 2026 5 min read](/health-library/wrist-vs-groin-angioplasty-radial-femoral/)
+
+[Heart rhythm
+
+### Heart Rhythm Disorders: Palpitations, Fast and Slow Beats
+
+What heart rhythm disorders are, how palpitations and fast or slow heartbeats are diagnosed with ECG and Holter monitoring, and the main treatment options.
+
+10 December 2026 15 min read](/health-library/heart-rhythm-disorders-arrhythmia-guide/)
+
+[After angioplasty
 
 ### Work, Driving and Travel After Angioplasty: What to Ask
 
 Return to work, driving, travel and exercise after angioplasty depends on whether it was planned or done during a heart attack, the puncture site, how well your heart...
 
-10 December 2026 4 min read](/health-library/work-driving-travel-after-angioplasty/) [After angioplasty
+10 December 2026 4 min read](/health-library/work-driving-travel-after-angioplasty/)
+
+[After angioplasty
 
 ### Can a Stent Block Again? Restenosis and Stent Thrombosis
 
 A stent can block again in two ways. In-stent restenosis is gradual narrowing caused by scar tissue growing inside the stent, often bringing back effort-related chest...
 
-9 December 2026 5 min read](/health-library/can-stent-block-again-restenosis/) [After angioplasty
+9 December 2026 5 min read](/health-library/can-stent-block-again-restenosis/)
+
+[After angioplasty
 
 ### Blood Thinners After a Stent: Why DAPT Matters
 
 Dual antiplatelet therapy (DAPT) means taking two antiplatelet medicines after a stent. They lower the chance of a clot forming inside the stent, which can cause a heart...
 
-8 December 2026 5 min read](/health-library/blood-thinners-after-stent-dapt/) [After angioplasty
+8 December 2026 5 min read](/health-library/blood-thinners-after-stent-dapt/)
+
+[After angioplasty
 
 ### Life After Angioplasty: Recovery, Medicines and Follow-Up
 
 Life after angioplasty usually means a short hospital stay, a gradual return to activity, long-term heart medicines including antiplatelet medicines, and regular...
 
-7 December 2026 15 min read](/health-library/life-after-angioplasty-recovery-follow-up/) [Heart attack
+7 December 2026 15 min read](/health-library/life-after-angioplasty-recovery-follow-up/)
+
+[Cath lab tools
+
+### Drug-Coated Balloon vs Stent: When Is a Balloon Enough?
+
+A drug-coated balloon treats a narrowed heart artery without leaving a stent behind. Learn how it works, when it is used and how it compares with a stent.
+
+6 December 2026 5 min read](/health-library/drug-coated-balloon-vs-stent/)
+
+[Heart attack
 
 ### Heart Attacks in Your 30s and 40s: Causes and Risk Factors
 
 Heart attacks in young adults are usually caused by coronary artery disease developing early because of risk factors such as tobacco use, diabetes, high cholesterol,...
 
-6 December 2026 5 min read](/health-library/heart-attack-young-adults-30s-40s/) [Heart attack
+6 December 2026 5 min read](/health-library/heart-attack-young-adults-30s-40s/)
+
+[Cath lab tools
+
+### Chronic Total Occlusion: Can a 100% Blocked Artery Be Opened?
+
+A chronic total occlusion (CTO) is a heart artery fully blocked for months. Learn why many people feel well, the treatment options, and how decisions ar...
+
+5 December 2026 5 min read](/health-library/chronic-total-occlusion-100-percent-blockage/)
+
+[Heart attack
 
 ### Primary Angioplasty vs Thrombolysis in a Heart Attack
 
 Primary angioplasty reopens a blocked heart artery using a thin tube, a balloon and usually a stent, in a hospital cath lab. Thrombolysis uses a clot-dissolving medicine...
 
-5 December 2026 5 min read](/health-library/primary-angioplasty-vs-thrombolysis/) [Heart attack
+5 December 2026 5 min read](/health-library/primary-angioplasty-vs-thrombolysis/)
+
+[Cath lab tools
+
+### Calcified Heart Arteries and Rotablation Explained
+
+Calcified heart arteries are hard to open with a balloon. Learn what rotablation angioplasty is, how it prepares hard plaque for a stent, and its main r...
+
+4 December 2026 5 min read](/health-library/calcified-arteries-rotablation/)
+
+[Heart attack
 
 ### Suspected Heart Attack: What to Do While Waiting for Help
 
 If you suspect a heart attack, call Chirag Heart Care on +91 81200 12121 and call 108 or 112 for an ambulance immediately, or get to the nearest hospital emergency...
 
-4 December 2026 5 min read](/health-library/suspected-heart-attack-what-to-do/) [Heart attack
+4 December 2026 5 min read](/health-library/suspected-heart-attack-what-to-do/)
+
+[Cath lab tools
+
+### FFR and iFR: Does Your Blockage Really Need a Stent?
+
+FFR and iFR are pressure wire tests that show whether a heart artery narrowing limits blood flow. Learn how they help decide between a stent and medicines.
+
+3 December 2026 5 min read](/health-library/ffr-ifr-test-blockage-stent/)
+
+[Heart attack
 
 ### Heart Attack Symptoms in Women, Diabetics and Older Adults
 
 Heart attack symptoms in women, people with diabetes and older adults may be less typical. Instead of strong chest pain, they may notice unusual tiredness,...
 
-3 December 2026 5 min read](/health-library/heart-attack-symptoms-women-diabetics-elderly/) [Heart attack
+3 December 2026 5 min read](/health-library/heart-attack-symptoms-women-diabetics-elderly/)
+
+[Cath lab tools
+
+### IVUS and OCT: Seeing Inside the Heart Artery
+
+IVUS and OCT show the inside of a heart artery during angiography. Learn how they work, how they differ, and why they help cardiologists size and place...
+
+2 December 2026 5 min read](/health-library/ivus-oct-intravascular-imaging/)
+
+[Heart attack
 
 ### Heart Attack or Acidity? Why Chest Pain Needs Checking
 
 Heart pain and acidity can both cause burning or heaviness in the chest or upper abdomen, so you cannot reliably tell them apart by how the pain feels. An ECG, blood...
 
-2 December 2026 6 min read](/health-library/heart-attack-or-acidity-chest-pain/) [Heart attack
+2 December 2026 6 min read](/health-library/heart-attack-or-acidity-chest-pain/)
+
+[Cath lab tools
+
+### Complex Coronary Blockages: How Modern Cath Lab Tools Help
+
+How cardiologists assess and treat complex coronary blockages with IVUS, OCT, FFR, rotablation and drug-coated balloons, and when bypass surgery is better.
+
+1 December 2026 16 min read](/health-library/complex-coronary-blockages-cath-lab-tools/)
+
+[Heart attack
 
 ### Heart Attack: Warning Signs, Causes, Tests and Treatment
 
 A heart attack, also called a myocardial infarction, happens when a coronary artery feeding the heart muscle is suddenly blocked, usually by a blood clot forming on a...
 
-1 December 2026 17 min read](/health-library/heart-attack-warning-signs-causes-treatment/) [Blood pressure
+1 December 2026 17 min read](/health-library/heart-attack-warning-signs-causes-treatment/)
+
+[Blood pressure
 
 ### How to read your blood pressure numbers: what is normal, what is not
 
 A normal blood pressure reading is below 120/80 mmHg. The top number (systolic) is the pressure when your heart beats, and the bottom number (diastolic) is the pressure between...
 
-10 September 2026 4 min read](/health-library/blood-pressure-numbers/) [Choosing a doctor
+10 September 2026 4 min read](/health-library/blood-pressure-numbers/)
+
+[Choosing a doctor
 
 ### How to choose a cardiologist in Raipur
 
 The right cardiologist for you holds a DM in Cardiology, has hands-on experience with your condition (such as high blood pressure, rhythm problems or blockages), and works from a...
 
-10 September 2026 3 min read](/health-library/how-to-choose-a-cardiologist/) [Heart tests
+10 September 2026 3 min read](/health-library/how-to-choose-a-cardiologist/)
+
+[Heart tests
 
 ### What is an ECG test? Everything you need to know
 
