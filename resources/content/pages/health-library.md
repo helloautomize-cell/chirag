@@ -35,6 +35,34 @@ A pacemaker treats a slow heart rhythm; an ICD treats dangerous fast rhythms. Le
 
 17 December 2026 6 min read](/health-library/pacemaker-vs-icd-difference/)
 
+
+
+<!-- pz:hub -->
+[In the news
+
+### Broken Heart Syndrome: How Stress Can Weaken the Heart
+
+Broken heart syndrome (Takotsubo cardiomyopathy) is a sudden weakening of the heart after severe emotional or physical stress. Symptoms, tests, treatment and recovery.
+
+18 December 2026 6 min read](/health-library/broken-heart-syndrome-stress-and-the-heart/)
+
+[In the news
+
+### How Modern Blood Thinners Protect Against Stroke in AF
+
+How newer blood thinners (DOACs) work in atrial fibrillation, how they differ from warfarin, who takes them, and how to take them safely without stopping suddenly.
+
+18 December 2026 6 min read](/health-library/modern-blood-thinners-af-stroke-prevention/)
+
+[In the news
+
+### Foods for a Healthy Heart: A Cardiologist's Indian Plate
+
+Which foods support a healthy heart, which to limit, and how to cook them. A practical Indian guide to dal, millets, oils, salt and snacks from a cardiologist in Raipur.
+
+18 December 2026 6 min read](/health-library/foods-for-a-healthy-heart/)
+<!-- /pz:hub -->
+
 [Heart rhythm
 
 ### Heart Block Types Explained: First, Second and Third Degree

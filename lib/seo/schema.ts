@@ -428,6 +428,47 @@ function physicianNode(full: boolean): Node {
         ]),
   ];
   base.sameAs = [...PROFILES, ...PHYSICIAN_SAMEAS];
+  // Press features: the clippings live on /in-the-news/.
+  base.subjectOf = [
+    {
+      "@type": "NewsArticle",
+      headline: "Emotional distress can affect heart health",
+      datePublished: "2026-09-29",
+      publisher: { "@type": "Organization", name: "Central Chronicle" },
+      url: abs("/in-the-news/"),
+      image: abs("/images/press/clip-emotional.jpg"),
+    },
+    {
+      "@type": "NewsArticle",
+      headline: "आरोग्य हॉस्पिटल में डॉ. चिराग अग्रवाल ने की गंभीर हार्ट अटैक मरीज की सफल एंजियोप्लास्टी",
+      inLanguage: "hi",
+      publisher: { "@type": "Organization", name: "Vishwa Parivar" },
+      url: abs("/in-the-news/"),
+      image: abs("/images/press/clip-angioplasty-hindi.jpg"),
+    },
+    {
+      "@type": "NewsArticle",
+      headline: "How Modern Blood Thinners Work in Your Body",
+      url: abs("/in-the-news/"),
+      image: abs("/images/press/clip-blood-thinners.jpg"),
+    },
+    {
+      "@type": "NewsArticle",
+      headline: "Experts help connect the dots between health and wellness",
+      url: abs("/in-the-news/"),
+      image: abs("/images/press/clip-experts.jpg"),
+    },
+    {
+      "@type": "Event",
+      name: "Heart health talk at SSB SHQ (Spl Ops), Bhilai",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      location: { "@type": "Place", name: "SSB Sector Headquarters (Special Operations), Bhilai" },
+      performer: { "@id": IDS.physician },
+      organizer: { "@type": "Organization", name: "Sparsh Multispeciality Hospital, Bhilai" },
+      url: abs("/in-the-news/"),
+      image: abs("/images/press/ssb-talk.jpg"),
+    },
+  ];
   return base as Node;
 }
 

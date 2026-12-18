@@ -311,3 +311,15 @@ For emergencies, always call Chirag Heart Care on +91 81200 12121, or 108 or 112
 ### Feedback is welcome
 
 If something could be explained better or a visit could run more smoothly, please say so. Patient feedback shapes how the clinic works, from booking to follow-up.
+
+## Trained in Delhi. Conferred on a national stage.
+
+Dr. Chirag received his DM in Cardiology at the convocation of Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi. The chief guest was Shri C.P. Radhakrishnan, Hon'ble Vice President of India, and the convocation was presided over by Shri Jagat Prakash Nadda, Union Minister of Health and Family Welfare.
+
+## In the news
+
+Featured in Central Chronicle, Haribhoomi and Vishwa Parivar, with columns on stress and the heart, modern blood thinners and foods for a healthy heart. [See all press and talks](/in-the-news/)
+
+## Heart talks in the community
+
+Dr. Chirag gave a heart health talk for the Sashastra Seema Bal at SHQ (Spl Ops), Bhilai, with Sparsh Multispeciality Hospital, on heart attack warning signs, the golden hour and everyday prevention. Offices, schools, force units and housing societies can invite him to speak on WhatsApp at +91 81200 12121.

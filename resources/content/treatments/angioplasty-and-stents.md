@@ -389,3 +389,7 @@ Raipur · Bhilai
 ## Available at both centres.
 
 Angioplasty, also called PTCA, is done at both Chirag Heart Care centres. Emergency primary angioplasty for a heart attack is explained in [heart attack care](/treatments/heart-attack-care/). At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are accepted; whether they apply at Sparsh Hospital, Bhilai, is being confirmed.
+
+## Inside the cath lab
+
+Real photos from the cath lab at Aarogya Hospital, Raipur, where Dr. Chirag does angiography, angioplasty and pacemaker work. A recent case reported in the Hindi daily Vishwa Parivar: a patient reached Aarogya Hospital in a serious condition after a major heart attack, Dr. Chirag and the cardiac team performed a complex angioplasty, and the patient went home after a good recovery. [See the clipping](/in-the-news/)

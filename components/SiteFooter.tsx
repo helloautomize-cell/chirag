@@ -86,6 +86,9 @@ export default function SiteFooter() {
                 <Link href="/about/">About Dr. Chirag</Link>
               </li>
               <li>
+                <Link href="/in-the-news/">In the news</Link>
+              </li>
+              <li>
                 <Link href="/locations-and-timings/">Locations and timings</Link>
               </li>
               <li>

@@ -12,6 +12,7 @@ import {
 } from "next/font/google";
 import "./site-base.css";
 import "./globals.css";
+import "./press.css";
 import MotionRoot from "@/components/MotionRoot";
 import ArtDefs from "@/components/art/ArtDefs";
 import UtilityBar from "@/components/UtilityBar";

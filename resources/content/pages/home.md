@@ -379,3 +379,7 @@ Near Saicus Gym, Shankar Nagar, Raipur, Chhattisgarh 492004
 +91 81200 12121 · drchiragcardiologist@gmail.com
 
 [Get directions](https://maps.app.goo.gl/dof6tqat7FdgxyPc7)
+
+## Trusted beyond the clinic walls
+
+Columns in Raipur's papers, a heart talk for the Sashastra Seema Bal in Bhilai, and the cath lab at Aarogya Hospital. Featured in Central Chronicle, Haribhoomi and Vishwa Parivar. [See all press and talks](/in-the-news/)
