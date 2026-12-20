@@ -366,6 +366,43 @@ function clinicNode(full: boolean): Node {
   return base as Node;
 }
 
+/**
+ * Date of the SSB SHQ (Spl Ops), Bhilai heart talk, as ISO 8601
+ * ("YYYY-MM-DD", or "YYYY-MM-DDTHH:MM+05:30" when the time is known).
+ * Google requires startDate on every Event, so the Event node is only
+ * emitted once the real date is filled in here. Do not guess it.
+ */
+const SSB_TALK_START_DATE = null as string | null;
+
+function ssbTalkEvent(): Node[] {
+  if (!SSB_TALK_START_DATE) return [];
+  return [
+    {
+      "@type": "Event",
+      name: "Heart health talk at SSB SHQ (Spl Ops), Bhilai",
+      startDate: SSB_TALK_START_DATE,
+      eventStatus: "https://schema.org/EventScheduled",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      description:
+        "Dr. Chirag spoke to the jawans, officers and staff of the Sashastra Seema Bal at its Sector Headquarters (Special Operations) in Bhilai, in a programme run with Sparsh Multispeciality Hospital. The talk covered the warning signs of a heart attack, the golden hour, BP, sugar and cholesterol, stress, sleep and shift duty, fitness after 40, and when to get an ECG.",
+      location: {
+        "@type": "Place",
+        name: "SSB Sector Headquarters (Special Operations), Bhilai",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Bhilai",
+          addressRegion: "Chhattisgarh",
+          addressCountry: "IN",
+        },
+      },
+      performer: { "@id": IDS.physician },
+      organizer: { "@type": "Organization", name: "Sparsh Multispeciality Hospital, Bhilai" },
+      url: abs("/in-the-news/"),
+      image: abs("/images/press/ssb-talk.jpg"),
+    } as Node,
+  ];
+}
+
 /** Full node on home + /about/; compact stub everywhere else. */
 function physicianNode(full: boolean): Node {
   const base: Record<string, unknown> = {
@@ -458,16 +495,7 @@ function physicianNode(full: boolean): Node {
       url: abs("/in-the-news/"),
       image: abs("/images/press/clip-experts.jpg"),
     },
-    {
-      "@type": "Event",
-      name: "Heart health talk at SSB SHQ (Spl Ops), Bhilai",
-      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-      location: { "@type": "Place", name: "SSB Sector Headquarters (Special Operations), Bhilai" },
-      performer: { "@id": IDS.physician },
-      organizer: { "@type": "Organization", name: "Sparsh Multispeciality Hospital, Bhilai" },
-      url: abs("/in-the-news/"),
-      image: abs("/images/press/ssb-talk.jpg"),
-    },
+    ...ssbTalkEvent(),
   ];
   return base as Node;
 }
