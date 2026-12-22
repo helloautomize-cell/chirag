@@ -4,13 +4,13 @@ seoTitleBase: "Heart Health Library"
 h1: "Read, then decide."
 url: "/health-library/"
 type: "hub"
-description: "Doctor-reviewed guides on heart attacks, angioplasty, cath lab tools, heart rhythm problems, ECGs, blood pressure and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
+description: "Doctor-reviewed guides on heart attacks, angioplasty, cath lab tools, heart rhythm problems, ECGs, blood pressure, cholesterol and choosing a cardiologist, written in plain words by Dr. Chirag Agrawal in Raipur."
 redirectFrom: ["/blog/", "/category/uncategorized/"]
 ogImage: "/images/d-library.jpg"
 reviewer: "Dr. Chirag Agrawal"
-lastReviewed: "2026-12-17"
+lastReviewed: "2026-12-21"
 previewFile: "preview/library.html"
-wordCount: 2599
+wordCount: 3249
 ---
 
 Heart library
@@ -25,17 +25,31 @@ Articles
 
 Short reads on questions patients ask most.
 
-All 27 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 1 Choosing a doctor 1
+All 42 In the news 3 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 7 Cholesterol 6 Choosing a doctor 1
 
-[Latest Heart rhythm
+[Latest Cholesterol
 
-### Pacemaker vs ICD: How These Heart Devices Differ
+### Beyond Statins: Other Medicines That Lower Cholesterol
 
-A pacemaker treats a slow heart rhythm; an ICD treats dangerous fast rhythms. Learn how they differ, who may need each, and what living with a device in...
+Cholesterol medicines beyond statins: how ezetimibe, PCSK9 inhibitors, inclisiran and bempedoic acid work, and when cardiologists add or switch to them.
 
-17 December 2026 6 min read](/health-library/pacemaker-vs-icd-difference/)
+21 December 2026 6 min read](/health-library/cholesterol-medicines-beyond-statins/)
 
+[Cholesterol
 
+### Lipoprotein(a): The Inherited Cholesterol Test to Know About
+
+Lipoprotein(a), or Lp(a), is an inherited cholesterol particle linked to heart attack, stroke and aortic valve narrowing. Learn who should get tested and why.
+
+20 December 2026 5 min read](/health-library/lipoprotein-a-test-inherited-cholesterol/)
+
+[Cholesterol
+
+### Familial Hypercholesterolemia: When High Cholesterol Runs in Families
+
+Familial hypercholesterolemia (FH) causes very high LDL cholesterol from birth. Learn the signs, how it is treated and why testing family members matters.
+
+19 December 2026 5 min read](/health-library/familial-hypercholesterolemia/)
 
 <!-- pz:hub -->
 [In the news
@@ -63,6 +77,30 @@ Which foods support a healthy heart, which to limit, and how to cook them. A pra
 18 December 2026 6 min read](/health-library/foods-for-a-healthy-heart/)
 <!-- /pz:hub -->
 
+[Cholesterol
+
+### High Triglycerides: Causes, Risks and Everyday Changes
+
+High triglycerides are common in India and linked to diabetes, refined carbs and alcohol. Learn the causes, why they matter and everyday changes that help.
+
+17 December 2026 6 min read](/health-library/high-triglycerides-causes-risks/)
+
+[Heart rhythm
+
+### Pacemaker vs ICD: How These Heart Devices Differ
+
+A pacemaker treats a slow heart rhythm; an ICD treats dangerous fast rhythms. Learn how they differ, who may need each, and what living with a device in...
+
+17 December 2026 6 min read](/health-library/pacemaker-vs-icd-difference/)
+
+[Cholesterol
+
+### Statins: Benefits, Myths and Side Effects
+
+Statins lower LDL cholesterol and reduce heart attack and stroke risk. Learn how they work, common myths, possible side effects and why not to stop them.
+
+16 December 2026 5 min read](/health-library/statins-benefits-myths-side-effects/)
+
 [Heart rhythm
 
 ### Heart Block Types Explained: First, Second and Third Degree
@@ -78,6 +116,22 @@ Heart block slows or stops electrical signals between the heart's chambers. Lear
 SVT (supraventricular tachycardia) causes sudden episodes of a fast, regular heartbeat. Learn its causes, how it is diagnosed, and treatment including a...
 
 15 December 2026 6 min read](/health-library/svt-sudden-fast-heartbeat/)
+
+[Cholesterol
+
+### Your Lipid Profile Explained: LDL, HDL, Triglycerides, Lp(a)
+
+Your lipid profile explained: what LDL, HDL, triglycerides, non-HDL cholesterol and Lp(a) mean, and how doctors use them to judge heart risk and treatment.
+
+14 December 2026 16 min read](/health-library/lipid-profile-explained-ldl-hdl-triglycerides/)
+
+[Blood pressure
+
+### High Blood Pressure in Pregnancy and Long-Term Heart Health
+
+High blood pressure in pregnancy, including preeclampsia, needs close care. Learn the warning signs and why it matters for a woman's future heart health.
+
+13 December 2026 6 min read](/health-library/high-blood-pressure-pregnancy-heart-health/)
 
 [Heart rhythm
 
@@ -103,6 +157,14 @@ If you have a stent and need surgery, dental work or an endoscopy, do not stop a
 
 12 December 2026 4 min read](/health-library/surgery-dental-work-on-blood-thinners-stent/)
 
+[Blood pressure
+
+### Hidden Salt in Indian Food and How to Cut Down
+
+How salt raises blood pressure, where it hides in Indian meals such as pickles, papad and namkeen, and practical ways to cut down without losing flavour.
+
+11 December 2026 5 min read](/health-library/hidden-salt-indian-food-blood-pressure/)
+
 [After angioplasty
 
 ### Wrist vs Groin Angioplasty: Access Site and Recovery
@@ -127,6 +189,14 @@ Return to work, driving, travel and exercise after angioplasty depends on whethe
 
 10 December 2026 4 min read](/health-library/work-driving-travel-after-angioplasty/)
 
+[Blood pressure
+
+### How to Measure Blood Pressure Correctly at Home
+
+How to measure blood pressure at home correctly: choosing a validated upper-arm monitor, preparing, sitting in the right position and recording readings.
+
+9 December 2026 6 min read](/health-library/how-to-measure-blood-pressure-at-home/)
+
 [After angioplasty
 
 ### Can a Stent Block Again? Restenosis and Stent Thrombosis
@@ -142,6 +212,14 @@ A stent can block again in two ways. In-stent restenosis is gradual narrowing ca
 Dual antiplatelet therapy (DAPT) means taking two antiplatelet medicines after a stent. They lower the chance of a clot forming inside the stent, which can cause a heart...
 
 8 December 2026 5 min read](/health-library/blood-thinners-after-stent-dapt/)
+
+[Blood pressure
+
+### White Coat and Masked Hypertension: When BP Readings Mislead
+
+White coat hypertension is high BP only at the clinic; masked hypertension hides high BP behind normal clinic readings. Learn why both matter and how to check.
+
+7 December 2026 5 min read](/health-library/white-coat-masked-hypertension/)
 
 [After angioplasty
 
@@ -166,6 +244,14 @@ A drug-coated balloon treats a narrowed heart artery without leaving a stent beh
 Heart attacks in young adults are usually caused by coronary artery disease developing early because of risk factors such as tobacco use, diabetes, high cholesterol,...
 
 6 December 2026 5 min read](/health-library/heart-attack-young-adults-30s-40s/)
+
+[Blood pressure
+
+### Hypertensive Emergency: When Very High BP Needs a Hospital
+
+How to tell a hypertensive emergency from a very high BP reading without symptoms, the warning signs of organ damage, and when to call 108 or 112.
+
+5 December 2026 6 min read](/health-library/hypertensive-emergency-very-high-bp/)
 
 [Cath lab tools
 
@@ -198,6 +284,14 @@ Calcified heart arteries are hard to open with a balloon. Learn what rotablation
 If you suspect a heart attack, call Chirag Heart Care on +91 81200 12121 and call 108 or 112 for an ambulance immediately, or get to the nearest hospital emergency...
 
 4 December 2026 5 min read](/health-library/suspected-heart-attack-what-to-do/)
+
+[Blood pressure
+
+### How High Blood Pressure Affects the Heart, Brain and Kidneys
+
+The effects of high blood pressure on the heart, brain, kidneys and eyes, the tests that check for damage, and how steady treatment lowers the risks.
+
+3 December 2026 17 min read](/health-library/high-blood-pressure-effects-heart-brain-kidneys/)
 
 [Cath lab tools
 
