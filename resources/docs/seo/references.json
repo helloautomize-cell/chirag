@@ -148,6 +148,26 @@
     "orion-4": {
       "name": "Novartis: ORION-4 inclisiran outcome trial, top-line results (November 2026)",
       "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd"
+    },
+    "esc-hf-2026": {
+      "name": "ESC 2026 Guidelines for the management of heart failure",
+      "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Heart-Failure"
+    },
+    "nice-ng106": {
+      "name": "NICE NG106: Chronic heart failure in adults: diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng106"
+    },
+    "esc-cm-2023": {
+      "name": "ESC 2023 Guidelines for the management of cardiomyopathies",
+      "url": "https://doi.org/10.1093/eurheartj/ehad194"
+    },
+    "esc-vhd-2025": {
+      "name": "ESC/EACTS 2025 Guidelines for the management of valvular heart disease",
+      "url": "https://doi.org/10.1093/eurheartj/ehaf194"
+    },
+    "eso-pfo-2024": {
+      "name": "European Stroke Organisation 2024 guidelines on patent foramen ovale after stroke",
+      "url": "https://doi.org/10.1177/23969873241247978"
     }
   },
   "pages": {
@@ -615,6 +635,90 @@
         "esc-lipids-2025",
         "nice-lipids",
         "orion-4"
+      ]
+    },
+    "/health-library/heart-failure-types-causes-treatment/": {
+      "refs": [
+        "esc-hf-2026",
+        "nice-ng106",
+        "csi"
+      ]
+    },
+    "/health-library/cardiomyopathy-types-explained/": {
+      "refs": [
+        "esc-cm-2023",
+        "esc-hf-2026",
+        "csi"
+      ]
+    },
+    "/health-library/heart-failure-daily-weight-salt-fluid/": {
+      "refs": [
+        "esc-hf-2026",
+        "nice-ng106",
+        "csi"
+      ]
+    },
+    "/health-library/signs-heart-failure-getting-worse/": {
+      "refs": [
+        "esc-hf-2026",
+        "nice-ng106",
+        "csi"
+      ]
+    },
+    "/health-library/crt-biventricular-pacemaker-heart-failure/": {
+      "refs": [
+        "esc-hf-2026",
+        "esc-pacing-2021",
+        "nice-ta314"
+      ]
+    },
+    "/health-library/hfpef-heart-failure-preserved-ejection-fraction/": {
+      "refs": [
+        "esc-hf-2026",
+        "nice-ng106",
+        "csi"
+      ]
+    },
+    "/health-library/heart-procedures-without-open-surgery/": {
+      "refs": [
+        "esc-vhd-2025",
+        "nice-ng208",
+        "esc-achd-2020",
+        "csi"
+      ]
+    },
+    "/health-library/aortic-stenosis-older-adults-tavi/": {
+      "refs": [
+        "esc-vhd-2025",
+        "nice-ng208",
+        "csi"
+      ]
+    },
+    "/health-library/rheumatic-heart-disease-mitral-stenosis-bmv/": {
+      "refs": [
+        "esc-vhd-2025",
+        "nice-ng208",
+        "csi"
+      ]
+    },
+    "/health-library/asd-vsd-pda-device-closure/": {
+      "refs": [
+        "esc-achd-2020",
+        "csi"
+      ]
+    },
+    "/health-library/pfo-stroke-migraine/": {
+      "refs": [
+        "eso-pfo-2024",
+        "esc-achd-2020",
+        "csi"
+      ]
+    },
+    "/health-library/heart-murmur-meaning-next-steps/": {
+      "refs": [
+        "esc-vhd-2025",
+        "nice-ng208",
+        "csi"
       ]
     }
   }

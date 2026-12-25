@@ -8,9 +8,9 @@ description: "Doctor-reviewed guides on heart attacks, angioplasty, cath lab too
 redirectFrom: ["/blog/", "/category/uncategorized/"]
 ogImage: "/images/d-library.jpg"
 reviewer: "Dr. Chirag Agrawal"
-lastReviewed: "2026-12-21"
+lastReviewed: "2026-12-25"
 previewFile: "preview/library.html"
-wordCount: 3249
+wordCount: 3909
 ---
 
 Heart library
@@ -25,9 +25,105 @@ Articles
 
 Short reads on questions patients ask most.
 
-All 42 In the news 3 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 7 Cholesterol 6 Choosing a doctor 1
+All 54 In the news 3 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 7 Cholesterol 6 Heart failure 6 Structural heart 6 Choosing a doctor 1
 
-[Latest Cholesterol
+[Latest Structural heart
+
+### Heart Murmur in a Child or Adult: What It Means and Next Steps
+
+A heart murmur is an extra whooshing sound heard through a stethoscope, caused by turbulent blood flow. Many murmurs are innocent, meaning the heart is normal,...
+
+25 December 2026 5 min read](/health-library/heart-murmur-meaning-next-steps/)
+
+[Structural heart
+
+### PFO, Stroke and Migraine: When a Small Heart Opening Matters
+
+A PFO is a small opening between the heart's upper chambers that normally closes after birth but stays open in many adults. Most PFOs cause no harm. In some younger...
+
+24 December 2026 5 min read](/health-library/pfo-stroke-migraine/)
+
+[Structural heart
+
+### ASD, VSD and PDA: Closing Holes in the Heart With a Device
+
+An ASD (atrial septal defect) is a hole between the upper chambers, a VSD (ventricular septal defect) is a hole between the lower chambers, and a PDA (patent ductus...
+
+23 December 2026 6 min read](/health-library/asd-vsd-pda-device-closure/)
+
+[Structural heart
+
+### Rheumatic Heart Disease and Mitral Stenosis: BMV Explained
+
+Rheumatic heart disease is lasting damage to heart valves caused by rheumatic fever, an immune reaction that can follow an untreated streptococcal throat infection in...
+
+22 December 2026 5 min read](/health-library/rheumatic-heart-disease-mitral-stenosis-bmv/)
+
+[Structural heart
+
+### Aortic Stenosis in Older Adults: Symptoms and Treatment Options
+
+Aortic stenosis is a narrowing of the aortic valve, through which blood leaves the heart. In older adults it is usually caused by calcium build-up on the valve. Symptoms...
+
+21 December 2026 5 min read](/health-library/aortic-stenosis-older-adults-tavi/)
+
+[Structural heart
+
+### Heart Procedures Without Open Surgery: TAVI, BMV and Device Closure
+
+Several heart problems can now be treated with catheter-based procedures instead of open surgery. TAVI replaces a narrowed aortic valve, balloon mitral valvotomy (BMV)...
+
+20 December 2026 13 min read](/health-library/heart-procedures-without-open-surgery/)
+
+[Heart failure
+
+### HFpEF: Heart Failure When the Heart Is Stiff, Not Weak
+
+HFpEF is heart failure in which the heart squeezes normally, so the ejection fraction is preserved, but the muscle is stiff and does not relax and fill properly....
+
+19 December 2026 5 min read](/health-library/hfpef-heart-failure-preserved-ejection-fraction/)
+
+[Heart failure
+
+### CRT: How a Biventricular Pacemaker Helps a Weak Heart
+
+Cardiac resynchronisation therapy (CRT) uses a special pacemaker with leads to both lower chambers so they beat together. It is considered for some people with heart...
+
+18 December 2026 5 min read](/health-library/crt-biventricular-pacemaker-heart-failure/)
+
+[Heart failure
+
+### Signs Heart Failure Is Getting Worse and When to Get Help
+
+Signs that heart failure is getting worse include rapid weight gain, increasing swelling, more breathlessness, needing extra pillows, waking at night breathless, a...
+
+17 December 2026 5 min read](/health-library/signs-heart-failure-getting-worse/)
+
+[Heart failure
+
+### Living With Heart Failure: Daily Weight, Salt and Fluid
+
+People with heart failure benefit from weighing themselves every morning at the same time, keeping a written record, and following their cardiologist's individual advice...
+
+16 December 2026 5 min read](/health-library/heart-failure-daily-weight-salt-fluid/)
+
+[Heart failure
+
+### Cardiomyopathy Types: Dilated, Hypertrophic and Restrictive
+
+Cardiomyopathy is disease of the heart muscle that changes its size, thickness or stiffness. The main types are dilated cardiomyopathy (an enlarged, weak heart),...
+
+15 December 2026 5 min read](/health-library/cardiomyopathy-types-explained/)
+
+[Heart failure
+
+### Heart Failure Types and Causes: HFrEF, HFpEF and Treatment
+
+Heart failure is a condition in which the heart does not pump or fill with blood as well as the body needs. It is grouped mainly by ejection fraction, measured on an...
+
+14 December 2026 16 min read](/health-library/heart-failure-types-causes-treatment/)
+
+[Cholesterol
 
 ### Beyond Statins: Other Medicines That Lower Cholesterol
 
