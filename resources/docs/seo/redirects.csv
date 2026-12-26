@@ -36,3 +36,4 @@ source,destination,status
 /comments/feed/,,410
 /wp-admin/:path*,,410
 /wp-login.php,,410
+/treatments/congenital-heart/,/treatments/congenital-heart-disease/,301

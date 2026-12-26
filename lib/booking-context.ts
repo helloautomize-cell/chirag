@@ -41,7 +41,7 @@ export const BOOKING_CONTEXT: Record<string, BookingContext> = {
     reason: "Heart check-up",
   },
   "/treatments/structural-heart/": { note: "Structural heart care" },
-  "/treatments/congenital-heart/": { note: "Congenital heart care" },
+  "/treatments/congenital-heart-disease/": { note: "Congenital heart care" },
   // library
   "/health-library/chest-pain-warning-signs/": {
     reason: "Chest discomfort on walking",

@@ -42,9 +42,9 @@ export function GET(): Response {
   const credit = isIndexable ? `${site.agency.credit}, ${site.agency.url}` : site.agency.credit;
   const lines: string[] = [`# ${credit}`];
   if (isIndexable) {
-    lines.push("User-agent: *", "Allow: /", "Disallow: /api/", "");
+    lines.push("User-agent: *", "Allow: /", "Disallow: /api/", "Disallow: /*?_rsc=", "");
     for (const bot of BOTS) {
-      lines.push(`User-agent: ${bot}`, "Allow: /", "");
+      lines.push(`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "Disallow: /*?_rsc=", "");
     }
     lines.push(
       `Sitemap: ${SITE_URL}/sitemap.xml`,
