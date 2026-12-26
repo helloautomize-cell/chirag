@@ -168,6 +168,38 @@
     "eso-pfo-2024": {
       "name": "European Stroke Organisation 2024 guidelines on patent foramen ovale after stroke",
       "url": "https://doi.org/10.1177/23969873241247978"
+    },
+    "esc-ccs-2024": {
+      "name": "ESC 2024 Guidelines for the management of chronic coronary syndromes",
+      "url": "https://doi.org/10.1093/eurheartj/ehae177"
+    },
+    "esc-dm-2023": {
+      "name": "ESC 2023 Guidelines for the management of cardiovascular disease in patients with diabetes",
+      "url": "https://doi.org/10.1093/eurheartj/ehad192"
+    },
+    "kdigo-ckd-2024": {
+      "name": "KDIGO 2024 Clinical Practice Guideline for the evaluation and management of chronic kidney disease",
+      "url": "https://doi.org/10.1016/j.kint.2023.10.018"
+    },
+    "acc-aha-lipids-2026": {
+      "name": "ACC/AHA 2026 Guideline on the Management of Dyslipidemia",
+      "url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-Updated-Guideline-For-Managing-Lipids-Cholesterol"
+    },
+    "soul-2025": {
+      "name": "SOUL trial: oral semaglutide and cardiovascular outcomes in type 2 diabetes",
+      "url": "https://www.acc.org/latest-in-cardiology/clinical-trials/2025/03/27/15/04/soul"
+    },
+    "fda-osa-2024": {
+      "name": "FDA approves first medication for obstructive sleep apnea",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea"
+    },
+    "who-tobacco": {
+      "name": "WHO: Tobacco fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+    },
+    "who-pa": {
+      "name": "WHO: Physical activity fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
     }
   },
   "pages": {
@@ -718,6 +750,93 @@
       "refs": [
         "esc-vhd-2025",
         "nice-ng208",
+        "csi"
+      ]
+    },
+    "/health-library/advanced-heart-tests-ct-angiography-calcium-score/": {
+      "refs": [
+        "esc-ccs-2024",
+        "chestpain",
+        "csi"
+      ]
+    },
+    "/health-library/ct-coronary-angiography-vs-invasive-angiography/": {
+      "refs": [
+        "esc-ccs-2024",
+        "chestpain",
+        "csi"
+      ]
+    },
+    "/health-library/coronary-calcium-score-cac/": {
+      "refs": [
+        "acc-aha-lipids-2026",
+        "esc-lipids-2025",
+        "csi"
+      ]
+    },
+    "/health-library/stress-echo-vs-nuclear-stress-test/": {
+      "refs": [
+        "esc-ccs-2024",
+        "chestpain",
+        "csi"
+      ]
+    },
+    "/health-library/cardiac-mri-what-it-shows/": {
+      "refs": [
+        "esc-cm-2023",
+        "esc-hf-2026",
+        "csi"
+      ]
+    },
+    "/health-library/heart-check-up-raipur-tests-by-age/": {
+      "refs": [
+        "acc-aha-lipids-2026",
+        "who",
+        "nice-lipids",
+        "csi"
+      ]
+    },
+    "/health-library/diabetes-and-heart-disease/": {
+      "refs": [
+        "esc-dm-2023",
+        "acc-aha-lipids-2026",
+        "who",
+        "csi"
+      ]
+    },
+    "/health-library/diabetes-medicines-protect-heart-sglt2-glp1/": {
+      "refs": [
+        "esc-dm-2023",
+        "soul-2025",
+        "esc-hf-2026",
+        "csi"
+      ]
+    },
+    "/health-library/chronic-kidney-disease-heart-disease/": {
+      "refs": [
+        "kdigo-ckd-2024",
+        "esc-dm-2023",
+        "csi"
+      ]
+    },
+    "/health-library/tobacco-gutka-smoking-heart-arteries/": {
+      "refs": [
+        "who-tobacco",
+        "who",
+        "csi"
+      ]
+    },
+    "/health-library/exercise-with-heart-condition-safely/": {
+      "refs": [
+        "who-pa",
+        "esc-ccs-2024",
+        "csi"
+      ]
+    },
+    "/health-library/stress-sleep-apnoea-heart-risk/": {
+      "refs": [
+        "fda-osa-2024",
+        "esc-htn",
         "csi"
       ]
     }

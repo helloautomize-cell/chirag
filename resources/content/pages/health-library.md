@@ -8,9 +8,9 @@ description: "Doctor-reviewed guides on heart attacks, angioplasty, cath lab too
 redirectFrom: ["/blog/", "/category/uncategorized/"]
 ogImage: "/images/d-library.jpg"
 reviewer: "Dr. Chirag Agrawal"
-lastReviewed: "2026-12-25"
+lastReviewed: "2026-12-26"
 previewFile: "preview/library.html"
-wordCount: 3909
+wordCount: 4569
 ---
 
 Heart library
@@ -25,9 +25,105 @@ Articles
 
 Short reads on questions patients ask most.
 
-All 54 In the news 3 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 7 Cholesterol 6 Heart failure 6 Structural heart 6 Choosing a doctor 1
+All 66 In the news 3 Heart attack 6 After angioplasty 6 Cath lab tools 6 Heart rhythm 6 Heart tests 1 Blood pressure 7 Cholesterol 6 Heart failure 6 Structural heart 6 Advanced tests 6 Diabetes and lifestyle 6 Choosing a doctor 1
 
-[Latest Structural heart
+[Latest Diabetes and lifestyle
+
+### Stress, Snoring and Sleep Apnoea: Hidden Heart Risks
+
+Obstructive sleep apnoea causes repeated pauses in breathing during sleep, dropping oxygen and triggering surges in blood pressure and heart rate. It is linked with high...
+
+26 December 2026 5 min read](/health-library/stress-sleep-apnoea-heart-risk/)
+
+[Diabetes and lifestyle
+
+### Exercise With a Heart Condition: Staying Active Safely
+
+Regular physical activity benefits most people with heart conditions by improving fitness, blood pressure, sugar, cholesterol, weight and mood. People with known heart...
+
+25 December 2026 5 min read](/health-library/exercise-with-heart-condition-safely/)
+
+[Diabetes and lifestyle
+
+### Smoking, Gutka and Tobacco: What They Do to Your Arteries
+
+All forms of tobacco, including cigarettes, bidis, gutka and chewing tobacco, damage the heart and arteries. Tobacco harms the artery lining, speeds up plaque build-up,...
+
+24 December 2026 5 min read](/health-library/tobacco-gutka-smoking-heart-arteries/)
+
+[Diabetes and lifestyle
+
+### Chronic Kidney Disease and the Heart: The Two-Way Link
+
+Chronic kidney disease (CKD) raises the risk of heart attack, heart failure and stroke, and heart disease, especially heart failure, can reduce kidney function. High...
+
+23 December 2026 5 min read](/health-library/chronic-kidney-disease-heart-disease/)
+
+[Diabetes and lifestyle
+
+### Diabetes Medicines That Protect the Heart: SGLT2 and GLP-1
+
+SGLT2 inhibitors and GLP-1 receptor agonists are diabetes medicine classes that, in large trials, also reduced heart and kidney problems in certain people. SGLT2...
+
+22 December 2026 5 min read](/health-library/diabetes-medicines-protect-heart-sglt2-glp1/)
+
+[Diabetes and lifestyle
+
+### Diabetes and the Heart: Why Risk Rises and How to Protect It
+
+Diabetes raises the risk of heart attack, heart failure and stroke because high sugar damages blood vessels and speeds up plaque build-up, often alongside high blood...
+
+21 December 2026 13 min read](/health-library/diabetes-and-heart-disease/)
+
+[Advanced heart tests
+
+### Heart Check-Up in Raipur: Which Tests Matter at 30, 40 and 50+
+
+A sensible heart check-up usually starts with blood pressure, blood sugar or HbA1c, a lipid profile, weight and waist measurement, and a discussion of family history,...
+
+20 December 2026 5 min read](/health-library/heart-check-up-raipur-tests-by-age/)
+
+[Advanced heart tests
+
+### Cardiac MRI: When Doctors Order It and What It Shows
+
+Cardiac MRI uses a strong magnet and radio waves to create detailed images of the heart's structure, pumping and tissue. It is used to diagnose cardiomyopathy,...
+
+19 December 2026 5 min read](/health-library/cardiac-mri-what-it-shows/)
+
+[Advanced heart tests
+
+### Stress Echo vs Nuclear Stress Test: When a TMT Isn't Enough
+
+Stress echo and nuclear stress tests show whether part of the heart gets less blood during stress. A stress echo uses ultrasound images of heart muscle movement; a...
+
+18 December 2026 5 min read](/health-library/stress-echo-vs-nuclear-stress-test/)
+
+[Advanced heart tests
+
+### Coronary Calcium Score: Who Needs It and What It Means
+
+A coronary artery calcium (CAC) score is a quick CT scan, without contrast dye, that measures calcium in the heart arteries, a marker of plaque. It is mainly used for...
+
+17 December 2026 5 min read](/health-library/coronary-calcium-score-cac/)
+
+[Advanced heart tests
+
+### CT Coronary Angiography vs Invasive Angiography
+
+CT coronary angiography is a scan that images the heart arteries from outside the body, using X-rays and dye injected into an arm vein. Invasive angiography passes a...
+
+16 December 2026 5 min read](/health-library/ct-coronary-angiography-vs-invasive-angiography/)
+
+[Advanced heart tests
+
+### Advanced Heart Tests: CT Angiography, Calcium Score and More
+
+Advanced heart tests include CT coronary angiography, which shows narrowing in the heart arteries without a catheter; a coronary calcium score, which measures calcified...
+
+15 December 2026 12 min read](/health-library/advanced-heart-tests-ct-angiography-calcium-score/)
+
+[Structural heart
 
 ### Heart Murmur in a Child or Adult: What It Means and Next Steps
 
