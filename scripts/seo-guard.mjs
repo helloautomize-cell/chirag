@@ -10,10 +10,17 @@ if (!live) {
   process.exit(0);
 }
 
-const APP = path.join(process.cwd(), ".next", "server", "app");
+// A local build keeps its files in .next/server/app, a Vercel build in .next/output.
+const NEXT = path.join(process.cwd(), ".next");
+const first = (...files) => files.map((f) => path.join(NEXT, f)).find((f) => fs.existsSync(f));
 const errors = [];
 
-const robots = fs.readFileSync(path.join(APP, "robots.txt.body"), "utf8");
+const robotsFile = first("output/static/robots.txt", "server/app/robots.txt.body");
+if (!robotsFile) {
+  console.error("[seo-guard] build stopped: robots.txt not found in the build output");
+  process.exit(1);
+}
+const robots = fs.readFileSync(robotsFile, "utf8");
 let agents = [];
 let inRules = false;
 for (const raw of robots.split("\n")) {
@@ -38,8 +45,13 @@ const core = fs
   .map((l) => l.trim().replace(/^https?:\/\/[^/]+/, ""))
   .filter((u) => u && !/^\/(health-library|answers)\/./.test(u));
 for (const url of core) {
-  const file = path.join(APP, url === "/" ? "index.html" : `${url.slice(1, -1)}.html`);
-  if (!fs.existsSync(file)) errors.push(`${url} was not built`);
+  const name = url === "/" ? "index" : url.slice(1, -1);
+  const file = first(
+    `output/functions/${name}.prerender-fallback.html`,
+    `output/static/${name}.html`,
+    `server/app/${name}.html`,
+  );
+  if (!file) errors.push(`${url} was not built`);
   else if (/<meta[^>]+name="robots"[^>]+noindex/i.test(fs.readFileSync(file, "utf8")))
     errors.push(`${url} is noindex`);
 }
