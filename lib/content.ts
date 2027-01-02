@@ -46,6 +46,11 @@ const frontmatterSchema = z.object({
   ogImage: z.string().min(1),
   reviewer: z.string().optional(),
   lastReviewed: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  /** Last edit to the page itself, when later than the medical review. */
+  lastModified: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/)
+    .optional(),
   /** Publication (= doctor approval) date; answer pages carry it here. */
   datePublished: z
     .string()
@@ -191,6 +196,12 @@ function sitemapOrder(): string[] {
   } catch {
     return [];
   }
+}
+
+/** Date the page last changed: the later of its edit and review dates. */
+export function modifiedDate(p: ContentPage): string {
+  const m = p.fm.lastModified;
+  return m && m > p.fm.lastReviewed ? m : p.fm.lastReviewed;
 }
 
 let cache: ContentPage[] | null = null;

@@ -1,12 +1,13 @@
 ---
-title: "Heart Treatment in Raipur | Chirag Heart Care"
+title: "Heart Treatment in Raipur | Dr. Chirag Agrawal, Cardiologist"
 seoTitleBase: "Heart Treatment in Raipur"
-h1: "A ladder, not a leap."
+h1: "Heart treatment in Raipur."
 url: "/treatments/"
 type: "hub"
 description: "Heart treatment with Dr. Chirag Agrawal in Raipur: BP and cholesterol care, heart failure, angiography, angioplasty, pacemakers, valve and structural care."
 ogImage: "/images/s-angio.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/treatment.html"
 wordCount: 1566
@@ -14,9 +15,9 @@ wordCount: 1566
 
 Treatment and procedures
 
-# A ladder, not a leap.
+# Heart treatment in Raipur.
 
-Most heart care is medicine and habit, reviewed over years. Some people need a procedure through the wrist. A few need valve or structural care. You only climb a step when the step below is not enough, and you always know why.
+Most heart care is medicines and good habits, checked over years. Some people need a procedure through the wrist. A few need valve or structural care. You move to the next step only when the one before is not enough, and you always know why.
 
 [See every treatment](#all) [Angioplasty guide](/treatments/angioplasty-and-stents/)
 
@@ -52,7 +53,7 @@ Problems with the heart's doors and walls, watched closely and treated at the ri
 
 Every treatment
 
-## Seventeen ways we help.
+## All 17 treatments.
 
 Drag the row, or use the arrows. Press **+** on any card for the plain-words version.
 
@@ -178,7 +179,7 @@ The cath lab
 
 ### ICD and CRT
 
-Devices that protect against dangerous rhythms or coordinate a weak heart.
+Devices that protect against dangerous rhythms or help a weak heart beat together.
 
 ICDs and CRT devices are considered after careful echo, ECG and heart-failure review. Learn who benefits, how implantation works and what living with a device means.
 
@@ -220,7 +221,7 @@ Valves and structure
 
 Closing a suitable hole in the heart through a vein.
 
-Selected atrial septal defects can be closed with a device rather than open surgery. Echo measurements decide whether device closure is safe and worthwhile.
+Selected atrial septal defects can be closed with a device instead of open surgery. Echo measurements decide whether device closure is safe and worthwhile.
 
 [Read the full guide](/treatments/asd-device-closure/)
 
@@ -240,7 +241,7 @@ Drag
 
 Inside the cath lab
 
-## Less scary than it sounds.
+## What the cath lab is like.
 
 The cath lab is where angiography, angioplasty and pacemakers are done. Here is what most people are surprised to learn.
 
@@ -326,7 +327,7 @@ Most heart conditions have more than one reasonable path. This is how options ar
 
 ![Dr. Chirag Agrawal talking with a patient on a hospital ward round](/images/d-ward.jpg)
 
-“A good treatment plan is one you understand well enough to explain to your family.”
+"A good treatment plan is one you understand well enough to explain to your family."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 
@@ -338,7 +339,7 @@ Even after a stent or valve procedure, medicines remain part of long-term care. 
 
 ### Weighing benefit against risk
 
-Every treatment has benefits and risks. For each option, Dr. Chirag explains what it is expected to achieve, how likely that is, what could go wrong and how often, and what happens if you choose to wait.
+Every treatment has benefits and risks. For each option, Dr. Chirag explains what it should do for you and how likely that is. He also tells you what could go wrong, how often, and what happens if you choose to wait.
 
 Your own priorities matter: your age, other illnesses, work, family and how you feel about procedures. A decision that suits one person may not suit another with the same diagnosis.
 
@@ -350,7 +351,7 @@ Except in emergencies, there is usually time to think, discuss with family and a
 
 ### After treatment
 
-Recovery and follow-up are planned before any procedure: when to return, which medicines to take and for how long, when you can drive and work again, and which warning signs need a call.
+Recovery and follow-up are planned before any procedure. You will know when to return, which medicines to take and for how long. You will also know when you can drive and work again, and which warning signs need a call.
 
 Follow-up visits continue at the clinic, close to home, even when a procedure is done at a hospital cath lab.
 

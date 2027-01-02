@@ -1,12 +1,13 @@
 ---
-title: "Holter Monitoring in Raipur | Chirag Heart Care"
+title: "Holter Monitoring Test in Raipur | Dr. Chirag Agrawal"
 seoTitleBase: "Holter Monitoring in Raipur"
-h1: "Holter, catch it when it happens."
+h1: "Holter monitoring in Raipur."
 url: "/tests/holter-monitoring/"
 type: "test"
 description: "A Holter monitor records your heart rhythm for 24 to 48 hours to catch palpitations and dizzy spells that come and go. How it works and how to prepare."
 ogImage: "/images/s-holter.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/holter.html"
 wordCount: 1585
@@ -29,7 +30,7 @@ faqs:
 
 Heart test
 
-# Holter, catch it when it happens.
+# Holter monitoring in Raipur.
 
 Palpitations and dizzy spells rarely happen on the ECG couch. A Holter monitor records every heartbeat for a day or two while you live normally, so the moment you feel something can be matched to what your heart was doing.
 
@@ -39,7 +40,7 @@ Worn for 24 to 48 hours Pocket-sized recorder Symptom diary
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -209,13 +210,13 @@ If your symptom matches a rhythm problem on the tracing, there is a clear answer
 
 ### What the report shows
 
-The report lists the slowest, fastest and average heart rates, any pauses, and counts of extra beats from the upper chambers (atrial ectopics) and the lower chambers (ventricular ectopics). It also flags runs of fast rhythm, such as atrial fibrillation or supraventricular tachycardia, and any blocks in the heart's wiring.
+The report lists the slowest, fastest and average heart rates, and any pauses. It also counts extra beats from the upper chambers (atrial ectopics) and the lower chambers (ventricular ectopics). It also flags runs of fast rhythm, such as atrial fibrillation or supraventricular tachycardia, and any blocks in the heart's wiring.
 
 A small number of extra beats is normal in almost everyone. What matters is how many, what kind, whether they cluster into runs, and whether they match your symptoms. Your cardiologist puts these numbers into context with your echo and history.
 
 ### When a longer recording is needed
 
-If symptoms happen only once a week or once a month, a 24-hour Holter may simply miss them. In that case your doctor may suggest a longer recording of up to two weeks with a patch monitor, or an event recorder that you switch on when symptoms start.
+If symptoms happen only once a week or once a month, a 24-hour Holter may simply miss them. Then your doctor may suggest a longer recording of up to two weeks with a patch monitor. Another choice is an event recorder that you switch on when symptoms start.
 
 For rare but serious episodes such as unexplained fainting, a tiny implanted loop recorder placed under the skin can watch the rhythm for up to three years. The choice depends on how often your symptoms come.
 
@@ -243,9 +244,9 @@ After the recording is analysed, your doctor combines it with your symptoms, ECG
 
 When a rhythm problem is found, options range from medicines to procedures such as ablation or a pacemaker.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“Symptoms that come and go need a test that waits for them. That is exactly what a Holter does.”
+"Symptoms that come and go need a test that waits for them. That is exactly what a Holter does."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

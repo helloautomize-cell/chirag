@@ -1,4 +1,4 @@
-import { allPages } from "@/lib/content";
+import { allPages, modifiedDate } from "@/lib/content";
 import { SITE_URL } from "@/lib/seo/url";
 import { site } from "@/lib/site";
 
@@ -24,7 +24,7 @@ export async function GET(request: Request): Promise<Response> {
   const now = new Date();
   const all = new URL(request.url).searchParams.get("all") === "1";
   const recent = pages.filter(
-    (p) => now.getTime() - new Date(`${p.fm.lastReviewed}T00:00:00Z`).getTime() <= HOURS_48,
+    (p) => now.getTime() - new Date(`${modifiedDate(p)}T00:00:00Z`).getTime() <= HOURS_48,
   );
   // When a mass change makes more than half the site look new, the full
   // submit is capped to the weekly run (Mondays); other days submit just

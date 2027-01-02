@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "node scripts/indexnow.mjs",
+    "postbuild": "node scripts/seo-guard.mjs && node scripts/indexnow.mjs",
+    "images": "node scripts/images.mjs",
     "start": "next start",
     "lint": "eslint .",
     "format": "prettier --write ."

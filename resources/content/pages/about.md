@@ -1,13 +1,14 @@
 ---
-title: "About Dr. Chirag Agrawal, Cardiologist | Chirag Heart Care"
+title: "Dr. Chirag Agrawal, Interventional Cardiologist in Raipur"
 seoTitleBase: "About Dr. Chirag Agrawal, Cardiologist"
-h1: "Dr. Chirag Agrawal."
+h1: "Dr. Chirag Agrawal, cardiologist in Raipur."
 url: "/about/"
 type: "doctor"
 description: "Dr. Chirag Agrawal is an interventional cardiologist in Raipur: MBBS and MD gold medals, DM Cardiology from VMMC and Safdarjung. Training and approach."
 redirectFrom: ["/about-us/", "/author/drchiragcardiologist/"]
-ogImage: "/images/d-note.jpg"
+ogImage: "/images/dr-chirag-agrawal-cardiologist-raipur.webp"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/about.html"
 wordCount: 1563
@@ -15,9 +16,9 @@ wordCount: 1563
 
 Your cardiologist
 
-# Dr. Chirag Agrawal.
+# Dr. Chirag Agrawal, cardiologist in Raipur.
 
-An interventional cardiologist in Raipur, trained in Delhi, who looks after the whole arc of heart care: the first worrying ECG, the cath lab if it comes to that, and the years of check ups after.
+Dr. Chirag Agrawal is an interventional cardiologist in Raipur, trained in Delhi. He looks after you from the first worrying ECG, through the cath lab if you need it, to your check-ups for years after.
 
 In Hindi, patients also say: dil ke doctor, hriday rog visheshagya.
 
@@ -27,7 +28,7 @@ In Hindi, patients also say: dil ke doctor, hriday rog visheshagya.
 
 [Book a visit](/book/) [Where he sees patients](/locations-and-timings/)
 
-![Dr. Chirag Agrawal in a white coat at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal in a white coat at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
 ![Dr. Chirag in the cath lab, reading coronary images](/images/s-angio.jpg)
 
@@ -37,8 +38,8 @@ In the cath lab
 
 6+ years in practice
 
-MBBS **·** JNMC, DMIMS, Wardha **·** 2017 **✦** MD Medicine **·** Nalanda, Patna **·** 2022 **✦** DM Cardiology **·** VMMC and Safdarjung **·** 2025 **✦** Chirag Heart Care in Raipur and Bhilai **✦**
-MBBS **·** JNMC, DMIMS, Wardha **·** 2017 **✦** MD Medicine **·** Nalanda, Patna **·** 2022 **✦** DM Cardiology **·** VMMC and Safdarjung **·** 2025 **✦** Chirag Heart Care in Raipur and Bhilai **✦**
+MBBS **·** JNMC, DMIMS, Wardha **·** 2017 **·** MD Medicine **·** Nalanda, Patna **·** 2022 **·** DM Cardiology **·** VMMC and Safdarjung **·** 2025 **·** Chirag Heart Care in Raipur and Bhilai **·**
+MBBS **·** JNMC, DMIMS, Wardha **·** 2017 **·** MD Medicine **·** Nalanda, Patna **·** 2022 **·** DM Cardiology **·** VMMC and Safdarjung **·** 2025 **·** Chirag Heart Care in Raipur and Bhilai **·**
 
 In his words
 
@@ -57,10 +58,10 @@ Training
 ### Three degrees, two gold medals.
 
 **MBBS** Jawaharlal Nehru Medical College, DMIMS, Wardha, 2017. Graduated with nine distinctions.
-★ Gold medal
+ Gold medal
 
 **MD, Internal Medicine** Nalanda Medical College and Hospital, Patna, 2022. The whole body first, before the heart alone.
-★ Gold medal
+ Gold medal
 
 **DM, Cardiology** Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, 2025.
 
@@ -70,7 +71,7 @@ Experience
 
 6 +
 
-years treating heart patients after specialist training.
+years of clinical experience.
 
 In the cath lab
 
@@ -78,7 +79,7 @@ In the cath lab
 
 Angiography shows the narrowing. Angioplasty opens it with a small balloon, and a stent keeps it open. Where possible, through the wrist.
 
-Right now[See every OPD and timing →](/locations-and-timings/)
+Right now[See every OPD and timing](/locations-and-timings/)
 
 Where he sees patients
 
@@ -98,7 +99,7 @@ CGMC 17355/2026
 
 ![The lit signboard for Dr. Chirag Agrawal at Chirag Heart Care at Aarogya Hospital, Raipur](/images/sign.jpg)The sign at Chirag Heart Care at Aarogya Hospital, Shankar Nagar
 
-[Not sure if you need him? **Send your question or a photo of your report on WhatsApp.** Ask on WhatsApp →](#)
+[Not sure if you need him? **Send your question or a photo of your report on WhatsApp.** Ask on WhatsApp](#)
 
 Published work
 
@@ -126,7 +127,7 @@ How he practises
 
 ## Four things you can expect.
 
-Turn each card over. These are the habits behind every consultation, from a first visit to a follow-up years later.
+Turn each card over. He does these four things at every visit, first or follow-up.
 
 01
 
@@ -144,7 +145,7 @@ Your pulse, blood pressure and heart sounds are checked by the cardiologist you 
 
 Tap or hover to turn over
 
-### Why, what, and what else.
+### Why you need it, and the other options.
 
 Every test or procedure is explained first: why it is needed, what happens, and what the other options are. Then you decide.
 
@@ -216,13 +217,19 @@ In practice
 
 ## How Dr. Chirag works.
 
-Qualifications tell you where a doctor trained. This is about what a visit is actually like, and the principles behind it.
+This is what a visit with him is like, and why he works this way.
 
 ![Dr. Chirag Agrawal with a patient](/images/d-ward.jpg)
 
-“I would rather you ask twice than leave unsure.”
+"I would rather you ask twice than leave unsure."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
+
+### Facts about Dr. Chirag Agrawal
+
+Dr. Chirag Agrawal is a Consultant Interventional Cardiologist at Chirag Heart Care, Raipur and Bhilai. His degrees are MBBS, MD (Medicine) and DM (Cardiology). He is registered with the Chhattisgarh Medical Council, Reg. No. CGMC 17355/2026.
+
+He has 6+ years of clinical experience. He has done more than 1,000 coronary angioplasties and more than 100 pacemaker and ICD implants. He has published two case reports in medical journals and has given a heart health talk to the Sashastra Seema Bal in Bhilai.
 
 ### Explaining before treating
 
@@ -234,23 +241,23 @@ Families are welcome in the consultation room. Many decisions about the heart ar
 
 Dr. Chirag completed his MBBS at Jawaharlal Nehru Medical College, Datta Meghe Institute of Medical Sciences, Sawangi (Meghe), Wardha, in 2017 with nine distinctions and a gold medal. He completed his MD in Medicine at Nalanda Medical College and Hospital, Patna, in 2022 with a gold medal, and his DM in Cardiology at Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, in 2025.
 
-Training in a high-volume government hospital means seeing a very wide range of heart conditions, from common blood pressure problems to complex emergencies, and learning to make careful decisions when resources and time are limited.
+He trained in a busy government hospital. There he saw many kinds of heart problems, from common blood pressure to complex emergencies. He learned to decide carefully when time and resources are limited.
 
 ### From clinic to cath lab
 
-His work covers the full path of heart care: consultation and non-invasive tests such as ECG, echo and treadmill tests; prevention and long-term management of blood pressure, cholesterol and heart failure; and interventional procedures such as coronary angiography and angioplasty.
+He does consultations and simple tests such as ECG, echo and treadmill tests. He treats blood pressure, cholesterol and heart failure over the long term, and helps prevent heart disease. He also does procedures such as coronary angiography and angioplasty.
 
 Because the same doctor follows the patient from the first visit to the procedure and back, nothing is lost in handovers.
 
 ### Care across the region
 
-Alongside his Raipur OPD at Chirag Heart Care at Aarogya Hospital, Dr. Chirag holds regular OPDs in Bhilai and on set Sundays in other towns, so patients from across Chhattisgarh can be seen closer to home.
+Alongside his Raipur OPD at Chirag Heart Care at Aarogya Hospital, Dr. Chirag holds a regular OPD at Chirag Heart Care, Bhilai, so more patients in Chhattisgarh can see him closer to home.
 
-Follow-up questions and report reviews can often be handled on WhatsApp, saving patients from long journeys when a visit is not needed.
+Follow-up questions and report reviews can often be handled on WhatsApp, so patients need not travel far when a visit is not needed.
 
 ### Languages and comfort
 
-Consultations are held in Hindi and English. Patients are encouraged to ask questions in whichever language feels most comfortable.
+You can talk to him in Hindi or English. Ask your questions in the language you find easiest.
 
 If you would like a female staff member present during an examination, just ask.
 
@@ -264,7 +271,7 @@ Many patients are referred by their family doctors and continue to see them betw
 
 Chirag Heart Care coordinates emergency guidance and cath-lab care. Planned angiography, angioplasty and device procedures are done in the hospital cath lab. In a heart attack, quick angiography and primary angioplasty can save heart muscle, so time matters more than anything else.
 
-If you have severe chest pain, call Chirag Heart Care on +91 81200 12121 for guidance, or 108 or 112 for an ambulance, rather than waiting for an OPD appointment.
+If you have severe chest pain, call Chirag Heart Care on +91 81200 12121 for guidance, or 108 or 112 for an ambulance. Do not wait for an OPD appointment.
 
 ### What a follow-up looks like
 
@@ -280,9 +287,9 @@ When a new option may suit you, he will explain what is known about it, includin
 
 ### Why patients come
 
-People come for many reasons: a worrying ECG at a health check, chest pain on a morning walk, a parent with high blood pressure that will not settle, or a family history that has never been checked. Some come after a heart attack or stent for long-term care.
+People come for many reasons. It may be a worrying ECG at a health check, or chest pain on a morning walk. It may be a parent whose blood pressure stays high, or a family history that was never checked. Some come after a heart attack or stent for long-term care.
 
-Whatever the reason, the aim of each visit is the same: a clear answer, a plan you understand and someone to ask when questions come up later.
+Each visit has the same aim. You get a clear answer, a plan you understand, and someone to ask when you have questions later.
 
 ### Honest about uncertainty
 
@@ -298,7 +305,7 @@ If a test was done recently elsewhere and is reliable, it does not need to be re
 
 ### A note on reviews and claims
 
-You will not find words like "top" or "number one" on this site. Indian medical guidelines discourage doctors from advertising themselves that way, and patients deserve facts rather than slogans.
+You will not find words like "top" or "number one" on this site. Indian medical guidelines discourage doctors from advertising themselves that way, and patients deserve facts, not slogans.
 
 What you will find is plain information about qualifications, where and when Dr. Chirag sees patients, and how each test and treatment works, so you can make your own choice.
 
@@ -312,7 +319,7 @@ For emergencies, always call Chirag Heart Care on +91 81200 12121, or 108 or 112
 
 If something could be explained better or a visit could run more smoothly, please say so. Patient feedback shapes how the clinic works, from booking to follow-up.
 
-## Trained in Delhi. Conferred on a national stage.
+## DM Cardiology, New Delhi.
 
 Dr. Chirag received his DM in Cardiology at the convocation of Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi. The chief guest was Shri C.P. Radhakrishnan, Hon'ble Vice President of India, and the convocation was presided over by Shri Jagat Prakash Nadda, Union Minister of Health and Family Welfare.
 

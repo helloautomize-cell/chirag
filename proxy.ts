@@ -4,7 +4,8 @@ import { SITE_URL } from "@/lib/seo/url";
 /**
  * Request-time routing (Next 16 "proxy", formerly middleware):
  * 1. Production only: 308 non-Vercel hosts that are not the canonical
- *    host (www vs non-www) to SITE_URL. *.vercel.app serves directly.
+ *    host (www vs non-www) to SITE_URL. *.vercel.app serves directly,
+ *    with X-Robots-Tag: noindex so only the real domain is indexed.
  * 2. 410 Gone for old WordPress paths, with X-Robots-Tag: noindex so
  *    Google drops them quickly.
  * 3. /<page path>.md -> the markdown mirror route handler.
@@ -45,6 +46,8 @@ export function proxy(request: NextRequest): NextResponse {
     }
   }
 
+  const isVercelApp = (request.headers.get("host") ?? "").endsWith(".vercel.app");
+
   if (isGone(pathname)) {
     return new NextResponse("Gone", {
       status: 410,
@@ -60,7 +63,9 @@ export function proxy(request: NextRequest): NextResponse {
     });
   }
 
-  return NextResponse.next();
+  const response = NextResponse.next();
+  if (isVercelApp) response.headers.set("X-Robots-Tag", "noindex");
+  return response;
 }
 
 export const config = {

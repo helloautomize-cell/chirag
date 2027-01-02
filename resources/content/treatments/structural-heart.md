@@ -1,13 +1,14 @@
 ---
 title: "Structural Heart Care in Raipur | Chirag Heart Care"
 seoTitleBase: "Structural Heart Care in Raipur"
-h1: "Structural care, closing the gaps."
+h1: "Structural heart care in Raipur."
 url: "/treatments/structural-heart/"
 type: "procedure"
 description: "Structural heart care for holes and other structural problems, often closed with a device through a vein instead of open surgery. Who it suits."
 redirectFrom: ["/structural-heart-interventions-in-raipur/"]
 ogImage: "/images/s-struct.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/structural-heart.html"
 wordCount: 1584
@@ -36,7 +37,7 @@ faqs:
 
 Valves and structure
 
-# Structural care, closing the gaps.
+# Structural heart care in Raipur.
 
 Some heart problems are about the heart's build: holes between chambers, leaks, or openings that should have closed. Some can be closed or repaired with devices passed through a vein, without opening the chest. Every case is assessed in detail first.
 
@@ -44,7 +45,7 @@ Holes and leaks Often through a vein Detailed imaging first
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -194,7 +195,7 @@ Many holes in the heart can now be closed through a vein, without open surgery.
 
 ### What "structural" means
 
-Structural heart disease covers problems with the build of the heart rather than its arteries: holes between chambers, narrowed or leaking valves, and abnormal openings or pouches. Some are present from birth; others develop with age.
+Structural heart disease means a problem in the build of the heart, not in its arteries. It may be a hole between chambers, a narrow or leaking valve, or an abnormal opening or pouch. Some are present from birth; others develop with age.
 
 Many of these problems used to need open-heart surgery. Today, a growing number can be treated through a thin tube passed from a vein or artery in the leg or wrist.
 
@@ -202,13 +203,13 @@ Many of these problems used to need open-heart surgery. Today, a growing number 
 
 An atrial septal defect (ASD) or patent foramen ovale (PFO), holes in the wall between the upper chambers, can often be closed with an umbrella-like device. A patent ductus arteriosus (PDA), a channel that should have closed after birth, can be sealed with a coil or plug.
 
-Other options include TAVI for aortic stenosis, balloon valvotomy for mitral stenosis and, in selected patients, devices that close the left atrial appendage to lower stroke risk when blood thinners are unsafe.
+Other options are TAVI for aortic stenosis and balloon valvotomy for mitral stenosis. In selected patients, a device can close the left atrial appendage to lower stroke risk when blood thinners are unsafe.
 
 ### Choosing the right patient
 
 Not every hole needs closing, and not every patient suits a catheter procedure. The size and position of the defect, its effect on the heart and lungs, the anatomy around it and the patient's overall health all matter.
 
-Detailed imaging is needed first, often a transoesophageal echo (a probe passed down the food pipe under sedation) or a CT scan, to measure the defect and plan the device size.
+Detailed scans are needed first to measure the defect and plan the device size. This is often a transoesophageal echo (a probe passed down the food pipe under sedation) or a CT scan.
 
 ### What recovery looks like
 
@@ -252,9 +253,9 @@ Most people feel no difference in daily life after a hole is closed, apart from 
 
 For six months, until the device is fully covered by the body's own tissue, you may be advised to take antibiotics before dental work. After that, normal life continues with routine yearly checks. Contact the clinic if you notice new palpitations, chest pain or breathlessness at any time.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“Closing a hole through a vein can spare a patient open-heart surgery. Choosing the right patient is the key.”
+"Closing a hole through a vein can spare a patient open-heart surgery. Choosing the right patient is the key."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

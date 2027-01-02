@@ -1,0 +1,415 @@
+{
+ "/images/casual.jpg": {
+  "w": 360,
+  "h": 360
+ },
+ "/images/consult.jpg": {
+  "w": 900,
+  "h": 432,
+  "v": [
+   480,
+   800,
+   900
+  ]
+ },
+ "/images/d-explain.jpg": {
+  "w": 819,
+  "h": 1024,
+  "v": [
+   480,
+   800,
+   819
+  ]
+ },
+ "/images/d-library.jpg": {
+  "w": 819,
+  "h": 1024,
+  "v": [
+   480,
+   800,
+   819
+  ]
+ },
+ "/images/d-note.jpg": {
+  "w": 869,
+  "h": 1086,
+  "v": [
+   480,
+   800,
+   869
+  ]
+ },
+ "/images/d-opd.jpg": {
+  "w": 819,
+  "h": 1024,
+  "v": [
+   480,
+   800,
+   819
+  ]
+ },
+ "/images/d-phone.jpg": {
+  "w": 819,
+  "h": 1024,
+  "v": [
+   480,
+   800,
+   819
+  ]
+ },
+ "/images/d-ward.jpg": {
+  "w": 819,
+  "h": 1024,
+  "v": [
+   480,
+   800,
+   819
+  ]
+ },
+ "/images/desk.jpg": {
+  "w": 620,
+  "h": 775
+ },
+ "/images/dr-chirag-agrawal-cardiologist-raipur.webp": {
+  "w": 560,
+  "h": 890
+ },
+ "/images/dr-chirag-avatar.jpg": {
+  "w": 360,
+  "h": 360
+ },
+ "/images/hospital.jpg": {
+  "w": 760,
+  "h": 695,
+  "v": [
+   480,
+   760
+  ]
+ },
+ "/images/og-default.jpg": {
+  "w": 1200,
+  "h": 630
+ },
+ "/images/press/cath-1.jpg": {
+  "w": 1600,
+  "h": 800,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/cath-2.jpg": {
+  "w": 1600,
+  "h": 800,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/cath-3.jpg": {
+  "w": 1600,
+  "h": 800,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/clip-angioplasty-hindi.jpg": {
+  "w": 989,
+  "h": 1280,
+  "v": [
+   480,
+   800,
+   989
+  ]
+ },
+ "/images/press/clip-blood-thinners.jpg": {
+  "w": 1280,
+  "h": 876,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/clip-emotional.jpg": {
+  "w": 1280,
+  "h": 936,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/clip-experts.jpg": {
+  "w": 1600,
+  "h": 1501,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/clip-heart-day-camp.jpg": {
+  "w": 755,
+  "h": 612
+ },
+ "/images/press/clip-world-heart-day.jpg": {
+  "w": 808,
+  "h": 1280,
+  "v": [
+   480,
+   800,
+   808
+  ]
+ },
+ "/images/press/convocation.jpg": {
+  "w": 1360,
+  "h": 1020,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-audience-2.jpg": {
+  "w": 1280,
+  "h": 960,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-audience-3.jpg": {
+  "w": 1280,
+  "h": 960,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-audience.jpg": {
+  "w": 1280,
+  "h": 960,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-felicitation-2.jpg": {
+  "w": 1280,
+  "h": 852,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-felicitation.jpg": {
+  "w": 1280,
+  "h": 934,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-podium.jpg": {
+  "w": 960,
+  "h": 1280,
+  "v": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/images/press/ssb-talk-2.jpg": {
+  "w": 1280,
+  "h": 960,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-talk.jpg": {
+  "w": 1280,
+  "h": 960,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/press/ssb-welcome.jpg": {
+  "w": 960,
+  "h": 1280,
+  "v": [
+   480,
+   800,
+   960
+  ]
+ },
+ "/images/reception.jpg": {
+  "w": 800,
+  "h": 631,
+  "v": [
+   480,
+   800
+  ]
+ },
+ "/images/s-abpm.jpg": {
+  "w": 1671,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-angio.jpg": {
+  "w": 1536,
+  "h": 864,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-bp.jpg": {
+  "w": 1536,
+  "h": 864,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-chd.jpg": {
+  "w": 1536,
+  "h": 864,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-doppler.jpg": {
+  "w": 1670,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-ecg.jpg": {
+  "w": 1672,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-echo.jpg": {
+  "w": 1536,
+  "h": 864,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-hf.jpg": {
+  "w": 1199,
+  "h": 674,
+  "v": [
+   480,
+   800,
+   1199
+  ]
+ },
+ "/images/s-holter.jpg": {
+  "w": 1671,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-lipid.jpg": {
+  "w": 1670,
+  "h": 942,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-pace.jpg": {
+  "w": 1672,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-prev.jpg": {
+  "w": 1670,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-risk.jpg": {
+  "w": 1536,
+  "h": 864,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-struct.jpg": {
+  "w": 1672,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-tmt.jpg": {
+  "w": 1672,
+  "h": 941,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/s-valve.jpg": {
+  "w": 1536,
+  "h": 864,
+  "v": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/images/sign.jpg": {
+  "w": 560,
+  "h": 553
+ }
+}

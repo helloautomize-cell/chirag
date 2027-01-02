@@ -1,13 +1,14 @@
 ---
 title: "Preventive Cardiology in Raipur | Chirag Heart Care"
 seoTitleBase: "Preventive Cardiology in Raipur"
-h1: "Prevention, written for your life."
+h1: "Preventive heart care in Raipur."
 url: "/treatments/prevention-plan/"
 type: "treatment"
-description: "A written heart prevention plan for people with risk but no symptoms: food, walking, sleep, tobacco and check ups, built around your life in Raipur."
+description: "A written heart prevention plan for people with risk but no symptoms: food, walking, sleep, tobacco and check ups, made for your daily life in Raipur."
 redirectFrom: ["/preventive-and-lifestyle-cardiology-in-raipur/"]
 ogImage: "/images/s-prev.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/prevention.html"
 wordCount: 1588
@@ -34,15 +35,15 @@ faqs:
 
 Everyday care
 
-# Prevention, written for your life.
+# Preventive heart care in Raipur.
 
-For people with risk but no symptoms yet, the most useful thing is a written plan: what to eat, how much to move, what to stop, and when to recheck. Built around your work, your family and your food, not a generic leaflet.
+If you have risk but no symptoms yet, a written plan helps most. It says what to eat, how much to move, what to stop, and when to recheck. Built around your work, your family and your food, not a generic leaflet.
 
 For people without symptoms A written plan Clear recheck dates
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -200,7 +201,7 @@ Daily movement is one of the strongest protections for the heart.
 
 Large studies across many countries, including India, show that a handful of factors explain most heart attacks: smoking, high cholesterol, high blood pressure, diabetes, waist size, diet, physical activity, alcohol and stress. Each one can be changed or controlled.
 
-Preventive cardiology means finding which of these matter most for you and working on them in an order that makes sense, before the arteries are badly damaged.
+Preventive cardiology means finding which of these matter most for you. Then you work on them in a sensible order, before the arteries are badly damaged.
 
 ### Movement that fits your day
 
@@ -256,9 +257,9 @@ Everyone should know a handful of personal numbers: blood pressure, LDL choleste
 
 As a general guide, aim for blood pressure under 130/80, a waist under 90 cm for men and 80 cm for women, and HbA1c under 5.7 percent if you do not have diabetes. Your cholesterol target depends on your overall risk, which your doctor will explain.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“Prevention is quiet work. Its success is the heart attack that never happens.”
+"Prevention is quiet work. Its success is the heart attack that never happens."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

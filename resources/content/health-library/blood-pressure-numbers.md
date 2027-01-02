@@ -17,7 +17,7 @@ Blood pressure
 
 # How to read your blood pressure numbers: what is normal, what is not
 
-![](/images/whitecoat.jpg)**Dr. Chirag Agrawal** Interventional cardiologist Published 10 September 2026 4 min read
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)**Dr. Chirag Agrawal** Interventional cardiologist Published 10 September 2026 4 min read
 
 In this article
 
@@ -137,7 +137,7 @@ An early check lets a cardiologist decide whether you need lifestyle changes, me
 
 Share [WhatsApp](#) *Copy link*
 
-![Dr. Chirag Agrawal](/images/whitecoat.jpg)Written by
+![Dr. Chirag Agrawal](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written by
 
 ### Dr. Chirag Agrawal
 

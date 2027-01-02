@@ -1,13 +1,14 @@
 ---
 title: "Pacemaker Implantation in Raipur | Chirag Heart Care"
 seoTitleBase: "Pacemaker Implantation in Raipur"
-h1: "Pacemaker, a steady beat."
+h1: "Pacemaker implantation in Raipur."
 url: "/treatments/pacemaker/"
 type: "procedure"
 description: "A pacemaker steadies a slow or paused heartbeat. Who needs one, how it is implanted, the first weeks after and living with the device day to day."
 redirectFrom: ["/pacemaker-implantation-in-raipur/"]
 ogImage: "/images/s-pace.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/pacemaker.html"
 wordCount: 1576
@@ -34,7 +35,7 @@ faqs:
 
 The cath lab
 
-# Pacemaker, a steady beat.
+# Pacemaker implantation in Raipur.
 
 A pacemaker is a small device placed under the skin below the collarbone. It watches every heartbeat and steps in only when your own rhythm is too slow or pauses, so dizziness and blackouts stop.
 
@@ -42,7 +43,7 @@ Matchbox-sized device Lasts for years Regular checks
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -217,7 +218,7 @@ The battery usually lasts 8 to 12 years. When it runs low, the device is replace
 
 A single-chamber pacemaker has one lead, usually in the right lower chamber. A dual-chamber device has two leads, helping the upper and lower chambers stay in step, which feels more natural for many people.
 
-A biventricular pacemaker (CRT) has three leads and is used in some people with heart failure to coordinate the pumping chambers.
+A biventricular pacemaker (CRT) has three leads and is used in some people with heart failure to make the pumping chambers beat together.
 
 ### Pacemaker and daily technology
 
@@ -227,13 +228,13 @@ Many modern pacemakers can send data to the clinic remotely, reducing the need f
 
 ### Signs to report after the procedure
 
-Redness, swelling, warmth or discharge at the wound, fever, or a wound that will not heal should be checked quickly, as infection can spread to the device.
+Get checked quickly if you have fever, or redness, swelling, warmth or discharge at the wound, or if it will not heal. Infection can spread to the device.
 
 Hiccups that do not stop, dizziness, fainting or a return of the old symptoms may mean the device needs adjustment. The clinic can check it within minutes.
 
 ### Driving and work
 
-Most people can drive again about one week after a pacemaker if they did not have fainting spells before, and after a longer period if they did. Your doctor will advise you.
+Most people can drive again about one week after a pacemaker if they did not faint before. If they did faint, the wait is longer. Your doctor will advise you.
 
 Most office work can resume within a week. Jobs involving heavy lifting or strong electromagnetic fields may need a longer break or adjustments.
 
@@ -243,15 +244,15 @@ A slow heart rate on its own, especially in fit people or during sleep, often ne
 
 Sometimes a medicine is the cause of a slow rhythm. Adjusting or stopping it, under supervision, may be enough. Your doctor will check this before recommending a pacemaker.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“Most people forget they have a pacemaker, which is exactly how it should be.”
+"Most people forget they have a pacemaker, which is exactly how it should be."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 
 The risks
 
-## Honest, not frightening.
+## The risks, in plain words.
 
 Pacemaker placement is a common, generally safe procedure.
 

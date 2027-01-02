@@ -20,6 +20,17 @@ const LOCAL_SITEMAPS = [
 
 const log = (msg) => console.log(`[indexnow] ${msg}`);
 
+// Only pages changed in the last few days, by sitemap lastmod. A sitemap
+// without lastmod dates is submitted in full.
+const CHANGED_DAYS = 3;
+function changedOnly(xml) {
+  const since = new Date(Date.now() - CHANGED_DAYS * 864e5).toISOString().slice(0, 10);
+  return xml.replace(/<url>[\s\S]*?<\/url>/g, (block) => {
+    const mod = block.match(/<lastmod>([^<]+)/)?.[1];
+    return mod && mod.slice(0, 10) < since ? "" : block;
+  });
+}
+
 function locs(xml) {
   return [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)].map((m) =>
     m[1].replace(/&amp;/g, "&").trim(),
@@ -63,7 +74,7 @@ async function collectUrls(signal) {
       if (urls.length >= MAX_URLS) break;
     }
   } else {
-    urls = locs(xml);
+    urls = locs(changedOnly(xml));
   }
 
   const onHost = (list) =>
@@ -76,7 +87,7 @@ async function collectUrls(signal) {
     });
 
   let result = onHost(urls);
-  if (result.length === 0 && !source.startsWith("https://")) {
+  if (!/<lastmod>/.test(xml) && result.length === 0 && !source.startsWith("https://")) {
     // Local sitemap had no URLs on the canonical host; use the live one.
     source = `https://${HOST}/sitemap.xml`;
     result = onHost(locs(await fetchText(source, signal)));

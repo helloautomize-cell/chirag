@@ -1,13 +1,14 @@
 ---
-title: "Color Doppler Test in Raipur | Chirag Heart Care"
+title: "Color Doppler Ultrasound in Raipur | Dr. Chirag Agrawal"
 seoTitleBase: "Color Doppler Test in Raipur"
-h1: "Color Doppler, see the flow."
+h1: "Color Doppler test in Raipur."
 url: "/tests/color-doppler/"
 type: "test"
 description: "Color Doppler ultrasound shows blood flow in the heart and in the arteries and veins of the neck and legs. Uses, preparation and what to expect."
 redirectFrom: ["/color-doppler-test-in-raipur/"]
 ogImage: "/images/s-doppler.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/doppler.html"
 wordCount: 1580
@@ -34,7 +35,7 @@ faqs:
 
 Heart test
 
-# Color Doppler, see the flow.
+# Color Doppler test in Raipur.
 
 A Doppler study adds colour to an ultrasound scan, so the direction and speed of blood flow can be seen. It shows leaky valves and holes in the heart, and narrowed or blocked arteries and veins in the neck and legs.
 
@@ -42,7 +43,7 @@ A Doppler study adds colour to an ultrasound scan, so the direction and speed of
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -204,7 +205,7 @@ Colour on the screen shows the direction and speed of blood flow.
 
 Doppler ultrasound measures how sound waves change when they bounce off moving blood. Blood flowing towards the probe is shown in one colour, usually red, and blood flowing away in another, usually blue. Fast, turbulent flow shows as a mix of bright colours.
 
-This lets the doctor see not just the shape of a vessel or valve but how blood actually moves through it: whether it flows smoothly, speeds up through a narrowing, or leaks backwards through a valve that does not close fully.
+The doctor can see the shape of a vessel or valve and how blood moves through it. Blood may flow smoothly, speed up through a narrowing, or leak backwards through a valve that does not close fully.
 
 ### Doppler of the heart
 
@@ -216,7 +217,7 @@ It also estimates the pressure in the lungs' blood vessels, which is important i
 
 The carotid arteries in the neck carry blood to the brain. A carotid Doppler looks for fatty plaque and narrowing in these arteries. It is often advised after a stroke or mini-stroke, before heart surgery, or in people with several risk factors such as diabetes, smoking and high cholesterol.
 
-Finding plaque in the neck arteries is also a signal that the same process may be happening in the heart's arteries, which can change how strongly cholesterol and blood pressure are treated.
+Plaque in the neck arteries is a sign that the heart's arteries may have it too. This can change how strongly cholesterol and blood pressure are treated.
 
 ### Doppler of the legs
 
@@ -244,7 +245,7 @@ Before heart surgery, a carotid Doppler checks the neck arteries, since narrowin
 
 ### After the scan
 
-If the Doppler shows plaque or narrowing, the next steps usually include tighter control of cholesterol, blood pressure and sugar, stopping tobacco and sometimes a blood thinner.
+If the Doppler shows plaque or narrowing, you usually need tighter control of cholesterol, blood pressure and sugar. You also need to stop tobacco, and sometimes take a blood thinner.
 
 Severe narrowing of the neck arteries may need a procedure to reduce stroke risk. A clot in a leg vein is treated with blood thinners, usually for at least three months.
 
@@ -254,9 +255,9 @@ Strokes caused by narrowed neck arteries can sometimes be prevented. People with
 
 Sudden weakness, facial drooping or slurred speech is an emergency. Call Chirag Heart Care on +91 81200 12121 straight away, or 108 or 112 for an ambulance.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“Seeing how the blood moves tells us far more than a still picture ever could.”
+"Seeing how the blood moves tells us far more than a still picture ever could."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

@@ -37,7 +37,10 @@ var R=document.documentElement;R.classList.add('js');
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
 var WA='${site.whatsapp}';
-function wa(m){return 'https://wa.me/'+WA+(m?'?text='+encodeURIComponent(m):'')}
+/* a question sent from a page names that page, so the clinic knows the source */
+function fromPage(m){if(!m||/chiragheartcare\\.com|page:/i.test(m)||/:\\s*$/.test(m))return m;
+  var h=document.querySelector('main h1');return h?m+'\\nPage: '+h.textContent.replace(/\\s+/g,' ').trim():m}
+function wa(m){m=fromPage(m);return 'https://wa.me/'+WA+(m?'?text='+encodeURIComponent(m):'')}
 function ist(){return new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000)}
 var PLACES=${placesJs};
 function runsOn(p,d){return p.days.indexOf(d.getDay())>-1}
@@ -47,8 +50,11 @@ function status(id){var d=ist(),m=d.getHours()*60+d.getMinutes(),open=[],next=nu
   for(var k=0;k<40&&!next;k++){var dd=new Date(d.getTime()+k*864e5);
     L.forEach(function(p){if(!runsOn(p,dd))return;p.slots.forEach(function(s){if(k===0&&s[0]<=m)return;var t=k*1440+s[0]-m;if(!next||t<next.t)next={p:p,s:s,t:t,day:k,date:dd}})})}
   return{open:open,next:next,now:d,min:m}}
-/* GA4 exists only after cookie consent; events drop silently before that */
-function track(n,p){if(typeof window.gtag==='function')window.gtag('event',n,p||{})}
+/* Named events with the page path. gtag exists only after cookie consent;
+   before that the event stays in the page's own dataLayer. */
+function track(n,p){p=p||{};p.page_path=location.pathname;
+  if(typeof window.gtag==='function')window.gtag('event',n,p);
+  else{window.dataLayer=window.dataLayer||[];var e={event:n};for(var k in p)e[k]=p[k];window.dataLayer.push(e)}}
 window.CHC={reduce:reduce,clamp:clamp,wa:wa,ist:ist,PLACES:PLACES,runsOn:runsOn,fmt:fmt,status:status,track:track};
 /* everything below needs the parsed DOM; this script sits at body top */
 function ready(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn)}
@@ -143,8 +149,10 @@ function bookInit(form){
     if(hp&&hp.value){e.preventDefault();e.stopImmediatePropagation();return}
     var errs=val();
     if(errs.length){e.preventDefault();e.stopImmediatePropagation();showErrs(errs);return}
+    if(navigator.onLine===false){e.preventDefault();e.stopImmediatePropagation();showErrs([['f-name','You are offline. Your details are still here. Connect to the internet and press Send again.']]);return}
     hideErrs();
     if(minor&&minor.checked)a.href=withGuardian(a.href);
+    track('form_submit',{form_type:'booking_whatsapp'});
     track('generate_lead',{form_type:'booking_whatsapp'});
     sentPanel(a.href)},true)});
   /* prefill from the page the visitor came from */
@@ -168,13 +176,13 @@ function initPage(){
   document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
   live();
   document.querySelectorAll('a[href^="tel:"]').forEach(function(a){if(a.__t)return;a.__t=1;
-    a.addEventListener('click',function(){track('call_click',{placement:placeOf(a)})})});
+    a.addEventListener('click',function(){track('click_call',{placement:placeOf(a)})})});
   document.querySelectorAll('a[href*="google.com/maps"],a[href*="maps.app.goo.gl"]').forEach(function(a){if(a.__t)return;a.__t=1;
     a.addEventListener('click',function(){track('directions_click',{placement:placeOf(a)})})});
   document.querySelectorAll('a[href="/book/"],a[href="#book"]').forEach(function(a){if(a.__t)return;a.__t=1;
     a.addEventListener('click',function(){track('book_click',{placement:placeOf(a)})})});
   document.querySelectorAll('a[data-wa],a[href*="wa.me"]').forEach(function(a){if(a.__t)return;a.__t=1;
-    a.addEventListener('click',function(){track('whatsapp_click',{placement:placeOf(a)})})});
+    a.addEventListener('click',function(){track('click_whatsapp',{placement:placeOf(a)})})});
   if(!reduce&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('.mag').forEach(function(b){if(b.__m)return;b.__m=1;
     b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();
       b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});

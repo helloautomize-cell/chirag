@@ -17,7 +17,7 @@ Heart tests
 
 # What is an ECG test? Everything you need to know
 
-![](/images/whitecoat.jpg)**Dr. Chirag Agrawal** Interventional cardiologist Published 13 April 2026 3 min read
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)**Dr. Chirag Agrawal** Interventional cardiologist Published 13 April 2026 3 min read
 
 In this article
 
@@ -112,7 +112,7 @@ If you need an ECG test in Raipur, you can book one at Chirag Heart Care and hav
 
 Share [WhatsApp](#) *Copy link*
 
-![Dr. Chirag Agrawal](/images/whitecoat.jpg)Written by
+![Dr. Chirag Agrawal](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written by
 
 ### Dr. Chirag Agrawal
 

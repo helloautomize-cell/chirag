@@ -300,7 +300,7 @@ def build_article(a, template, cards, prev, nxt):
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/health-library/">Library</a><span>/</span><span>{TOPIC}</span></nav>
 <span class="topic">{TOPIC}</span>
 <h1 id="h1" class="rise">{E(a["title"])}</h1>
-<div class="bmeta rv d1"><img src="/images/whitecoat.jpg" alt="" width="46" height="46"><span><b>Dr. Chirag Agrawal</b>Interventional cardiologist</span><span class="sep"></span><span>Published <time datetime="{DATE}">{DATE_H}</time></span><span class="sep"></span><span>{a["read"]} min read</span></div></div>
+<div class="bmeta rv d1"><img src="/images/dr-chirag-agrawal-cardiologist-raipur.webp" alt="" width="46" height="46"><span><b>Dr. Chirag Agrawal</b>Interventional cardiologist</span><span class="sep"></span><span>Published <time datetime="{DATE}">{DATE_H}</time></span><span class="sep"></span><span>{a["read"]} min read</span></div></div>
 {cover}</div></section>"""
     asf = (f'<div class="pz-asf rv"><button type="button" {build.lb_attrs(p["img"], p["alt"], build.press_cap(p))} aria-label="Open the clipping"><img src="{p["img"]}" alt="" loading="lazy"></button>'
            f'<div><small>As featured in {E(p["outlet"])} · {E(p["date"])}</small><b>This article grew out of Dr. Chirag\'s piece "{E(p["title"])}". '
@@ -315,7 +315,7 @@ def build_article(a, template, cards, prev, nxt):
     ktk = '<div class="ktk rv"><h2 id="key-takeaways">Key Takeaways</h2><ul>' + "".join(f"<li>{E(t)}</li>" for t in a["takeaways"]) + "</ul></div>"
     share = (f'<div class="share"><span>Share</span><a target="_blank" rel="noopener" data-share="{E(a["title"])} " href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12Z"/></svg>WhatsApp</a>'
              '<button type="button" id="copyl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7ZM14 3v4h4M9 13h6M9 17h6"/></svg><em style="font-style:normal">Copy link</em></button></div>')
-    author = '<div class="author"><img src="/images/whitecoat.jpg" alt="Dr. Chirag Agrawal" width="84" height="84" loading="lazy"><div><small>Written by</small><h3>Dr. Chirag Agrawal</h3><p>Interventional cardiologist. MBBS, MD (Medicine), DM (Cardiology), VMMC and Safdarjung Hospital, Delhi. <a href="/about/">About Dr. Chirag</a></p></div></div>'
+    author = '<div class="author"><img src="/images/dr-chirag-agrawal-cardiologist-raipur.webp" alt="Dr. Chirag Agrawal" width="84" height="84" loading="lazy"><div><small>Written by</small><h3>Dr. Chirag Agrawal</h3><p>Interventional cardiologist. MBBS, MD (Medicine), DM (Cardiology), VMMC and Safdarjung Hospital, Delhi. <a href="/about/">About Dr. Chirag</a></p></div></div>'
     pn = (f'<nav class="pn2" aria-label="More articles"><a href="{prev[0]}"><small>Previous</small><b>{E(prev[1])}</b></a>'
           f'<a class="nx" href="{nxt[0]}"><small>Next</small><b>{E(nxt[1])}</b></a></nav>')
     rel_cards = []

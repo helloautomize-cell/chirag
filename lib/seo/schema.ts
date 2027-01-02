@@ -2,7 +2,8 @@ import type { Graph } from "schema-dts";
 import { site } from "../site";
 import { SITE_URL, abs } from "./url";
 import type { ContentPage } from "../content";
-import { allPages } from "../content";
+import { allPages, modifiedDate } from "../content";
+import { previewFor } from "../preview";
 import { referenceUrls } from "./references";
 
 /**
@@ -20,6 +21,7 @@ const IDS = {
   organization: `${SITE_URL}/#organization`,
   clinic: `${SITE_URL}/#clinic`,
   physician: `${SITE_URL}/#dr-chirag-agrawal`,
+  photo: `${SITE_URL}/#doctor-photo`,
 } as const;
 
 const LOGO = abs("/images/brand/chirag-logo.svg");
@@ -32,21 +34,17 @@ const PROFILES = [
 );
 
 /* Registry homepages are not profiles of the doctor, so they stay out of
-   sameAs. The registration number sits in `identifier` (still to be
-   confirmed with the doctor: council and number). */
+   sameAs. The registration number sits in `identifier` with its council. */
 
 /* Public professional profiles - physician sameAs only, not clinic/org.
    ORCID 0009-0008-6836-7470 verified against the EHJ Case Reports paper. */
 const ORCID_URL = "https://orcid.org/0009-0008-6836-7470";
 const PHYSICIAN_SAMEAS = [
-  "https://www.linkedin.com/in/dr-chirag-agrawal-ab2b8219a",
   ORCID_URL,
 ];
 
-/* LocalBusiness price signals: fees shared on confirmation (book.md), so a
-   relative band only - Practo shows Raipur cardiologists at ₹300-₹1,050. */
-const PRICE_RANGE = "₹₹";
-const PAYMENT_ACCEPTED = "Cash, Credit Card, Debit Card, UPI, Net Banking";
+/* Ways to pay, as written on /book/. No price band: the site shows no fee. */
+const PAYMENT_ACCEPTED = "Cash, card, UPI";
 const CURRENCIES = "INR";
 
 /** Canonical Maps URL from the GBP CID inside site.mapsPlaceId. */
@@ -66,26 +64,28 @@ const DAY_NAMES = [
   "Saturday",
   "Sunday",
 ];
-const MAIN_OPD = site.opd.find((o) => o.id === "raipur");
-const OPEN_DAYS = DAY_NAMES.filter((_, i) => MAIN_OPD?.weekly[i] === 1);
 const toHM = (m: number) =>
   `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-const OPD_SPEC = (MAIN_OPD?.sessions ?? []).map(([o, c]) => ({
-  "@type": "OpeningHoursSpecification",
-  dayOfWeek: OPEN_DAYS,
-  opens: toHM(o),
-  closes: toHM(c),
-}));
+/** One specification per OPD session at a centre, from site.opd. */
+function opdHours(id: string) {
+  const opd = site.opd.find((o) => o.id === id);
+  if (!opd) return [];
+  const days = DAY_NAMES.filter((_, i) => opd.weekly[i] === 1);
+  return opd.sessions.map(([opens, closes]) => ({
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: days,
+    opens: toHM(opens),
+    closes: toHM(closes),
+  }));
+}
+const OPD_SPEC = opdHours("raipur");
 
-/* The clinic's host hospital plus every satellite-OPD hospital. Aarogya's
-   founding date and URL come from aarogyahospitalraipur.com (operations
-   commenced 30 Nov 2006). */
+/* The clinic's host hospital plus every satellite-OPD hospital. */
 const AFFILIATIONS = [
   {
     "@type": "Hospital",
     name: site.address.hospital,
     url: "https://www.aarogyahospitalraipur.com/",
-    foundingDate: "2006-11-30",
   },
   ...site.opd
     .filter((o) => o.id !== "raipur")
@@ -104,9 +104,14 @@ const AFFILIATIONS = [
 /* Every town with an OPD (Raipur and Bhilai). */
 const OPD_TOWNS = Array.from(new Set(site.opd.map((o) => o.town)));
 
+const AREAS_SERVED = site.areasServed.map((name) => ({
+  "@type": name === site.address.region ? "State" : "City",
+  name,
+}));
+
 /* Peer-reviewed publications verified via ORCID 0009-0008-6836-7470 -
    emitted as ScholarlyArticle nodes on /about/. */
-const PUBLICATIONS = [
+export const PUBLICATIONS = [
   {
     title:
       "Accidental cannulation of amoebic liver abscess during pericardiocentesis: a case report",
@@ -136,14 +141,11 @@ const WIKIPEDIA: Record<string, string> = {
   "/tests/treadmill-test-tmt/": "https://en.wikipedia.org/wiki/Cardiac_stress_test",
   "/treatments/coronary-angiography/": "https://en.wikipedia.org/wiki/Coronary_catheterization",
   "/treatments/angioplasty-and-stents/": "https://en.wikipedia.org/wiki/Percutaneous_coronary_intervention",
-  "/treatments/heart-attack-care/": "https://en.wikipedia.org/wiki/Myocardial_infarction",
+  "/treatments/heart-attack-care/": "https://en.wikipedia.org/wiki/Percutaneous_coronary_intervention",
   "/treatments/pacemaker/": "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker",
   "/treatments/icd-and-crt/": "https://en.wikipedia.org/wiki/Implantable_cardioverter-defibrillator",
   "/treatments/eps-and-rfa/": "https://en.wikipedia.org/wiki/Cardiac_electrophysiology",
-  "/treatments/asd-device-closure/": "https://en.wikipedia.org/wiki/Atrial_septal_defect",
   "/treatments/tavi/": "https://en.wikipedia.org/wiki/Transcatheter_aortic_valve_replacement",
-  "/treatments/peripheral-angioplasty/": "https://en.wikipedia.org/wiki/Peripheral_artery_disease",
-  "/treatments/renal-artery-stenting/": "https://en.wikipedia.org/wiki/Renal_artery_stenosis",
   "/treatments/high-blood-pressure/": "https://en.wikipedia.org/wiki/Hypertension",
   "/treatments/cholesterol/": "https://en.wikipedia.org/wiki/Hypercholesterolemia",
   "/treatments/heart-failure/": "https://en.wikipedia.org/wiki/Heart_failure",
@@ -166,6 +168,46 @@ const CONDITION_PAGES = new Set([
   "/treatments/valve-disease/",
   "/treatments/congenital-heart-disease/",
 ]);
+
+/* The condition a procedure page explains and treats. */
+const TREATS: Record<string, { name: string; sameAs: string }> = {
+  "/treatments/heart-attack-care/": {
+    name: "Heart attack",
+    sameAs: "https://en.wikipedia.org/wiki/Myocardial_infarction",
+  },
+  "/treatments/angioplasty-and-stents/": {
+    name: "Blocked heart artery",
+    sameAs: "https://en.wikipedia.org/wiki/Coronary_artery_disease",
+  },
+  "/treatments/peripheral-angioplasty/": {
+    name: "Peripheral artery disease",
+    sameAs: "https://en.wikipedia.org/wiki/Peripheral_artery_disease",
+  },
+  "/treatments/renal-artery-stenting/": {
+    name: "Renal artery stenosis",
+    sameAs: "https://en.wikipedia.org/wiki/Renal_artery_stenosis",
+  },
+  "/treatments/tavi/": {
+    name: "Aortic stenosis",
+    sameAs: "https://en.wikipedia.org/wiki/Aortic_stenosis",
+  },
+  "/treatments/asd-device-closure/": {
+    name: "Atrial septal defect",
+    sameAs: "https://en.wikipedia.org/wiki/Atrial_septal_defect",
+  },
+};
+
+function conditionNode(p: ContentPage): Node | null {
+  const c = TREATS[p.url];
+  if (!c) return null;
+  return {
+    "@type": "MedicalCondition",
+    "@id": `${abs(p.url)}#condition`,
+    name: c.name,
+    sameAs: c.sameAs,
+    possibleTreatment: { "@id": `${abs(p.url)}#procedure` },
+  } as Node;
+}
 
 const PATIENT_AUDIENCE = {
   "@type": "MedicalAudience",
@@ -250,31 +292,20 @@ function clinicNode(full: boolean): Node {
     address: postalAddress(),
     geo: geo(),
     medicalSpecialty: "Cardiovascular",
-    priceRange: PRICE_RANGE,
+    areaServed: AREAS_SERVED,
+    openingHoursSpecification: OPD_SPEC,
     paymentAccepted: PAYMENT_ACCEPTED,
     currenciesAccepted: CURRENCIES,
   };
   if (!full) return base as Node;
-  const country = {
-    "@type": "Country",
-    name: "India",
-    identifier: site.address.country,
-  };
-  const state = {
-    "@type": "State",
-    name: site.address.region,
-    containedInPlace: country,
-  };
   base.email = site.email;
-  // Directory listings carry these brand spellings (Doczone, Zospital).
-  base.alternateName = ["Chirag Heart Clinic", "Chirag Care"];
   // Emergency and appointment contact points are declared explicitly below.
   // The practice does not claim a pharmacy or diagnostics business of its own.
-  base.photos = [
+  base.photo = [
     {
       "@type": "ImageObject",
       contentUrl: abs("/images/hospital.jpg"),
-      name: "Aarogya Hospital, Shankar Nagar - Chirag Heart Care's building",
+      name: "Aarogya Hospital and Research Center, Shankar Nagar, Raipur",
     },
     {
       "@type": "ImageObject",
@@ -285,18 +316,6 @@ function clinicNode(full: boolean): Node {
       "@type": "ImageObject",
       contentUrl: abs("/images/consult.jpg"),
       name: "Consultation room",
-    },
-  ];
-  base.areaServed = [
-    ...OPD_TOWNS.map((town) => ({
-        "@type": "City",
-        name: town,
-        containedInPlace: state,
-      })),
-    {
-      "@type": "GeoCircle",
-      geoMidpoint: geo(),
-      geoRadius: 100000,
     },
   ];
   base.sameAs = PROFILES;
@@ -320,17 +339,23 @@ function clinicNode(full: boolean): Node {
         addressCountry: site.address.country,
       },
     },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: o.town,
-      addressRegion: site.address.region,
-      addressCountry: site.address.country,
-    },
+    address:
+      o.id === "raipur"
+        ? postalAddress()
+        : {
+            "@type": "PostalAddress",
+            addressLocality: o.town,
+            addressRegion: site.address.region,
+            addressCountry: site.address.country,
+          },
+    ...(o.id === "raipur" ? { geo: geo() } : {}),
+    medicalSpecialty: "Cardiovascular",
+    openingHoursSpecification: opdHours(o.id),
+    parentOrganization: { "@id": IDS.organization },
     availableService: serviceList(),
   }));
   base.department = centreNodes;
   base.location = centreNodes.map((n) => ({ "@id": n["@id"] }));
-  base.openingHoursSpecification = OPD_SPEC;
   base.isAcceptingNewPatients = true;
   base.knowsLanguage = [...site.person.knownLanguages];
   base.contactPoint = [
@@ -403,6 +428,27 @@ function ssbTalkEvent(): Node[] {
   ];
 }
 
+const REGISTRATION = {
+  "@type": "PropertyValue",
+  propertyID: site.person.registrationCouncil,
+  name: "Medical registration number",
+  value: site.person.registrationNumber,
+};
+
+/** The official portrait as an ImageObject, shared by @id. */
+function doctorPhoto() {
+  const photo = site.person.photo;
+  return {
+    "@type": "ImageObject",
+    "@id": IDS.photo,
+    url: abs(photo.src),
+    contentUrl: abs(photo.src),
+    width: photo.width,
+    height: photo.height,
+    caption: photo.caption,
+  };
+}
+
 /** Full node on home + /about/; compact stub everywhere else. */
 function physicianNode(full: boolean): Node {
   const base: Record<string, unknown> = {
@@ -411,12 +457,12 @@ function physicianNode(full: boolean): Node {
     name: site.person.name,
     jobTitle: site.person.title,
     url: abs("/about/"),
-    image: abs("/images/d-note.jpg"),
+    image: doctorPhoto(),
     medicalSpecialty: "Cardiovascular",
     worksFor: { "@id": IDS.clinic },
     address: postalAddress(),
     telephone: site.phone.e164,
-    priceRange: PRICE_RANGE,
+    identifier: [REGISTRATION],
   };
   if (!full) return base as Node;
   base.hasCredential = site.person.education.map((e) => ({
@@ -454,15 +500,7 @@ function physicianNode(full: boolean): Node {
       propertyID: "ORCID",
       value: ORCID_URL,
     },
-    ...(site.person.registration.includes("[CONFIRM")
-      ? []
-      : [
-          {
-            "@type": "PropertyValue",
-            propertyID: "Chhattisgarh Medical Council",
-            value: "CGMC 17355/2026",
-          },
-        ]),
+    REGISTRATION,
   ];
   base.sameAs = [...PROFILES, ...PHYSICIAN_SAMEAS];
   // Press features: the clippings live on /in-the-news/.
@@ -536,8 +574,13 @@ function pageNode(p: ContentPage): Node {
     description: p.fm.description,
     isPartOf: { "@id": IDS.website },
     inLanguage: "en-IN",
-    primaryImageOfPage: abs(p.fm.ogImage),
+    primaryImageOfPage:
+      p.fm.ogImage === site.person.photo.src
+        ? { "@id": IDS.photo }
+        : { "@type": "ImageObject", url: abs(p.fm.ogImage) },
+    dateModified: modifiedDate(p),
   };
+  if (p.url !== "/") node.breadcrumb = { "@id": `${abs(p.url)}#breadcrumb` };
 
   if (REVIEWED.has(t)) {
     node.reviewedBy = { "@id": IDS.physician };
@@ -547,6 +590,8 @@ function pageNode(p: ContentPage): Node {
   if (t === "doctor") {
     node.mainEntity = { "@id": IDS.physician };
   }
+
+  if (t === "home" || t === "contact") node.about = { "@id": IDS.clinic };
 
   if (t === "hub") {
     node.mainEntity = {
@@ -568,10 +613,7 @@ function pageNode(p: ContentPage): Node {
     node.image = abs(p.fm.ogImage);
     node.author = { "@id": IDS.physician };
     node.publisher = { "@id": IDS.organization };
-    node.dateModified = p.fm.lastReviewed;
-    node.medicalAudience = PATIENT_AUDIENCE;
-    node.audience = { "@type": "Patient" };
-    node.breadcrumb = { "@id": `${abs(p.url)}#breadcrumb` };
+    node.audience = PATIENT_AUDIENCE;
     // Test, treatment and answer pages open with the "#minute" quick-answer
     // section; health-library guides open with the first block of #prose.
     node.speakable = {
@@ -599,11 +641,12 @@ function pageNode(p: ContentPage): Node {
   if (t === "test" || t === "treatment" || t === "procedure") {
     node.specialty = "Cardiovascular";
     const isCondition = CONDITION_PAGES.has(p.url);
-    node.about = {
+    const subject = {
       "@type": isCondition ? "MedicalCondition" : PROCEDURE_TYPES[t],
       name: procedureName(p.fm.seoTitleBase),
       "@id": `${abs(p.url)}#procedure`,
     };
+    node.about = TREATS[p.url] ? [subject, { "@id": `${abs(p.url)}#condition` }] : subject;
     node.mainEntity = { "@id": `${abs(p.url)}#procedure` };
   }
 
@@ -834,7 +877,7 @@ function articleNode(p: ContentPage): Node {
     publisher: { "@id": IDS.organization },
     mainEntityOfPage: { "@id": `${abs(p.url)}#webpage` },
     ...(p.datePublished ? { datePublished: p.datePublished } : {}),
-    dateModified: p.fm.lastReviewed,
+    dateModified: modifiedDate(p),
     wordCount: p.fm.wordCount,
     inLanguage: "en-IN",
     ...(citations.length ? { citation: citations } : {}),
@@ -858,37 +901,38 @@ function faqNode(p: ContentPage): Node | null {
   } as Node;
 }
 
-const HUB_LABELS: Record<string, string> = {
-  "/tests/": "Tests",
-  "/treatments/": "Treatments",
-  "/health-library/": "Health library",
-  "/answers/": "Answers",
-};
+/** The visible breadcrumb, read from the page markup so both always match. */
+function visibleCrumbs(p: ContentPage): { name: string; url: string }[] {
+  const html = previewFor(p.url)?.html ?? "";
+  const nav = html.match(/<nav[^>]*class="crumbs"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "";
+  const out: { name: string; url: string }[] = [];
+  for (const m of nav.matchAll(/<a[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>|<span[^>]*>([^<]+)<\/span>/g)) {
+    const name = (m[2] ?? m[3]).replace(/&amp;/g, "&").replace(/&#(?:x27|39);/g, "'").trim();
+    if (!name || name === "/") continue;
+    out.push({ name, url: m[1] ?? p.url });
+  }
+  return out;
+}
 
 function breadcrumbNode(p: ContentPage): Node | null {
   if (p.url === "/") return null;
-  const items: { "@type": "ListItem"; position: number; name: string; item: string }[] = [
-    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
-  ];
-  const parent = Object.keys(HUB_LABELS).find((h) => p.url !== h && p.url.startsWith(h));
-  if (parent) {
-    items.push({
-      "@type": "ListItem",
-      position: 2,
-      name: HUB_LABELS[parent],
-      item: abs(parent),
-    });
-  }
-  items.push({
-    "@type": "ListItem",
-    position: items.length + 1,
-    name: p.fm.seoTitleBase,
-    item: abs(p.url),
-  });
+  const seen = visibleCrumbs(p);
+  const crumbs =
+    seen.length > 1
+      ? seen
+      : [
+          { name: "Home", url: "/" },
+          { name: p.fm.seoTitleBase, url: p.url },
+        ];
   return {
     "@type": "BreadcrumbList",
     "@id": `${abs(p.url)}#breadcrumb`,
-    itemListElement: items,
+    itemListElement: crumbs.map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: abs(c.url),
+    })),
   } as Node;
 }
 
@@ -905,6 +949,7 @@ export function buildGraph(p: ContentPage): Graph {
     clinicNode(t === "home" || t === "contact"),
     physicianNode(t === "home" || t === "doctor"),
     isMedical ? procedureNode(p) : null,
+    isMedical ? conditionNode(p) : null,
     isMedical ? serviceNode(p) : null,
     ...(t === "doctor" ? scholarlyArticleNodes() : []),
     t === "post" ? articleNode(p) : null,

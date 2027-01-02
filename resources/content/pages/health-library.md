@@ -575,7 +575,7 @@ Most patients see their reports before they see the doctor. This short guide exp
 
 ![Dr. Chirag Agrawal writing notes for patients](/images/d-library.jpg)
 
-“A report is a starting point for a conversation, not a verdict.”
+"A report is a starting point for a conversation, not a verdict."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 

@@ -56,6 +56,16 @@ export const site = {
     ] satisfies Education[],
     experienceYears: "6+",
     registration: "Chhattisgarh Medical Council, Reg. No. CGMC 17355/2026",
+    registrationNumber: "CGMC 17355/2026",
+    registrationCouncil: "Chhattisgarh Medical Council",
+    /** The one official portrait. Used for the doctor everywhere. */
+    photo: {
+      src: "/images/dr-chirag-agrawal-cardiologist-raipur.webp",
+      width: 560,
+      height: 890,
+      alt: "Dr. Chirag Agrawal, interventional cardiologist in Raipur",
+      caption: "Dr. Chirag Agrawal, Consultant Interventional Cardiologist",
+    },
     highlights: [
       { value: "6+", label: "years of clinical experience" },
       { value: "1,000+", label: "coronary angioplasties, including complex cases" },
@@ -170,7 +180,7 @@ export const site = {
   /** IndexNow key, generated once. Served from public/<key>.txt. */
   indexNowKey: "7f3d9a2b4e6c81f05a9b3d7e2c4f6a8b",
   reviewerLine:
-    "Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Consultant Interventional Cardiologist, Chirag Heart Care. Reg. CGMC 17355/2026.",
+    "Medically reviewed by Dr. Chirag Agrawal, MBBS, MD (Medicine), DM (Cardiology), Consultant Interventional Cardiologist, Chirag Heart Care. Reg. No. CGMC 17355/2026.",
 } as const;
 
 export type Site = typeof site;

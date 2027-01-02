@@ -37,3 +37,6 @@ source,destination,status
 /wp-admin/:path*,,410
 /wp-login.php,,410
 /treatments/congenital-heart/,/treatments/congenital-heart-disease/,301
+/images/whitecoat.jpg,/images/dr-chirag-agrawal-cardiologist-raipur.webp,301
+/images/dr-chirag-hero.jpg,/images/dr-chirag-agrawal-cardiologist-raipur.webp,301
+/images/dr-chirag-portrait.jpg,/images/dr-chirag-agrawal-cardiologist-raipur.webp,301

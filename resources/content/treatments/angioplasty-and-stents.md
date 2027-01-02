@@ -1,13 +1,14 @@
 ---
 title: "Angioplasty and Stents in Raipur | Chirag Heart Care"
 seoTitleBase: "Angioplasty and Stents in Raipur"
-h1: "Angioplasty and stents."
+h1: "Angioplasty and stents in Raipur."
 url: "/treatments/angioplasty-and-stents/"
 type: "procedure"
 description: "Angioplasty opens a narrowed heart artery with a balloon and a stent. When it is needed, when it is not, what happens in the cath lab and recovery."
 redirectFrom: ["/angioplasty-in-raipur/"]
 ogImage: "/images/s-angio.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/angioplasty.html"
 wordCount: 1857
@@ -17,7 +18,7 @@ faqs:
  - q: "Does it hurt?"
    a: "The numbing injection stings for a few seconds. After that most people feel only pressure at the wrist. Some feel chest tightness for a few seconds while the balloon is inflated, which passes when it is let down."
  - q: "Can the stent rust, move or need replacing?"
-   a: "No. It is made of a metal designed to stay in the body, it is pressed firmly into the artery wall, and within weeks the artery's own lining grows over it. It stays in place for life."
+   a: "No. It is made of a metal that can stay in the body, and it is pressed firmly into the artery wall. Within weeks, the artery's own lining grows over it. It stays in place for life."
  - q: "Can I have an MRI or go through airport security?"
    a: "Modern heart stents are generally safe for MRI scans, but always tell the scan team you have one and show your stent card. Airport scanners do not usually detect them."
  - q: "Is a stent better than bypass surgery?"
@@ -28,7 +29,7 @@ faqs:
 
 A patient guide
 
-# Angioplasty and stents.
+# Angioplasty and stents in Raipur.
 
 01 · The problem
 
@@ -64,7 +65,7 @@ The wire and tube come out. The stent stays for life, and in a few weeks the art
 
 Scroll to see it happen
 
-![](/images/whitecoat.jpg)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist
 Updated **25 November 2026**
 About 8 minutes to read
@@ -259,7 +260,7 @@ After a stent you take two blood thinners, usually aspirin and one other, for a 
 
 Before any dental work or operation, tell that doctor you have a stent, and message us before you stop anything.
 
-**A statin, for cholesterol** Lowers bad cholesterol and steadies plaque in all your arteries, not just the stented one.
+**A statin, for cholesterol** Lowers bad cholesterol and steadies plaque in all your arteries, including the stented one.
 
 **Others, as needed** Tablets for blood pressure, sugar or heart pumping, depending on what your heart needs.
 
@@ -267,7 +268,7 @@ Before any dental work or operation, tell that doctor you have a stent, and mess
 
 The risks
 
-## Honest, not frightening.
+## The risks, in plain words.
 
 Angioplasty is one of the most common heart procedures and is generally safe, but no procedure is free of risk. Your own risk depends on your age, kidneys, diabetes and how urgent the procedure is. Dr. Chirag will talk you through what these mean for you.
 
@@ -321,7 +322,7 @@ The numbing injection stings for a few seconds. After that most people feel only
 
 Can the stent rust, move or need replacing?
 
-No. It is made of a metal designed to stay in the body, it is pressed firmly into the artery wall, and within weeks the artery's own lining grows over it. It stays in place for life.
+No. It is made of a metal that can stay in the body, and it is pressed firmly into the artery wall. Within weeks, the artery's own lining grows over it. It stays in place for life.
 
 Can I have an MRI or go through airport security?
 

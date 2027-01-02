@@ -1,13 +1,14 @@
 ---
-title: "ECG Test in Raipur | Chirag Heart Care"
+title: "ECG Test in Raipur | Dr. Chirag Agrawal, Cardiologist"
 seoTitleBase: "ECG Test in Raipur"
-h1: "ECG, the first look."
+h1: "ECG test in Raipur."
 url: "/tests/ecg/"
 type: "test"
 description: "An ECG records your heart rhythm in about 10 minutes with no preparation. When you need one, what it shows and what happens at the clinic in Raipur."
 redirectFrom: ["/ecg-test-in-raipur/"]
 ogImage: "/images/s-ecg.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/ecg.html"
 wordCount: 1856
@@ -30,7 +31,7 @@ faqs:
 
 Heart test
 
-# ECG, the first look.
+# ECG test in Raipur.
 
 An electrocardiogram reads the electrical signal behind every heartbeat. It takes a few minutes, it does not hurt, and it is often the test that tells Dr. Chirag where to look next.
 
@@ -40,7 +41,7 @@ About 10 minutes No fasting Shirt that opens at the front
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -212,7 +213,7 @@ The distances between these waves are measured in fractions of a second. If the 
 
 ### Why a normal ECG does not always rule things out
 
-An ECG is a snapshot of about ten seconds while you lie still. Many heart problems only show up when the heart is working harder, or come and go. Someone with blocked arteries can have a completely normal resting ECG, and a rhythm problem that happens twice a week may not appear during a short recording.
+An ECG is a snapshot of about ten seconds while you lie still. Many heart problems only show up when the heart is working harder, or come and go. You can have blocked arteries and still have a normal resting ECG. A rhythm problem that happens twice a week may not appear in a short recording.
 
 That is why your doctor may suggest a treadmill test, a 2D echo or a Holter monitor even after a normal ECG. It is not a sign that something was missed. It is the next layer of the same question, chosen according to your symptoms.
 
@@ -224,7 +225,7 @@ Other findings need attention: atrial fibrillation (an irregular rhythm that rai
 
 ### Getting the most from your ECG visit
 
-Bring any old ECGs you have, even crumpled ones from years ago. Comparing today's tracing with an older one is one of the most useful things a cardiologist can do, because a change over time often means more than a single reading.
+Bring any old ECGs you have, even crumpled ones from years ago. It is very useful for a cardiologist to compare today's ECG with an older one. A change over time often means more than a single reading.
 
 Wear a top that opens easily, avoid body lotion on the chest that morning, and tell the technician if you have a pacemaker. If you had symptoms such as palpitations in the last few days, note when they happened and how long they lasted. These small details often decide whether one ECG is enough or whether a longer recording would help.
 
@@ -240,9 +241,9 @@ Many watches can now record a single-lead ECG. They can be useful for catching a
 
 A watch cannot replace a 12-lead ECG. It sees the heart from one angle only and cannot reliably detect a heart attack. Use it as a prompt to get checked, not as reassurance.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“The ECG is cheap, quick and painless, and yet in the right hands it answers a surprising number of questions.”
+"The ECG is cheap, quick and painless, and yet in the right hands it answers a surprising number of questions."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

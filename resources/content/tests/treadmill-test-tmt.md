@@ -1,13 +1,14 @@
 ---
 title: "TMT (Treadmill Test) in Raipur | Chirag Heart Care"
 seoTitleBase: "TMT (Treadmill Test) in Raipur"
-h1: "Treadmill test, your heart on effort."
+h1: "Treadmill test (TMT) in Raipur."
 url: "/tests/treadmill-test-tmt/"
 type: "test"
 description: "A treadmill test records your ECG while you walk, to see how the heart copes with effort. Who needs a TMT, how to prepare and what the result means."
 redirectFrom: ["/tmt-test-in-raipur/"]
 ogImage: "/images/s-tmt.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/tmt.html"
 wordCount: 1719
@@ -30,7 +31,7 @@ faqs:
 
 Heart test
 
-# Treadmill test, your heart on effort.
+# Treadmill test (TMT) in Raipur.
 
 Some heart problems hide when you are resting. A treadmill test watches your heart while you walk a little faster and steeper, which is when narrowed arteries tend to show themselves.
 
@@ -38,7 +39,7 @@ About 30 minutes Light meal 2 hours before Walking shoes
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -212,7 +213,7 @@ The treadmill test, also called TMT or exercise stress test, recreates that situ
 
 Most clinics use the Bruce protocol. It starts as an easy walk on a gentle slope. Every three minutes the belt speeds up and tilts a little more. Most people walk for 6 to 12 minutes. The goal is to reach a target heart rate based on your age, roughly 85 percent of the predicted maximum.
 
-You can stop at any time by saying so. The doctor will also stop the test if your blood pressure rises or falls too much, if the ECG shows clear changes, or if you develop chest pain, dizziness or marked breathlessness. After stopping, you keep walking slowly or sit while the recordings continue for several minutes of recovery.
+You can stop at any time by saying so. The doctor will also stop the test if your blood pressure rises or falls too much, or if the ECG shows clear changes. It also stops if you get chest pain, dizziness or severe breathlessness. After stopping, you keep walking slowly or sit while the recordings continue for several minutes of recovery.
 
 ### Reading the result
 
@@ -222,7 +223,7 @@ The test is a strong guide but not perfect. Around one in ten people get a false
 
 ### Who should not have a treadmill test
 
-The test is not done during an ongoing heart attack, with unstable chest pain at rest, with severe narrowing of the aortic valve, or with uncontrolled high blood pressure or rhythm problems. People who cannot walk on a treadmill because of knee, hip or balance problems may be better served by a stress echo with medicine or another test.
+The test is not done during an ongoing heart attack, with unstable chest pain at rest, with severe narrowing of the aortic valve, or with uncontrolled high blood pressure or rhythm problems. If you cannot walk on a treadmill because of knee, hip or balance problems, a stress echo with medicine or another test may suit you better.
 
 This is why a short consultation, an ECG and often an echo come before the treadmill. Safety is checked first, and the doctor stays in the room throughout the test.
 
@@ -244,9 +245,9 @@ Some jobs and sports ask for a stress test, particularly for people over 40 or w
 
 For people with no symptoms and low risk, routine treadmill tests are not usually advised, because false alarms can lead to unnecessary further tests. Your doctor will tell you whether one is useful for you.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“The treadmill shows us how your heart copes with real life, not just how it looks at rest.”
+"The treadmill shows us how your heart copes with real life, not just how it looks at rest."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

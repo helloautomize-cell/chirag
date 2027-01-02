@@ -65,7 +65,7 @@ On this page
 
 ## How to book
 
-Use the [booking page](/book/) or message the clinic on WhatsApp at [+91 81200 12121](tel:+918120012121). Tell us the patient’s name, age, where you would like to be seen and the reason for the visit. The clinic will reply to confirm a time.
+Use the [booking page](/book/) or message the clinic on WhatsApp at [+91 81200 12121](tel:+918120012121). Tell us the patient's name, age, where you would like to be seen and the reason for the visit. The clinic will reply to confirm a time.
 
 ## Walk-ins
 

@@ -1,13 +1,14 @@
 ---
-title: "Coronary Risk Check in Raipur | Chirag Heart Care"
+title: "Coronary Heart Risk Check in Raipur | Chirag Heart Care"
 seoTitleBase: "Coronary Risk Check in Raipur"
-h1: "Risk check, before trouble starts."
+h1: "Coronary risk check in Raipur."
 url: "/tests/coronary-risk-check/"
 type: "test"
 description: "A coronary risk check brings your BP, sugar, cholesterol, weight, habits and family history into one picture, with a plan. Who should have one."
 redirectFrom: ["/coronary-risk-assessment-in-raipur/"]
 ogImage: "/images/s-risk.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/risk-check.html"
 wordCount: 1583
@@ -30,7 +31,7 @@ faqs:
 
 Heart check
 
-# Risk check, before trouble starts.
+# Coronary risk check in Raipur.
 
 Most heart attacks build up over years, through things you can measure and change. A risk check puts your numbers and history together into one honest picture, and a short plan that fits your life.
 
@@ -40,7 +41,7 @@ One visit, plus blood tests Fasting may be needed A written plan
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -198,7 +199,7 @@ A risk check turns many separate numbers into one clear plan.
 
 ### Risk is a number, not a feeling
 
-Most heart attacks happen in people who felt perfectly well the day before. The process that causes them, a slow build-up of fatty plaque in the arteries, takes years and is silent. A coronary risk assessment estimates your chance of a heart attack or stroke over the next ten years, so that prevention can start while there is still time.
+Most heart attacks happen in people who felt perfectly well the day before. The process that causes them, a slow build-up of fatty plaque in the arteries, takes years and is silent. A coronary risk check estimates your chance of a heart attack or stroke over the next ten years. Prevention can then start while there is still time.
 
 Your doctor combines age, sex, blood pressure, cholesterol, blood sugar, smoking, weight and family history. Each one adds risk, but together they multiply it. Someone with mildly raised blood pressure, mildly raised cholesterol and borderline sugar may be at higher risk than someone with one very high number.
 
@@ -206,7 +207,7 @@ Your doctor combines age, sex, blood pressure, cholesterol, blood sugar, smoking
 
 People of South Asian origin tend to develop heart disease about ten years earlier than people in many other parts of the world. Heart attacks in people in their thirties and forties are not rare in India.
 
-Part of the reason is a tendency to carry fat around the waist even at a normal weight, along with higher rates of diabetes, a cholesterol pattern with low HDL and high triglycerides, and higher levels of a particle called lipoprotein(a). Standard risk calculators developed elsewhere can underestimate risk, so your cardiologist adjusts for this.
+Part of the reason is fat around the waist, even at a normal weight. Diabetes is also more common, and so is a pattern of low HDL and high triglycerides. Levels of a particle called lipoprotein(a) are higher too. Standard risk calculators developed elsewhere can underestimate risk, so your cardiologist adjusts for this.
 
 ### The tests involved
 
@@ -224,7 +225,7 @@ If medicines are recommended, the reasons are explained along with what to expec
 
 Anyone over 30 with a family history of early heart disease (a father or brother before 55, a mother or sister before 65), anyone with diabetes, high blood pressure or high cholesterol, smokers, and people with a large waist or a sedentary job.
 
-Women should also consider a check after pregnancy complications such as high blood pressure or diabetes in pregnancy, which raise heart risk later in life. A risk check is not a test you pass or fail. It is a starting point for keeping your arteries healthy.
+Women should also think about a check if they had high blood pressure or diabetes in pregnancy. These raise heart risk later in life. A risk check is not a test you pass or fail. It is a starting point for keeping your arteries healthy.
 
 ### Lipoprotein(a), a hidden inherited risk
 
@@ -234,7 +235,7 @@ It needs to be measured only once in most adults. If it is high, your doctor wil
 
 ### Repeating the check
 
-A risk check is not a one-off. Most people benefit from a review every one to three years, or sooner if things change: new symptoms, weight gain, a new diagnosis of diabetes or a change in medicines.
+A risk check is not a one-off. Most people benefit from a review every one to three years. Come sooner if you have new symptoms, weight gain, newly found diabetes or a change in medicines.
 
 Tracking your numbers over time shows whether the plan is working and keeps prevention on course.
 
@@ -244,9 +245,9 @@ Bring any previous blood test reports, a list of medicines, and details of heart
 
 If you check your blood pressure or sugar at home, bring those readings too.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“The right time to deal with a heart attack is twenty years before it would have happened.”
+"The right time to deal with a heart attack is twenty years before it would have happened."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

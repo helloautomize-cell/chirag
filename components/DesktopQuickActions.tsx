@@ -1,9 +1,12 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { waUrl } from "@/lib/site";
+import { pageTitleOf } from "@/lib/nav";
 import { pageMessage } from "@/lib/whatsapp";
 
 const BOOK_HREF = "/book/";
-const WHATSAPP_HREF = waUrl(pageMessage("the website"));
 const BOOK_LABEL = "Book a visit";
 const WHATSAPP_LABEL = "Chat on WhatsApp";
 
@@ -27,6 +30,7 @@ function WhatsAppIcon() {
 /** Desktop-only floating booking and WhatsApp actions. The mobile bar remains
     the small-screen counterpart; CSS keeps the two mutually exclusive. */
 export function DesktopQuickActions() {
+  const whatsappHref = waUrl(pageMessage(pageTitleOf(usePathname() ?? "/")));
   const bookingIcon = <CalendarIcon />;
   return (
     <nav className="dqa" aria-label="Quick actions">
@@ -59,7 +63,7 @@ export function DesktopQuickActions() {
           {WHATSAPP_LABEL}
         </span>
         <a
-          href={WHATSAPP_HREF}
+          href={whatsappHref}
           target="_blank"
           rel="noopener noreferrer"
           className="dqa-btn dqa-wa"

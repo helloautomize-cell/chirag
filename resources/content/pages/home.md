@@ -1,12 +1,13 @@
 ---
 title: "Cardiologist in Raipur, Dr. Chirag | Chirag Heart Care"
 seoTitleBase: "Cardiologist in Raipur, Dr. Chirag"
-h1: "Careful cardiology, close to home."
+h1: "Cardiologist in Raipur and Bhilai."
 url: "/"
 type: "home"
-description: "Dr. Chirag Agrawal, consultant interventional cardiologist, leads Chirag Heart Care in Raipur and Bhilai for heart tests, BP, cholesterol, angiography, angioplasty and device care. Book on WhatsApp."
-ogImage: "/images/whitecoat.jpg"
+description: "Dr. Chirag Agrawal is a cardiologist in Raipur and Bhilai. Get heart tests, BP and cholesterol care, angiography and angioplasty. Book on WhatsApp."
+ogImage: "/images/dr-chirag-agrawal-cardiologist-raipur.webp"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/index.html"
 wordCount: 1577
@@ -23,9 +24,9 @@ faqs:
 
 Dr. Chirag Agrawal · DM Cardiology
 
-# Careful cardiology, close to *home.*
+# Cardiologist in Raipur and Bhilai.
 
-Consultant interventional cardiologist in Raipur and Bhilai. From a first ECG to angioplasty and device care, **Dr. Chirag Agrawal** explains every step in plain words, so you leave knowing what is happening and why.
+Consultant interventional cardiologist in Raipur and Bhilai. From a first ECG to angioplasty and device care, **Dr. Chirag Agrawal** explains every step in plain words, so you know what is happening and why.
 
 In Hindi, patients also say: dil ke doctor, hriday rog visheshagya.
 
@@ -33,7 +34,7 @@ In Hindi, patients also say: dil ke doctor, hriday rog visheshagya.
 
 OPD Raipur · Mon to Sat
 
-![Dr. Chirag Agrawal, interventional cardiologist, in a white coat with a stethoscope](/images/whitecoat.jpg)
+![Dr. Chirag Agrawal, interventional cardiologist, in a white coat with a stethoscope](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
 Cath lab procedures
 
@@ -46,9 +47,9 @@ Cath lab procedures
 
 Start here
 
-## What is your heart whispering?
+## What are you feeling?
 
-Heart trouble rarely arrives the way it does in films. It usually begins with something small that is easy to ignore. Pick the one that sounds like you.
+Heart trouble often starts with something small that is easy to ignore. Pick the one that sounds like you.
 
 Breath Two flights of stairs feel like five. Breath that runs out sooner than it used to. What it can mean
 
@@ -66,7 +67,7 @@ Chest pain right now, with sweating, or spreading to the arm or jaw? Do not wait
 
 How your heart works
 
-## Follow one drop of blood.
+## How blood moves through your heart.
 
 It takes about a minute for a drop of blood to travel through your heart, your lungs and your whole body. Scroll, and travel with it. Each stop is also where a heart problem can begin.
 
@@ -102,7 +103,7 @@ In the lungs the drop lets go of carbon dioxide and picks up fresh oxygen. It tu
 
 STOP 04 · LEFT VENTRICLE
 
-### The strongest squeeze in your body.
+### The left side pumps blood to your body.
 
 Through the mitral valve, into the thick left ventricle. It squeezes hard enough to send the drop to your toes and back, about seventy times a minute.
 
@@ -180,21 +181,21 @@ You leave knowing when to come back. New reports or a question about a tablet ca
 
 Tests and treatment
 
-## First we find out. Then we fix it.
+## Heart tests and treatment. Then we fix it.
 
 Find out
 
 Treat
 
-[![](/images/s-echo.jpg) Most asked 20 minutes · no needles **2D Echo** A moving picture of every chamber and valve, done by Dr. Chirag himself. Read the guide](/tests/2d-echo/) [![](/images/s-ecg.jpg) 10 minutes **ECG** The first test for chest pain and palpitations.](/tests/ecg/) [![](/images/s-tmt.jpg) 30 minutes **Treadmill test** How your heart copes when you walk faster.](/tests/treadmill-test-tmt/) [![](/images/s-abpm.jpg) Worn at home **24-hour BP** Your real pressure, away from clinic nerves.](/tests/24-hour-bp-monitoring/) [![](/images/s-holter.jpg) 24 to 48 hours **Holter** Catches rhythm changes that come and go.](/tests/holter-monitoring/) [![](/images/s-doppler.jpg) 20 to 30 minutes **Color Doppler** Blood flow in colour, for valves and vessels.](/tests/color-doppler/) [![](/images/s-risk.jpg) One visit **Risk check** All your numbers in one honest picture.](/tests/coronary-risk-check/)
+[![](/images/s-echo.jpg) Most asked 20 minutes · no needles **2D Echo** A moving picture of every chamber and valve, done by Dr. Chirag himself. Read the guide](/tests/2d-echo/) [![](/images/s-ecg.jpg) 10 minutes **ECG** The first test for chest pain and palpitations.](/tests/ecg/) [![](/images/s-tmt.jpg) 30 minutes **Treadmill test** How your heart copes when you walk faster.](/tests/treadmill-test-tmt/) [![](/images/s-abpm.jpg) Worn at home **24-hour BP** Your real pressure, away from clinic nerves.](/tests/24-hour-bp-monitoring/) [![](/images/s-holter.jpg) 24 to 48 hours **Holter** Catches rhythm changes that come and go.](/tests/holter-monitoring/) [![](/images/s-doppler.jpg) 20 to 30 minutes **Color Doppler** Blood flow in colour, for valves and vessels.](/tests/color-doppler/) [![](/images/s-risk.jpg) One visit **Risk check** All your numbers in one place.](/tests/coronary-risk-check/)
 
 Not sure where to start? **Send your symptoms or old reports.** Dr. Chirag will tell you which test, if any, makes sense first. [Ask on WhatsApp](https://wa.me/918120012121?text=Hello%20Dr.%20Chirag%20Agrawal%2C%20I%20am%20not%20sure%20which%20heart%20test%20I%20need.%20Can%20you%20help%3F) [All 7 tests](/tests/)
 
 [![](/images/s-angio.jpg) In the cath lab The cath lab · usually through the wrist **Angioplasty and stents** Opening a blocked artery, with Dr. Chirag at the table from the first image to the last. Read the guide](/treatments/angioplasty-and-stents/) [![](/images/s-bp.jpg) Everyday care **High blood pressure** The right tablet, the right dose, targets you can check.](/treatments/high-blood-pressure/) [![](/images/s-lipid.jpg) Everyday care **Cholesterol** What food can fix, and what medicine should.](/treatments/cholesterol/) [![](/images/s-hf.jpg) Everyday care **Heart failure** Medicines and daily habits that keep you home.](/treatments/heart-failure/) [![](/images/s-prev.jpg) Before symptoms **Prevention plan** A written plan for food, walking and check ups.](/treatments/prevention-plan/) [![](/images/s-pace.jpg) The cath lab **Pacemaker** A steady beat when the heart slows or pauses.](/treatments/pacemaker/) [![](/images/s-valve.jpg) Valves and structure **Valve disease** Tight or leaky valves, treated at the right time.](/treatments/valve-disease/) [![](/images/s-struct.jpg) Valves and structure **Structural heart** Closing holes and gaps without open surgery.](/treatments/structural-heart/) [![](/images/s-chd.jpg) Children and adults **Congenital heart** Conditions from birth, cared for at any age.](/treatments/congenital-heart-disease/)
 
-[See all 10 treatments, including angiography](/treatments/)
+[See all 17 treatments, including angiography](/treatments/)
 
-![Dr. Chirag Agrawal in a white coat with a stethoscope](/images/whitecoat.jpg)
+![Dr. Chirag Agrawal in a white coat with a stethoscope](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
 Interventional cardiologist
 
@@ -230,7 +231,7 @@ Timings
 
 ## Where he is this week.
 
-Dr. Chirag sees patients at Chirag Heart Care in Raipur every weekday and at Chirag Heart Care in Bhilai in the afternoon.[See the full week →](/locations-and-timings/)
+Dr. Chirag sees patients at Chirag Heart Care in Raipur every weekday and at Chirag Heart Care in Bhilai in the afternoon.[See the full week](/locations-and-timings/)
 
 01 **Chirag Heart Care, Raipur** 11 am to 2 pm · 7 pm to 8 pm
 

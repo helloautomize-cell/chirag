@@ -1,13 +1,14 @@
 ---
 title: "Congenital Heart Disease in Raipur | Chirag Heart Care"
 seoTitleBase: "Congenital Heart Disease in Raipur"
-h1: "Born with it, cared for always."
+h1: "Congenital heart disease care in Raipur."
 url: "/treatments/congenital-heart-disease/"
 type: "treatment"
 description: "Congenital heart disease in children and adults: holes in the heart and other conditions from birth, found early or late, and cared for over the years."
 redirectFrom: ["/congenital-heart-disease-interventions-in-raipur/"]
 ogImage: "/images/s-chd.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/congenital-heart.html"
 wordCount: 1579
@@ -34,7 +35,7 @@ faqs:
 
 Valves and structure
 
-# Born with it, cared for always.
+# Congenital heart disease care in Raipur.
 
 Congenital heart disease means a heart condition present from birth. Some are found in babies, others only in adult life. Some need a procedure, many need only careful follow-up. Children and adults are both seen.
 
@@ -42,7 +43,7 @@ Children and adults Echo-based follow up Family included
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 5 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -236,7 +237,7 @@ A smooth handover, with all records shared, helps avoid gaps in follow-up during
 
 Atrial septal defect (ASD) is a hole between the upper chambers; it can enlarge the right side of the heart over time and is often closed with a device. Ventricular septal defect (VSD) is a hole between the lower chambers; small ones may close on their own, larger ones need repair in childhood.
 
-Tetralogy of Fallot is a combination of four problems usually repaired in infancy; adults who had this repair need lifelong checks of the pulmonary valve and heart rhythm. Coarctation of the aorta is a narrowing of the main artery that can cause high blood pressure in the arms, sometimes found only in adulthood.
+Tetralogy of Fallot is four heart problems together, usually repaired in infancy. Adults who had this repair need lifelong checks of the pulmonary valve and heart rhythm. Coarctation of the aorta is a narrowing of the main artery that can cause high blood pressure in the arms, sometimes found only in adulthood.
 
 ### Rhythm problems later in life
 
@@ -254,11 +255,11 @@ A short written summary, listing the diagnosis, operations with dates and curren
 
 Routine follow-up, ECGs, echos and medicine reviews can be done at the clinic. Complex operations and some catheter procedures for congenital heart disease are carried out in specialised centres with paediatric and adult congenital teams.
 
-Dr. Chirag can coordinate this care, review reports from other centres and continue your follow-up close to home. Ask at your visit which procedures are available locally.
+Dr. Chirag can arrange this care, check reports from other centres and continue your follow-up close to home. Ask at your visit which procedures are available locally.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“A heart condition from birth is a lifelong story, and every chapter deserves good care.”
+"A heart condition from birth is a lifelong story, and every chapter deserves good care."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

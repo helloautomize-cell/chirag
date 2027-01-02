@@ -1,13 +1,14 @@
 ---
 title: "Book a Visit with Dr. Chirag Agrawal | Chirag Heart Care"
 seoTitleBase: "Book a Visit with Dr. Chirag Agrawal"
-h1: "Book in about a minute."
+h1: "Book a visit with Dr. Chirag Agrawal."
 url: "/book/"
 type: "contact"
 description: "Book a visit with Dr. Chirag Agrawal on WhatsApp in about a minute, or call +91 81200 12121. What to bring and what happens after you send the request."
 redirectFrom: ["/contact-us/"]
 ogImage: "/images/d-phone.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/book.html"
 wordCount: 1674
@@ -24,13 +25,13 @@ faqs:
 
 Book a visit
 
-# Book in about a minute.
+# Book a visit with Dr. Chirag Agrawal.
 
 Three short steps, and your WhatsApp message is written for you. Press Send in WhatsApp and the clinic team replies with a time. Nothing you type here is stored on this website.
 
-[**WhatsApp*FASTEST*** Fill three steps below. The message writes itself. ↓](#wizard)
- [**Call the clinic** +91 81200 12121, during OPD hours →](tel:+918120012121)
- [**Come during OPD** Walk-in at Chirag Heart Care at Aarogya Hospital →](/locations-and-timings/)
+[**WhatsApp*FASTEST*** Fill three steps below. Your message is written for you. ↓](#wizard)
+ [**Call the clinic** +91 81200 12121, during OPD hours](tel:+918120012121)
+ [**Come during OPD** Walk-in at Chirag Heart Care at Aarogya Hospital](/locations-and-timings/)
 
 Three steps
 
@@ -84,7 +85,7 @@ After you press Send
 
 ## What happens next.
 
-No forms disappearing into an inbox. You can see every message, and so can we.
+Everything stays in one WhatsApp chat. You can see every message, and so can we.
 
 ### You press Send
 
@@ -119,7 +120,7 @@ Bring to the visit
 - *05* Your current medicines, in their strips
 Paper reports
 
-### Photos, not summaries.
+### Send photos of every page.
 
 Clear photos of every page are better than a description from memory. Lay each page flat in daylight.
 
@@ -165,7 +166,7 @@ A little preparation makes the first consultation far more useful. Here is what 
 
 ![Dr. Chirag Agrawal going through a report with a patient and his wife](/images/d-phone.jpg)
 
-“Bring the old reports. They often answer half the questions before we begin.”
+"Bring the old reports. They often answer half the questions before we begin."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 
@@ -209,7 +210,7 @@ If you cannot come in person, ask whether a report review on WhatsApp is possibl
 
 Many bookings are made by sons and daughters for parents who live elsewhere. That is perfectly fine. Write the patient's name and age in the message and send photos of their reports in advance.
 
-If you cannot come with them, give the patient a written list of their symptoms and questions, or join the consultation by phone if the doctor agrees.
+If you cannot come with them, give the patient a written list of symptoms and questions. You can also join by phone if the doctor agrees.
 
 ### Changing or cancelling
 
@@ -219,7 +220,7 @@ There is no charge for changing a booked time before the visit. See the appointm
 
 ### Coming for a second opinion
 
-If you have been advised a procedure elsewhere and want a second opinion, bring all reports, the angiogram CD if there is one, and the written recommendation. Allow extra time for this visit.
+If another doctor advised a procedure and you want a second opinion, bring all your reports. Also bring the angiogram CD, if there is one, and the written advice. Allow extra time for this visit.
 
 You will get an honest view of the options, including whether the procedure is needed now, later or not at all.
 

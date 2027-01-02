@@ -15,7 +15,7 @@ Patient rights
 
 # Your rights as a patient.
 
-Every patient has rights, set out in the Charter of Patients’ Rights adopted by the Government of India. This page explains what they mean when you are seen by Dr. Chirag Agrawal.
+Every patient has rights, set out in the Charter of Patients' Rights adopted by the Government of India. This page explains what they mean when you are seen by Dr. Chirag Agrawal.
 
 Last updated 25 November 2026
 
@@ -86,7 +86,7 @@ You may seek a second opinion from another doctor at any time. We will give you 
 
 ## Transparency in cost
 
-You have the right to know the expected cost of a test or procedure before it is done. Hospital charges follow each hospital’s published rates.
+You have the right to know the expected cost of a test or procedure before it is done. Hospital charges follow each hospital's published rates.
 
 ## Choice of pharmacy and lab
 

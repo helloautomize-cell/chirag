@@ -12,9 +12,9 @@ export default function SiteFooter() {
     <footer className="ft">
       <div className="wrap">
         <p className="bigline">
-          Listen to
+          Heart care in
           <br />
-          your <span className="it">heart.</span>
+          Raipur and <span className="it">Bhilai.</span>
         </p>
         <div className="fcols">
           <div>
@@ -27,9 +27,16 @@ export default function SiteFooter() {
               height="48"
             />
             <p>
-              {site.address.hospital}, {site.address.street.charAt(0).toLowerCase() + site.address.street.slice(1)}, {site.address.city}{" "}
-              {site.address.postal}
+              {site.person.name}, {site.person.qualifications}
             </p>
+            <p style={{ marginTop: 10 }}>
+              {site.address.hospital}, {site.address.street}, {site.address.city} {site.address.postal}
+            </p>
+            {site.opd.map((o) => (
+              <p key={o.id}>
+                {o.town}: {o.days}, {o.hours}
+              </p>
+            ))}
             <p style={{ marginTop: 10 }}>
               <a className="ftem" href={`tel:${site.phone.e164}`}>
                 Heart emergency: {site.phone.display}
@@ -37,6 +44,17 @@ export default function SiteFooter() {
             </p>
             <p>
               Ambulance: <a href="tel:108">108</a> / <a href="tel:112">112</a>
+            </p>
+            <p className="fsoc">
+              <a href={site.profiles.googleBusiness} target="_blank" rel="noopener">
+                Google Maps
+              </a>
+              <a href={site.profiles.facebook} target="_blank" rel="noopener">
+                Facebook
+              </a>
+              <a href={site.profiles.instagram} target="_blank" rel="noopener">
+                Instagram
+              </a>
             </p>
           </div>
           <div>
@@ -133,9 +151,9 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="fbar">
-          <span>© 2026 Chirag Heart Care. Reg. CGMC 17355/2026. For education. It does not replace a consultation.</span>
+          <span>© 2026 {site.brand}. {site.person.registration}. For education. It does not replace a consultation.</span>
           <span>
-            Powered by&nbsp;
+            Powered by{" "}
             <a href={site.agency.url} target="_blank" rel="noopener">
               Automize Media Labs
             </a>

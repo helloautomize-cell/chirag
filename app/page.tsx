@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getPage, mdPath } from "@/lib/content";
+import { site } from "@/lib/site";
 import { abs } from "@/lib/seo/url";
 import { buildGraph } from "@/lib/seo/schema";
 import { JsonLd } from "@/lib/schema";
@@ -19,9 +20,19 @@ export const metadata: Metadata = {
   },
   openGraph: page
     ? {
+        siteName: site.brand,
+        locale: "en_IN",
         title: page.fm.title,
         description: page.fm.description,
         url: abs("/"),
+        images: [abs(page.fm.ogImage)],
+      }
+    : undefined,
+  twitter: page
+    ? {
+        card: "summary_large_image",
+        title: page.fm.title,
+        description: page.fm.description,
         images: [abs(page.fm.ogImage)],
       }
     : undefined,
@@ -32,7 +43,7 @@ export default function Home() {
   return (
     <>
       <JsonLd data={buildGraph(page)} />
-      <PreviewPage doc={doc} />
+      <PreviewPage doc={doc} page={page} />
     </>
   );
 }

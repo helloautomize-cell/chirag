@@ -1,19 +1,20 @@
 ---
-title: "Dr. Chirag Agrawal in the News: Press, Talks and Cath Lab | Chirag Heart Care"
+title: "Dr. Chirag Agrawal in the News | Chirag Heart Care"
 seoTitleBase: "Dr. Chirag Agrawal in the News"
-h1: "In the papers. On the podium. In the cath lab."
+h1: "Dr. Chirag Agrawal in the news."
 url: "/in-the-news/"
 type: "hub"
-description: "Newspaper features, community heart talks and real cath lab photos of Dr. Chirag Agrawal, cardiologist at Chirag Heart Care, Raipur and Bhilai. Read the original clippings."
+description: "Newspaper features, heart talks and real cath lab photos of Dr. Chirag Agrawal, cardiologist in Raipur and Bhilai. Open and read the original clippings."
 ogImage: "/images/press/clip-emotional.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-12-18"
 wordCount: 1150
 ---
 
 Press, podium and cath lab
 
-# In the papers. On the podium. In the cath lab.
+# Dr. Chirag Agrawal in the news.
 
 Newspapers in Raipur turn to Dr. Chirag Agrawal when they need a cardiologist to explain the heart in plain words. Here is every feature, talk and milestone, with the original clippings you can open and read.
 
@@ -70,7 +71,7 @@ Haribhoomi, 29 September 2026.
 
 Aarogya Hospital's heart department marked World Heart Day in print, led by Dr. Chirag, with a list of the warning signs that should send you to a cardiologist.
 
-## Trained in Delhi. Conferred on a national stage.
+## DM Cardiology, New Delhi.
 
 Dr. Chirag received his DM in Cardiology at the convocation of Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi. The chief guest was Shri C.P. Radhakrishnan, Hon'ble Vice President of India, and the convocation was presided over by Shri Jagat Prakash Nadda, Union Minister of Health and Family Welfare.
 

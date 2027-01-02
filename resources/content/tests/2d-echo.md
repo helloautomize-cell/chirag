@@ -1,13 +1,14 @@
 ---
-title: "2D Echo Test in Raipur | Chirag Heart Care"
+title: "2D Echo Test in Raipur | Dr. Chirag Agrawal, Cardiologist"
 seoTitleBase: "2D Echo Test in Raipur"
-h1: "2D Echo, your heart on screen."
+h1: "2D echo test in Raipur."
 url: "/tests/2d-echo/"
 type: "test"
 description: "A 2D echo is an ultrasound of the heart that shows its chambers, valves and pumping. How it is done in Raipur, how long it takes and what it can find."
 redirectFrom: ["/best-2d-echo-test-in-raipur/"]
 ogImage: "/images/s-echo.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/echo.html"
 wordCount: 1719
@@ -30,7 +31,7 @@ faqs:
 
 Heart test
 
-# 2D Echo, your heart on screen.
+# 2D echo test in Raipur.
 
 An echocardiogram uses sound waves to show your heart moving in real time. You see the chambers fill and squeeze and the valves open and close, with no needles and no radiation.
 
@@ -40,7 +41,7 @@ About 20 minutes No fasting No radiation
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -202,13 +203,13 @@ The echo probe uses sound waves, not radiation, so it is safe to repeat.
 
 An echocardiogram works like the ultrasound used in pregnancy. A small probe sends high-frequency sound waves into the chest. They bounce back from the walls and valves of the heart, and a computer turns those echoes into a moving picture in real time.
 
-Because it shows the heart moving, an echo answers questions an ECG cannot: how strongly the heart pumps, whether any wall moves less than the rest, whether the valves open and close properly, and whether there is fluid around the heart. It uses no radiation and no injection in the routine version, so it can be repeated as often as needed.
+An echo shows the heart moving, so it answers questions an ECG cannot. It shows how strongly the heart pumps and if any wall moves less than the rest. It also shows if the valves open and close properly, and if there is fluid around the heart. It uses no radiation and no injection in the routine version, so it can be repeated as often as needed.
 
 ### The number most people ask about: ejection fraction
 
 Your report will usually mention an ejection fraction, often written as EF or LVEF. It is the share of blood the main pumping chamber pushes out with each beat. A healthy heart pushes out roughly 55 to 70 percent. The heart never empties completely, so 100 percent is not the goal.
 
-An EF between about 40 and 50 percent is mildly reduced. Below 40 percent usually means the heart muscle is weak, and this guides which medicines are used. EF is one number among many, though. Some people have heart failure with a normal EF because the heart is stiff rather than weak, which the echo picks up through other measurements.
+An EF between about 40 and 50 percent is mildly reduced. Below 40 percent usually means the heart muscle is weak, and this guides which medicines are used. EF is one number among many, though. Some people have heart failure with a normal EF because the heart is stiff, not weak. The echo finds this through other measurements.
 
 ### Other words on the report
 
@@ -218,7 +219,7 @@ Valve findings are usually graded as trivial, mild, moderate or severe. Trivial 
 
 ### When an echo is the right test
 
-An echo is usually advised for breathlessness, swelling of the feet, a new heart murmur, after a heart attack, before some surgeries, and to follow up known valve or muscle problems. It is also used to check the heart in people with long-standing high blood pressure or diabetes.
+An echo is usually advised for breathlessness, swelling of the feet or a new heart murmur. It is also done after a heart attack, before some surgeries, and to follow up known valve or muscle problems. It is also used to check the heart in people with long-standing high blood pressure or diabetes.
 
 It does not show the coronary arteries themselves, so it cannot directly confirm or rule out a blockage. If the question is about blocked arteries, your doctor may combine the echo with a treadmill test, a stress echo or an angiogram.
 
@@ -240,9 +241,9 @@ An echo is safe in pregnancy because it uses sound waves, not radiation. It is o
 
 Children with murmurs or suspected heart defects also have echos, often by a paediatric cardiologist. A fetal echo can even check a baby's heart before birth.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“An echo lets you see your own heart beating. For many patients, that picture makes the explanation click.”
+"An echo lets you see your own heart beating. For many patients, that picture makes the explanation click."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 

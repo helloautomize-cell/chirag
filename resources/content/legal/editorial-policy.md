@@ -68,7 +68,7 @@ Medical content is prepared with Dr. Chirag Agrawal, interventional cardiologist
 
 ## Our sources
 
-Content is based on current clinical guidelines from Indian and international cardiology bodies and on Dr. Chirag’s clinical experience. Where guidance differs or is uncertain, we say so.
+Content is based on current clinical guidelines from Indian and international cardiology bodies and on Dr. Chirag's clinical experience. Where guidance differs or is uncertain, we say so.
 
 ## How we write
 

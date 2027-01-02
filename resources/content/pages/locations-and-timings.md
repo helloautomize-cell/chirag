@@ -1,12 +1,13 @@
 ---
-title: "OPD Timings and Locations | Chirag Heart Care"
+title: "OPD Timings in Raipur and Bhilai | Chirag Heart Care"
 seoTitleBase: "OPD Timings and Locations"
-h1: "Two centres. One doctor."
+h1: "OPD timings, Raipur and Bhilai."
 url: "/locations-and-timings/"
 type: "contact"
-description: "OPD timings, directions, emergency care, cath-lab access and payment guidance for Chirag Heart Care in Raipur and Bhilai."
+description: "OPD days, hours and directions for Chirag Heart Care in Raipur and Bhilai. See when Dr. Chirag Agrawal is in, how to reach and which schemes are accepted."
 ogImage: "/images/hospital.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/locations.html"
 wordCount: 1708
@@ -14,11 +15,11 @@ wordCount: 1708
 
 OPD locations and timings
 
-# Two centres. One doctor.
+# OPD timings, Raipur and Bhilai.
 
 Dr. Chirag sees patients at Chirag Heart Care, Raipur every day except Sunday, and at Chirag Heart Care, Bhilai in the afternoons. Pick the centre closest to you. The same doctor, the same care, the same follow-up.
 
-Right now **Checking…**
+Right now **Checking...**
 
 Next OPD starts in
 
@@ -134,7 +135,7 @@ From another town?
 
 ### Message before you set out.
 
-Hours can change around festivals and holidays. A WhatsApp message the day before saves a wasted journey.
+Hours can change around festivals and holidays. A WhatsApp message the day before saves a wasted trip.
 
 Emergency
 
@@ -162,7 +163,7 @@ Practical details for each OPD, so the visit is as easy as possible.
 
 ![Dr. Chirag Agrawal greeting a patient at the OPD](/images/d-opd.jpg)
 
-“The right OPD is the one you can reach easily.”
+"The right OPD is the one you can reach easily."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 
@@ -184,7 +185,7 @@ Angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, 
 
 ### Choosing the right OPD
 
-For tests such as echo, treadmill test, Holter and 24-hour BP, the Raipur OPD is usually the most convenient, since most tests can be done the same day.
+For echo, treadmill test, Holter and 24-hour BP, the Raipur OPD is usually the easiest. Most tests can be done there the same day.
 
 For follow-up visits with reports already in hand, the OPD closest to your home is usually the easiest.
 
@@ -196,7 +197,7 @@ If you are running late or need to change your time, send a message on WhatsApp 
 
 ### In an emergency
 
-For severe chest pain, call Chirag Heart Care on +91 81200 12121. The team will guide you to the nearest appropriate emergency or cath-lab facility. For an ambulance, call 108 or 112. Do not drive yourself with severe chest pain.
+For severe chest pain, call Chirag Heart Care on +91 81200 12121. The team will guide you to the nearest right emergency or cath lab. For an ambulance, call 108 or 112. Do not drive yourself with severe chest pain.
 
 ### Coming with an elderly parent
 
@@ -216,7 +217,7 @@ Let the team know when booking that you were last seen at a different location.
 
 ### Tests at each location
 
-OPD consultation and ECG are available at both centres. Echo, TMT, Holter, ambulatory BP and cath-lab procedures are coordinated through the appropriate centre, with reports reviewed by Dr. Chirag.
+OPD consultation and ECG are available at both centres. The team arranges echo, TMT, Holter, 24-hour BP and cath lab procedures at the right centre. Your reports are checked by Dr. Chirag.
 
 ### Finding us on the map
 
@@ -238,9 +239,9 @@ If you lose a prescription, ask at the reception; a copy can often be provided.
 
 ### Visiting from outside Chhattisgarh
 
-Patients sometimes travel from neighbouring states. If you are coming from far away, send your reports on WhatsApp before you travel so the team can tell you whether a visit is needed and which tests to plan for the same day.
+Patients sometimes travel from neighbouring states. If you are coming from far away, send your reports on WhatsApp before you travel. The team can tell you if a visit is needed and which tests to plan for the same day.
 
-Ask for a morning slot if you plan to return home the same evening, and keep your return ticket flexible in case a test needs to be repeated or a procedure is advised.
+Ask for a morning slot if you plan to return home the same evening. Keep your return ticket flexible, in case a test must be repeated or a procedure is advised.
 
 ### Food and rest while you wait
 

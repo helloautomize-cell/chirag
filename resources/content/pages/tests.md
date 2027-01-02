@@ -1,12 +1,13 @@
 ---
-title: "Heart Tests in Raipur | Chirag Heart Care"
+title: "Heart Tests in Raipur: ECG, Echo, TMT | Chirag Heart Care"
 seoTitleBase: "Heart Tests in Raipur"
-h1: "Find out first."
+h1: "Heart tests in Raipur."
 url: "/tests/"
 type: "hub"
-description: "ECG, 2D echo, treadmill test, 24-hour BP, Holter, Color Doppler and coronary risk check in Raipur. What each test shows and how to prepare."
+description: "ECG, 2D echo, treadmill test, 24-hour BP, Holter, Color Doppler and heart risk check in Raipur. See what each test shows and how to get ready for it."
 ogImage: "/images/s-echo.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/tests.html"
 wordCount: 1522
@@ -14,9 +15,9 @@ wordCount: 1522
 
 Heart tests
 
-# Find out first.
+# Heart tests in Raipur.
 
-Seven tests, each answering a different question about your heart. Most are painless, most need no preparation, and Dr. Chirag explains every result to you in plain words. The right test depends on what he finds when he examines you.
+Each of these seven tests answers a different question about your heart. Most are painless and most need no preparation. Dr. Chirag explains every result to you in plain words. The right test depends on what he finds when he examines you.
 
 [Which test answers my question?](#match) [Book a visit](/book/)
 
@@ -91,7 +92,7 @@ Worn for 24 hours
 
 ### 24-hour BP
 
-Your real blood pressure through an ordinary day and night, not just the nervous clinic reading.
+Your real blood pressure through an ordinary day and night, away from the nervous clinic reading.
 
 Worn for 24 to 48 hours
 
@@ -149,7 +150,7 @@ Heart tests answer different questions. Here is how a cardiologist decides which
 
 ![Dr. Chirag Agrawal explaining a report to a patient and family member](/images/d-explain.jpg)
 
-“The right test is the one whose answer changes what we do next.”
+"The right test is the one whose answer changes what we do next."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 
@@ -179,7 +180,7 @@ These tests are about prevention. Their purpose is to start the right changes ea
 
 ### When the answer needs the arteries themselves
 
-If symptoms and non-invasive tests strongly suggest a blocked artery, the next step may be a CT coronary angiogram or a standard coronary angiogram in the cath lab. These show the arteries directly and guide treatment with medicines, a stent or bypass surgery.
+If your symptoms and simple tests strongly suggest a blocked artery, you may need an angiogram next. This can be a CT coronary angiogram or a standard one in the cath lab. These show the arteries directly and guide treatment with medicines, a stent or bypass surgery.
 
 An angiogram is not a first test for most people. It is chosen when its result will change what is done next.
 
@@ -203,7 +204,7 @@ If you already had a recent test elsewhere, bring the report. It may not need re
 
 ### Tests for people without symptoms
 
-For people who feel well, a sensible heart check usually means blood pressure, a lipid profile, sugar tests and an ECG, with further tests guided by risk.
+If you feel well, a sensible heart check usually means blood pressure, a lipid profile, sugar tests and an ECG. More tests depend on your risk.
 
 Large packages with many scans are rarely needed and can lead to worry over minor findings that would never have caused harm.
 

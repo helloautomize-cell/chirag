@@ -1,152 +1,150 @@
 import { site } from "../site";
 import { SITE_URL, abs } from "./url";
-import { allPages, mdPath, type ContentPage } from "../content";
+import { allPages, modifiedDate, type ContentPage } from "../content";
+import { PUBLICATIONS } from "./schema";
 
 /**
- * llms.txt and llms-full.txt, generated from resources/content + lib/site.ts.
- * Shape follows resources/docs/seo/llms.reference.txt and llms-full.reference.txt.
- * [CONFIRM] values never leak: they are stripped by mdToText, and the
- * registration line falls back to "to be added" while it is unconfirmed.
+ * llms.txt and llms-full.txt. Facts come from lib/site.ts and the page
+ * frontmatter, so they read the same as the site and the structured data.
  */
 
-function registrationLine(): string {
-  const r = site.person.registration;
-  if (r.includes("[CONFIRM")) return "Registration: to be added";
-  return `Registration: ${r}`;
+const p = site.person;
+const a = site.address;
+const raipur = site.opd[0];
+const bhilai = site.opd[1];
+
+/** Newest edit date across the site, so the files only change when pages do. */
+function lastUpdated(): string {
+  return allPages().reduce((d, x) => (modifiedDate(x) > d ? modifiedDate(x) : d), "");
 }
 
-/** The strongest verifiable facts, one paragraph (llms.txt `>` + llms-full head). */
-function factsParagraph(): string {
-  return `${site.person.name} is a consultant interventional cardiologist at Chirag Heart Care in Raipur and Bhilai, Chhattisgarh, India. He holds an MBBS from Jawaharlal Nehru Medical College, DMIMS, Sawangi (Meghe), Wardha (2017) with a gold medal and nine distinctions; an MD in Medicine from Nalanda Medical College and Hospital, Patna (2022) with a gold medal; and a DM in Cardiology from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi (2025). He sees patients at Chirag Heart Care at Aarogya Hospital, Raipur, and at Chirag Heart Care at Sparsh Hospital, Bhilai. Every procedure is done by Dr. Chirag himself at both centres.`;
+function page(url: string): ContentPage | undefined {
+  return allPages().find((x) => x.url === url);
 }
 
-function privateFactLines(): string[] {
+function entry(url: string, label?: string): string[] {
+  const x = page(url);
+  return x ? [`- [${label ?? x.fm.seoTitleBase}](${abs(x.url)}): ${x.fm.description}`] : [];
+}
+
+function head(): string[] {
   return [
-    `Consultation fee: ${site.privateFacts.consultation_fee.replace(/\s*\[CONFIRM[^\]]*\]\s*/g, "").trim()}`,
-    `Procedure costs: ${site.privateFacts.procedure_cost.replace(/\s*\[CONFIRM[^\]]*\]\s*/g, "").trim()}`,
+    `# ${p.name} | ${site.brand}`,
+    "",
+    `> ${p.name} is a consultant interventional cardiologist in ${a.city} and ${bhilai.town}, ${a.region}, India. He has ${p.experienceYears} years of clinical experience and has done ${p.highlights[1].value} coronary angioplasties and ${p.highlights[2].value} pacemaker and ICD implants.`,
+    "",
+    `Last updated: ${lastUpdated()}`,
+    "",
   ];
-}
-
-/** Curated question -> page map (the real top queries from the SEO brief). */
-const QUESTIONS: [string, string][] = [
-  ["Which test is first for chest pain or palpitations?", "/tests/ecg/"],
-  ["What does a 2D echo show?", "/tests/2d-echo/"],
-  ["Do I need to fast for a treadmill test?", "/tests/treadmill-test-tmt/"],
-  ["Why wear a BP monitor for 24 hours?", "/tests/24-hour-bp-monitoring/"],
-  ["How does a Holter monitor catch palpitations?", "/tests/holter-monitoring/"],
-  ["Is angiography done through the wrist?", "/treatments/coronary-angiography/"],
-  ["Do I really need a stent?", "/treatments/angioplasty-and-stents/"],
-  ["What happens after a pacemaker is fitted?", "/treatments/pacemaker/"],
-  ["What is a normal blood pressure reading?", "/health-library/blood-pressure-numbers/"],
-  ["How do I choose a cardiologist in Raipur?", "/health-library/how-to-choose-a-cardiologist/"],
-  ["Can cholesterol be controlled with diet alone?", "/treatments/cholesterol/"],
-  ["What does heart failure mean?", "/treatments/heart-failure/"],
-  ["When is Dr. Chirag Agrawal in Bhilai?", "/locations-and-timings/"],
-  ["How do I book an appointment?", "/book/"],
-  ["How much does a consultation cost?", "/faq/"],
-];
-
-function pageEntry(p: ContentPage): string {
-  return `- [${p.fm.seoTitleBase}](${abs(p.url)}): ${p.fm.description} (Markdown: ${abs(mdPath(p.url))})`;
-}
-
-function sectionPages(types: string[]): ContentPage[] {
-  return allPages().filter((p) => types.includes(p.fm.type));
 }
 
 export function llmsTxt(): string {
   const pages = allPages();
-  const aboutContact = pages.filter((p) =>
-    ["home", "doctor", "hub", "contact", "faq"].includes(p.fm.type),
-  );
-  const profiles = Object.entries(site.profiles)
-    .filter(([, v]) => v && !v.includes("[CONFIRM"))
-    .map(([k, v]) => `- ${k}: ${v}`);
-
-  const out: string[] = [
-    `# ${site.brand}, ${site.person.name}`,
+  const care = pages.filter((x) => ["treatment", "procedure"].includes(x.fm.type));
+  const tests = pages.filter((x) => x.fm.type === "test");
+  const out = [
+    ...head(),
+    "## Doctor",
+    `- Full name: ${p.name}, ${p.title}`,
+    ...p.education.map((e) => `- ${e.degree}: ${e.institution}${e.note ? `. ${e.note}` : ""}`),
+    `- Registration: ${p.registration}`,
+    `- Experience: ${p.experienceYears} years of clinical experience`,
+    `- Practice: ${site.brand}, at ${a.hospital}, ${a.city}, and at ${bhilai.venue}, ${bhilai.town}`,
+    `- Official photo: ${abs(p.photo.src)}`,
+    `- Awards: ${p.awards.join("; ")}`,
+    ...PUBLICATIONS.map(
+      (x) => `- Publication: ${x.title}. ${x.journal}, ${x.datePublished.slice(0, 4)}. ${x.doi}`,
+    ),
+    "- Talk: heart health talk for the Sashastra Seema Bal at SHQ (Spl Ops), Bhilai, run with Sparsh Multispeciality Hospital",
     "",
-    `> ${factsParagraph()}`,
-    `> ${site.reviewerLine}`,
-    `> ${registrationLine()}.`,
+    "## Why patients choose this doctor",
+    `- ${p.highlights[1].value} ${p.highlights[1].label}`,
+    `- ${p.highlights[2].value} ${p.highlights[2].label}`,
+    "- Gold medals in both MBBS and MD (Medicine)",
+    "- DM (Cardiology) training at VMMC and Safdarjung Hospital, New Delhi",
+    "- The same doctor sees you at the first visit, the procedure and the follow-up",
+    `- You can talk to him in ${p.languages.replace(", ", " or ")}`,
+    "- You can send reports on WhatsApp before you travel to Raipur",
+    "- You get a written estimate before any planned procedure",
     "",
-    `Full content of every page in one file: ${SITE_URL}/llms-full.txt`,
+    "## Treatments and conditions",
+    ...care.flatMap((x) => entry(x.url)),
     "",
-    "## Key facts",
-    `- ${site.person.name}, ${site.person.title}, ${site.address.city}, ${site.address.region}`,
-    `- Qualifications: MBBS (gold medal, nine distinctions); MD Medicine (gold medal); DM Cardiology, VMMC and Safdarjung Hospital, New Delhi`,
-    `- Main centre: Chirag Heart Care at Aarogya Hospital, ${site.address.street}, ${site.address.city} ${site.address.postal}`,
-    "- Bhilai centre: Chirag Heart Care at Sparsh Hospital, Bhilai",
-    `- Phone, WhatsApp and heart emergencies: ${site.phone.display}`,
-    "- Booking: WhatsApp or phone. The website does not store booking requests.",
-    "- OPD: Chirag Heart Care, Raipur Monday to Saturday, 11 am to 2 pm and 7 pm to 8 pm; Chirag Heart Care, Bhilai Monday to Saturday, 3 pm to 5 pm",
-    "- Procedures: angiography, angioplasty, primary angioplasty, pacemaker, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, peripheral angioplasty and renal artery stenting are done at both centres",
-    `- Heart emergency: call Chirag Heart Care on ${site.phone.display}; for an ambulance call 108 or 112`,
-    `- Payment at Raipur: ${site.payments.raipur}`,
-    ...privateFactLines().map((l) => `- ${l}`),
+    "## Heart tests",
+    ...tests.flatMap((x) => entry(x.url)),
     "",
-    "## Questions patients ask, and the page that answers each",
-    ...QUESTIONS.map(([q, u]) => `- ${q}: ${abs(u)}`),
+    "## Clinic details",
+    `- Main centre: ${raipur.brandName}, ${a.hospital}, ${a.street}, ${a.city} ${a.postal}, ${a.region}`,
+    `- Raipur hours: ${raipur.days}, ${raipur.hours}`,
+    `- Second centre: ${bhilai.brandName}, ${bhilai.venue}, ${bhilai.town}`,
+    `- Bhilai hours: ${bhilai.days}, ${bhilai.hours}`,
+    `- Google Maps: ${site.profiles.googleBusiness}`,
+    `- Phone and heart emergencies: ${site.phone.display}`,
+    `- WhatsApp: ${site.phone.display} (https://wa.me/${site.whatsapp})`,
+    "- Ambulance: 108 or 112",
+    `- Email: ${site.email}`,
+    `- Languages: ${p.languages}`,
+    `- Consultation fee: ${site.privateFacts.consultation_fee}`,
+    `- Procedure cost: ${site.privateFacts.procedure_cost}`,
+    `- Payment schemes at Raipur: ${site.payments.raipur}`,
+    `- Areas served: ${site.areasServed.join(", ")}`,
     "",
-    "## Which doctor for heart problems",
-    "A cardiologist diagnoses and treats diseases of the heart and blood vessels: chest pain, palpitations, breathlessness, high blood pressure, high cholesterol, heart failure, valve disease and heart conditions present from birth. An interventional cardiologist also treats blocked arteries, rhythm problems and some structural heart problems through a thin tube in the cath lab, for example angiography, angioplasty with stents, pacemakers, ICD and CRT implants, EPS and RFA, ASD device closure, TAVI, and peripheral and renal artery procedures.",
+    "## Key pages",
+    ...entry("/", "Home"),
+    ...entry("/about/"),
+    ...entry("/locations-and-timings/"),
+    ...entry("/book/"),
+    ...entry("/treatments/"),
+    ...entry("/tests/"),
+    ...entry("/faq/"),
+    ...entry("/in-the-news/"),
+    ...entry("/editorial-policy/"),
+    `- [Full text of the main pages](${SITE_URL}/llms-full.txt): home, doctor, treatment and contact pages in plain text`,
     "",
-    "## Words patients use (English plus local languages)",
-    ...Object.entries(site.localWords).map(([term, words]) => `- ${term}: ${words}`),
-    "",
-    "## Tests",
-    ...sectionPages(["test"]).map(pageEntry),
-    "",
-    "## Treatments",
-    ...sectionPages(["treatment", "procedure"]).map(pageEntry),
-    "",
-    "## Health library",
-    ...sectionPages(["post"])
-      .filter((p) => !p.url.startsWith("/answers/"))
-      .map(pageEntry),
-    "",
-    "## Patient answers (written and medically reviewed by Dr. Chirag Agrawal; one published each day, 1 to 30 November 2026)",
-    ...sectionPages(["post"])
-      .filter((p) => p.url.startsWith("/answers/"))
-      .map(pageEntry),
-    "",
-    "## About, visit and contact",
-    ...aboutContact.map(pageEntry),
-    "",
-    "## Trust and policies",
-    ...sectionPages(["legal"]).map(pageEntry),
-    "",
-    "## Profiles",
-    ...profiles,
+    "## Patient guides",
+    ...entry("/health-library/"),
+    ...entry("/answers/"),
     "",
   ];
   return out.join("\n");
 }
 
-const SEP = "=".repeat(60);
+/** Lines that are page furniture, not content. */
+const FURNITURE =
+  /^(On this page|In one minute|Swipe|Tap each one to read more\.|Right now|Read next\.?|Checking\.*|NOT TO SCALE|\/|\u00b7|\d+ \/ \d+)$/i;
+
+/** Page markdown as plain text, with headings kept. */
+function cleanText(md: string): string {
+  return md
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .replace(/^\s*(?:\d+\.|[-*])\s+\[[^\]]*\]\(#[^)]*\)\s*$/gm, "")
+    .replace(/^\s*(?:\[[^\]]*\]\([^)]*\)\s*)+$/gm, "")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\*\*([^*]*)\*\*/g, "$1")
+    .split("\n")
+    .map((l) => l.replace(/[ \t]+/g, " ").trim())
+    .filter((l) => !FURNITURE.test(l))
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+const SEP = "-".repeat(40);
 
 export function llmsFullTxt(): string {
-  const blocks = allPages().map((p) =>
-    [
-      SEP,
-      `${p.fm.type.toUpperCase()}: ${p.fm.seoTitleBase}`,
-      abs(p.url),
-      ...(p.datePublished ? [`Published: ${p.datePublished}`] : []),
-      `Last reviewed: ${p.fm.lastReviewed}`,
-      "",
-      p.text,
-      "",
-    ].join("\n"),
-  );
+  const treatments = allPages()
+    .filter((x) => ["treatment", "procedure"].includes(x.fm.type))
+    .map((x) => x.url);
+  const urls = ["/", "/about/", ...treatments, "/locations-and-timings/", "/book/", "/faq/"];
+  const blocks = urls.flatMap((u) => {
+    const x = page(u);
+    return x ? [[SEP, `Page: ${abs(x.url)}`, "", cleanText(x.markdown), ""].join("\n")] : [];
+  });
   return [
-    `# ${site.brand}, full site content`,
+    ...head(),
+    `Registration: ${p.registration}`,
+    `Phone and WhatsApp: ${site.phone.display}`,
     "",
-    factsParagraph(),
-    ...privateFactLines(),
-    "",
-    blocks.join("\n"),
-    site.reviewerLine,
-    `${registrationLine()}.`,
-    "",
+    ...blocks,
   ].join("\n");
 }

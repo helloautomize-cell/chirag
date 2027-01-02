@@ -1,13 +1,14 @@
 ---
 title: "Coronary Angiography in Raipur | Chirag Heart Care"
 seoTitleBase: "Coronary Angiography in Raipur"
-h1: "Angiography, see the arteries."
+h1: "Coronary angiography in Raipur."
 url: "/treatments/coronary-angiography/"
 type: "procedure"
 description: "Coronary angiography shows exactly where a heart artery is narrowed, usually through the wrist. How it is done, how to prepare and what happens after."
 redirectFrom: ["/angiography-in-raipur/"]
 ogImage: "/images/s-angio.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/angiography.html"
 wordCount: 1529
@@ -30,7 +31,7 @@ faqs:
 
 The cath lab
 
-# Angiography, see the arteries.
+# Coronary angiography in Raipur.
 
 Coronary angiography is the test that shows the heart arteries directly. A thin tube, usually from the wrist, carries a little dye to the heart, and X-ray pictures show exactly where and how badly an artery is narrowed.
 
@@ -40,7 +41,7 @@ Usually through the wrist You stay awake Often home the same day
 
 [Book a visit](/book/) [Ask on WhatsApp](#)
 
-![](/images/whitecoat.jpg)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written and medically reviewed by **Dr. Chirag Agrawal**, interventional cardiologist Updated **25 November 2026** About 6 minutes to read [Chest pain now? Call +91 81200 12121](tel:+918120012121)
 
 On this page
 
@@ -91,7 +92,7 @@ Tests
 
 ### A positive TMT or other test
 
-When tests suggest a significant narrowing that needs to be seen.
+When tests suggest a serious narrowing that needs to be seen.
 
 Symptoms
 
@@ -179,7 +180,7 @@ The cath lab team watches the arteries on live X-ray screens.
 
 A coronary angiogram is the most direct way to see the heart's arteries. A thin tube is passed to the heart, a dye is injected and X-ray pictures show exactly where and how badly the arteries are narrowed.
 
-It is usually advised after a heart attack, for chest pain with a strongly positive stress test, when symptoms do not settle with medicines, or before some valve and heart surgeries. It is not a screening test for people without symptoms.
+It is usually advised after a heart attack, or for chest pain with a strongly positive stress test. It is also advised when medicines do not settle your symptoms, or before some valve and heart surgeries. It is not a screening test for people without symptoms.
 
 ### Wrist or groin
 
@@ -227,17 +228,17 @@ Wear loose clothes and leave jewellery at home. Arrange for someone to take you 
 
 Most people are told the main findings straight after the procedure, often with pictures on the screen. A written report follows.
 
-If medicines alone are advised, you will be told which ones and why. If a stent or bypass is advised, ask about the expected benefits, the risks and the alternatives, and take time to decide unless it is an emergency.
+If medicines alone are advised, you will be told which ones and why. If a stent or bypass is advised, ask about the benefits, the risks and the other options. Take time to decide, unless it is an emergency.
 
-![Dr. Chirag Agrawal at his consultation desk](/images/d-note.jpg)
+![Dr. Chirag Agrawal at his consultation desk](/images/dr-chirag-agrawal-cardiologist-raipur.webp)
 
-“The angiogram shows us the arteries directly, so the decision that follows rests on facts, not guesses.”
+"The angiogram shows us the arteries directly, so the decision that follows rests on facts, not guesses."
 
 **Dr. Chirag Agrawal** A note from your cardiologist
 
 The risks
 
-## Honest, not frightening.
+## The risks, in plain words.
 
 Angiography is a common test and generally safe. Your own risk depends on your kidneys, age and how urgent the test is.
 

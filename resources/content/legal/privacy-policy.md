@@ -113,11 +113,11 @@ To use any of these rights, write to [drchiragcardiologist@gmail.com](mailto:drc
 
 ## Cookies and browser storage
 
-This site does not use advertising or tracking cookies. It may use your browser’s own storage to remember small things on your device, such as your choices in the booking form. If an analytics tool is added, it will be listed here.
+This site does not use advertising or tracking cookies. It may use your browser's own storage to remember small things on your device, such as your choices in the booking form. If an analytics tool is added, it will be listed here.
 
 ## Children
 
-Information about children is shared with us by a parent or guardian, who gives consent on the child’s behalf.
+Information about children is shared with us by a parent or guardian, who gives consent on the child's behalf.
 
 ## Grievance officer
 

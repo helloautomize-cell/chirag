@@ -1,12 +1,13 @@
 ---
-title: "Heart Questions Answered | Chirag Heart Care"
+title: "Heart Questions Answered in Raipur | Dr. Chirag Agrawal"
 seoTitleBase: "Heart Questions Answered"
-h1: "Questions people really ask."
+h1: "Heart questions patients ask."
 url: "/faq/"
 type: "faq"
 description: "Plain answers to common questions about visits, fees, heart tests, procedures and emergencies, from Dr. Chirag Agrawal, cardiologist in Raipur."
 ogImage: "/images/d-explain.jpg"
 reviewer: "Dr. Chirag Agrawal"
+lastModified: "2027-01-02"
 lastReviewed: "2026-11-25"
 previewFile: "preview/faq.html"
 wordCount: 1526
@@ -42,7 +43,7 @@ faqs:
  - q: "My BP is normal at home but high at the clinic. Which one is right?"
    a: "Both can be real. Some people have higher readings only in a clinic, and some have the opposite. A 24-hour BP monitor, or home readings taken the right way, shows your true pattern before medicines are changed."
  - q: "Is every chest pain a heart problem?"
-   a: "No. Chest pain can come from muscles, the food pipe, acidity, the lungs or anxiety. But pain that comes with effort and eases with rest, or comes with sweating or breathlessness, should be checked by a cardiologist, and sudden severe pain is an emergency."
+   a: "No. Chest pain can come from muscles, the food pipe, acidity, the lungs or anxiety. But see a cardiologist if the pain comes with effort and eases with rest, or comes with sweating or breathlessness. Sudden severe pain is an emergency."
  - q: "I have diabetes. Should I see a cardiologist even without symptoms?"
    a: "It is worth discussing. Diabetes raises heart risk and can make warning signs quieter. A check of BP, cholesterol, ECG and, where needed, further tests helps you know where you stand."
  - q: "Can I exercise if I have a heart condition?"
@@ -55,7 +56,7 @@ faqs:
 
 Questions and answers
 
-# Questions people really ask.
+# Heart questions patients ask.
 
 Search questions
 
@@ -103,7 +104,7 @@ At Chirag Heart Care, Raipur, Ayushman Bharat, TPA cashless, BSKY and SECL are a
 
 Do I need a referral for a procedure?
 
-No. Bring your reports or book a consultation first. Dr. Chirag will confirm whether a procedure is needed, explain alternatives and plan admission at the appropriate centre.
+No. Bring your reports or book a consultation first. Dr. Chirag will confirm whether a procedure is needed, explain the other options and plan admission at the right centre.
 
 ## Heart tests
 
@@ -169,7 +170,7 @@ Both can be real. Some people have higher readings only in a clinic, and some ha
 
 Is every chest pain a heart problem?
 
-No. Chest pain can come from muscles, the food pipe, acidity, the lungs or anxiety. But pain that comes with effort and eases with rest, or comes with sweating or breathlessness, should be checked by a cardiologist, and sudden severe pain is an emergency.
+No. Chest pain can come from muscles, the food pipe, acidity, the lungs or anxiety. But see a cardiologist if the pain comes with effort and eases with rest, or comes with sweating or breathlessness. Sudden severe pain is an emergency.
 
 I have diabetes. Should I see a cardiologist even without symptoms?
 
@@ -209,9 +210,9 @@ Still unsure?
 
 ## Ask a person.
 
-[WhatsApp **Send your question, with a photo of your report if you have one.** Ask on WhatsApp →](#)
-[Phone **+91 81200 12121** Call the clinic →](tel:+918120012121)
-[Ready? **Book a visit in about a minute.** Book now →](/book/)
+[WhatsApp **Send your question, with a photo of your report if you have one.** Ask on WhatsApp](#)
+[Phone **+91 81200 12121** Call the clinic](tel:+918120012121)
+[Ready? **Book a visit in about a minute.** Book now](/book/)
 
 Words you will hear
 
@@ -221,7 +222,7 @@ Reports and consultations use words that are rarely explained. Here are the most
 
 ![Dr. Chirag Agrawal explaining terms on a report](/images/d-explain.jpg)
 
-“If a word on your report worries you, ask. Most of them sound worse than they are.”
+"If a word on your report worries you, ask. Most of them sound worse than they are."
 
 **Dr. Chirag Agrawal** Interventional cardiologist
 

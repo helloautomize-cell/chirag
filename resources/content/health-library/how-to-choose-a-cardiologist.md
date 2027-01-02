@@ -17,7 +17,7 @@ Choosing a doctor
 
 # How to choose a cardiologist in Raipur
 
-![](/images/whitecoat.jpg)**Dr. Chirag Agrawal** Interventional cardiologist Published 10 September 2026 3 min read
+![](/images/dr-chirag-agrawal-cardiologist-raipur.webp)**Dr. Chirag Agrawal** Interventional cardiologist Published 10 September 2026 3 min read
 
 In this article
 
@@ -67,7 +67,7 @@ Heart conditions need regular checks over time. Look for a clinic that offers:
 
 Dr. Chirag Agrawal is an interventional cardiologist in Raipur. His way of working puts a careful diagnosis first, followed by a clear explanation, a treatment plan made for you and regular follow-up.
 
-![Dr. Chirag Agrawal](/images/whitecoat.jpg)About the doctor
+![Dr. Chirag Agrawal](/images/dr-chirag-agrawal-cardiologist-raipur.webp)About the doctor
 
 Dr. Chirag Agrawal completed his MBBS with 9 distinctions and the MBBS Gold Medal. He then completed his MD in Medicine, with a second Gold Medal, followed by a DM in Cardiology from VMMC and Safdarjung Hospital, Delhi.
 
@@ -123,7 +123,7 @@ Chirag Heart Care, Raipur, with Dr. Chirag Agrawal. Pick a reason and send it on
 
 Share [WhatsApp](#) *Copy link*
 
-![Dr. Chirag Agrawal](/images/whitecoat.jpg)Written by
+![Dr. Chirag Agrawal](/images/dr-chirag-agrawal-cardiologist-raipur.webp)Written by
 
 ### Dr. Chirag Agrawal
 
