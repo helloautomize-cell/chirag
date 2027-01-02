@@ -181,7 +181,7 @@ You leave knowing when to come back. New reports or a question about a tablet ca
 
 Tests and treatment
 
-## Heart tests and treatment. Then we fix it.
+## Heart tests and treatment.
 
 Find out
 
